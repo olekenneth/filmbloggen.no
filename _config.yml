@@ -1,4 +1,4 @@
-url: https://filmbloggen.net
+url: https://filmbloggen.no
 title: Filmbloggen
 description: >
   I dont trust horses. Their shoes are
@@ -8,4 +8,5 @@ theme: minima
 paginate: 15
 plugins: [jekyll-paginate]
 google_analytics: UA-8420880-9
-lang: no
+lang: "nb"
+locale: nb_NO
