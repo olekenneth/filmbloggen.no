@@ -1,0 +1,23 @@
+---
+layout: page
+title: Arkiv
+permalink: /arkiv/
+description: Alle filmanmeldelser, trailere og artikler på Filmbloggen, sortert etter år.
+---
+<div class="archive">
+  <p>{{ site.posts.size }} innlegg fra {{ site.posts.last.date | date: "%Y" }} til {{ site.posts.first.date | date: "%Y" }}.</p>
+  {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+  <p>
+    {%- for year in years -%}
+    <a href="#y{{ year.name }}">{{ year.name }}</a>{% unless forloop.last %} · {% endunless %}
+    {%- endfor -%}
+  </p>
+  {%- for year in years -%}
+  <h2 id="y{{ year.name }}">{{ year.name }}</h2>
+  <ul>
+    {%- for post in year.items -%}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% if post.rating %} <span class="post-meta">{{ post.rating }}/10</span>{% endif %}</li>
+    {%- endfor -%}
+  </ul>
+  {%- endfor -%}
+</div>
