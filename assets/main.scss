@@ -3,14 +3,18 @@
 ---
 // Filmbloggen — magazine theme. Mobile first; breakpoints add columns.
 
-$ink: #15130f;
-$paper: #faf8f4;
-$card: #ffffff;
-$muted: #6b665e;
-$rule: #e4ded4;
-$accent: #c8102e;
-$accent-dark: #9e0c24;
-$band: #17140f;
+// Colours are CSS variables so the theme can switch at runtime (see :root below).
+$ink: var(--ink);
+$paper: var(--bg);
+$card: var(--card);
+$muted: var(--muted);
+$rule: var(--rule);
+$accent: var(--accent);
+$accent-dark: var(--accent-dark);
+$link: var(--link);
+$link-hover: var(--link-hover);
+$band: var(--band);
+$masthead-text: #faf8f4;
 
 $serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
 $sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -20,6 +24,70 @@ $md: 900px;
 $lg: 1200px;
 
 @mixin up($bp) { @media (min-width: $bp) { @content; } }
+
+
+// ---------- Theme ----------
+@mixin theme-dark {
+  --bg: #121110;
+  --card: #1c1a17;
+  --ink: #ece7de;
+  --muted: #a39b8f;
+  --faint: #5e574d;
+  --rule: #2f2a24;
+  --chip: #26231f;
+  --quote: #cfc8bb;
+  --accent: #d2203a;
+  --accent-dark: #e5384f;
+  --link: #ff6b7d;
+  --link-hover: #ff8f9c;
+  --band: #0a0908;
+  color-scheme: dark;
+}
+:root {
+  --bg: #faf8f4;
+  --card: #ffffff;
+  --ink: #15130f;
+  --muted: #6b665e;
+  --faint: #bdb6aa;
+  --rule: #e4ded4;
+  --chip: #efeae1;
+  --quote: #3d3830;
+  --accent: #c8102e;
+  --accent-dark: #9e0c24;
+  --link: #c8102e;
+  --link-hover: #9e0c24;
+  --band: #17140f;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { @include theme-dark; }
+}
+:root[data-theme="dark"] { @include theme-dark; }
+
+// Dim photos a touch in dark mode so they do not glare.
+@mixin dim-images { .card-media img, .prose img, .toplist img { filter: brightness(.9); } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { @include dim-images; } }
+:root[data-theme="dark"] { @include dim-images; }
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+  background: transparent;
+  color: $masthead-text;
+  cursor: pointer;
+  &:hover { border-color: rgba(255,255,255,.5); }
+  svg { width: 20px; height: 20px; }
+  .icon-sun { display: none; }
+}
+@mixin toggle-dark { .theme-toggle .icon-sun { display: block; } .theme-toggle .icon-moon { display: none; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { @include toggle-dark; } }
+:root[data-theme="dark"] { @include toggle-dark; }
 
 // ---------- Base ----------
 *, *::before, *::after { box-sizing: border-box; }
@@ -32,8 +100,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; }
-a { color: $accent; text-decoration-thickness: 1px; text-underline-offset: 2px; }
-a:hover { color: $accent-dark; }
+a { color: $link; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: $link-hover; }
 h1, h2, h3, h4 { font-family: $serif; line-height: 1.15; margin: 0 0 .5em; font-weight: 700; }
 p { margin: 0 0 1em; }
 :focus-visible { outline: 3px solid $accent; outline-offset: 2px; }
@@ -54,7 +122,7 @@ p { margin: 0 0 1em; }
 }
 .skip-link {
   position: absolute; left: 8px; top: -48px; z-index: 10;
-  padding: 8px 12px; background: #fff; color: $ink;
+  padding: 8px 12px; background: $card; color: $ink;
   &:focus { top: 8px; }
 }
 .center { text-align: center; }
@@ -83,12 +151,12 @@ p { margin: 0 0 1em; }
 .logo-text {
   font: 800 1.5rem/1 $serif;
   letter-spacing: -.02em;
-  span { font-weight: 400; font-style: italic; color: $paper; }
+  span { font-weight: 400; font-style: italic; color: $masthead-text; }
   @include up($md) { font-size: 2.25rem; }
 }
 .masthead-tag {
   display: none;
-  margin: 0;
+  margin: 0 0 0 auto;
   color: #b9b2a6;
   font: italic 1rem/1.3 $serif;
   @include up($sm) { display: block; }
@@ -151,7 +219,7 @@ p { margin: 0 0 1em; }
 .kicker {
   display: inline-block;
   margin: 0 0 6px;
-  color: $accent;
+  color: $link;
   font: 800 .72rem/1.2 $sans;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -166,7 +234,7 @@ a.kicker:hover { text-decoration: underline; }
   height: 100%;
   color: inherit;
   text-decoration: none;
-  &:hover .card-title { color: $accent; }
+  &:hover .card-title { color: $link; }
   &:hover img { transform: scale(1.03); }
 }
 .card-media {
@@ -304,7 +372,7 @@ a.kicker:hover { text-decoration: underline; }
   display: block;
   counter-reset: top;
   li { counter-increment: top; display: flex; gap: 10px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid $rule; }
-  li::before { content: counter(top); font: 800 1.3rem/1 $serif; color: $accent; min-width: 1.2rem; }
+  li::before { content: counter(top); font: 800 1.3rem/1 $serif; color: $link; min-width: 1.2rem; }
   a { display: inline; padding: 0; border: 0; color: $ink; font-weight: 600; &::before { content: none; } }
 }
 
@@ -350,7 +418,7 @@ a.kicker:hover { text-decoration: underline; }
     padding: 10px 0;
     border-bottom: 1px solid $rule;
   }
-  a { color: $ink; font-weight: 600; text-decoration: none; &:hover { color: $accent; } }
+  a { color: $ink; font-weight: 600; text-decoration: none; &:hover { color: $link; } }
 }
 .link-list--tight li { padding: 8px 0; }
 .link-list-meta { flex: none; color: $muted; font-size: .82rem; }
@@ -366,7 +434,7 @@ a.kicker:hover { text-decoration: underline; }
   font-weight: 600;
   text-decoration: none;
   small { color: $muted; font-weight: 400; margin-left: 2px; }
-  &:hover { border-color: $accent; color: $accent; }
+  &:hover { border-color: $link; color: $link; }
 }
 
 .button {
@@ -379,7 +447,7 @@ a.kicker:hover { text-decoration: underline; }
   text-decoration: none;
   &:hover { background: $accent-dark; color: #fff; }
 }
-.button--ghost { background: transparent; color: $ink; border: 2px solid $ink; &:hover { background: $ink; color: #fff; } }
+.button--ghost { background: transparent; color: $ink; border: 2px solid $ink; &:hover { background: $ink; color: $paper; } }
 
 .pagination {
   display: flex;
@@ -391,7 +459,7 @@ a.kicker:hover { text-decoration: underline; }
   font-weight: 600;
   a, span { padding: 10px 0; }
   a { text-decoration: none; }
-  .disabled { color: #bdb6aa; }
+  .disabled { color: var(--faint); }
 }
 
 // ---------- Section / page headers ----------
@@ -458,7 +526,7 @@ a.kicker:hover { text-decoration: underline; }
     padding: 0 0 0 20px;
     border-left: 4px solid $accent;
     font-style: italic;
-    color: #3d3830;
+    color: var(--quote);
   }
   ul, ol { padding-left: 1.3em; }
   table { width: 100%; border-collapse: collapse; font: .95rem/1.4 $sans; display: block; overflow-x: auto; }
@@ -475,7 +543,7 @@ img.aligncenter, img.alignnone, img.alignleft, img.alignright { clear: both; }
   margin: 32px 0 0;
   h2 { font: 800 .72rem/1 $sans; letter-spacing: .1em; text-transform: uppercase; color: $muted; margin-bottom: 10px; }
   ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
-  li { padding: 4px 10px; border-radius: 999px; background: #efeae1; font-size: .82rem; }
+  li { padding: 4px 10px; border-radius: 999px; background: var(--chip); font-size: .82rem; }
 }
 
 .post-nav {
@@ -491,7 +559,7 @@ img.aligncenter, img.alignnone, img.alignleft, img.alignright { clear: both; }
     color: $ink;
     font: 700 1.05rem/1.3 $serif;
     text-decoration: none;
-    &:hover { color: $accent; }
+    &:hover { color: $link; }
   }
   span { display: block; margin-bottom: 4px; color: $muted; font: 700 .75rem/1 $sans; letter-spacing: .08em; text-transform: uppercase; }
   .next { @include up($sm) { text-align: right; grid-column: 2; } }
@@ -590,3 +658,8 @@ img.aligncenter, img.alignnone, img.alignleft, img.alignright { clear: both; }
   .catnav ul { -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 32px; }
 }
 .after-stack { margin-top: 28px; }
+
+// Old posts carry pasted Word styles (color: black; background: white) that
+// would vanish in dark mode; let them follow the theme instead.
+.prose [style*="color"], .prose [style*="background"] { color: inherit !important; background: transparent !important; }
+.masthead { border-bottom: 1px solid rgba(255,255,255,.06); }

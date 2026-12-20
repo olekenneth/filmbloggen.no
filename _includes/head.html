@@ -2,6 +2,7 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   {%- if paginator and paginator.page > 1 -%}
   <title>Side {{ paginator.page }} av {{ paginator.total_pages }} – {{ site.title | escape }}</title>
   {%- elsif page.url == "/" -%}
