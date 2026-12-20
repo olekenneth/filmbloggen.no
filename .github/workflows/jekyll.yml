@@ -1,20 +1,34 @@
 name: Jekyll site CI
 
+# Build check only. Deployment is done by classic GitHub Pages from master,
+# which uses the same github-pages gem as the Gemfile.
 on:
   push:
     branches: [ master ]
   pull_request:
     branches: [ master ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
-
     runs-on: ubuntu-latest
-
     steps:
-    - uses: actions/checkout@v2
-    - name: Build the site in the jekyll/builder container
-      run: |
-        docker run \
-        -v ${{ github.workspace }}:/srv/jekyll -v ${{ github.workspace }}/_site:/srv/jekyll/_site \
-        jekyll/builder:latest /bin/bash -c "chmod -R 777 /srv/jekyll && jekyll build --future"
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Build
+        env:
+          JEKYLL_ENV: production
+          PAGES_REPO_NWO: ${{ github.repository }}
+          JEKYLL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bundle exec jekyll build --strict_front_matter
+      - name: Check output
+        run: |
+          test -f _site/index.html
+          test -f _site/arkiv/index.html
+          test -f _site/sitemap.xml
+          ! grep -rlF 'content="[&#8221;' _site --include=*.html
