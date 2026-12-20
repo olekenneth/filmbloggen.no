@@ -4,6 +4,9 @@
 # builds use the same Jekyll and plugin versions as production.
 source "https://rubygems.org"
 
+# Same Ruby line as the GitHub Pages builder and CI.
+ruby ">= 3.3"
+
 gem "github-pages", group: :jekyll_plugins
 
 # Not part of Ruby 3+ stdlib; needed for `jekyll serve` locally.
