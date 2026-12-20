@@ -3,6 +3,7 @@ id: 1119
 title: Kong Skuffings
 description: "Kong Curling slenger seg på «Hjelp, vi er i filmbransjen» og putter flest mulig norske kjendiser inn i en og en halv time med dårlig underholdning. Det…"
 image: /wp-content/uploads/2011/09/kong-curling-620x413.jpg
+thumb: /assets/thumbs/2011-09-27-kong-skuffings.jpg
 date: 2011-09-27T13:02:32+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -27,6 +28,7 @@ tags:
   - Ulf Brunnberg
 rating: 5
 movie: "Kong Curling"
+
 ---
 **Kong Curling slenger seg på «Hjelp, vi er i filmbransjen» og putter flest mulig norske kjendiser inn i en og en halv time med dårlig underholdning. Det funker ikke for denne gjengen heller.<!--more-->**
 

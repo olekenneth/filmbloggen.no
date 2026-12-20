@@ -3,12 +3,14 @@ id: 926
 title: Den store tv-serie måneden
 description: "September regnes som den store TV-serie måneden. De fleste amerikanske seriene har hatt sommerferie, men kommer sterkt tilbake denne høsten, slik at vi…"
 image: /wp-content/uploads/2011/09/eileentv-620x353.jpg
+thumb: /assets/thumbs/2011-09-20-den-store-tv-serie-maneden.jpg
 date: 2011-09-20T13:44:50+00:00
 author: Eileen
 layout: post
 permalink: /2011/09/20/den-store-tv-serie-maneden/
 categories:
   - Premierer
+
 ---
 **September regnes som den store TV-serie måneden. De fleste amerikanske seriene har hatt sommerferie, men kommer sterkt tilbake denne høsten, slik at vi kan få nok underholdning inne i varmen. Her er noen av de store favorittene på TV:**
 

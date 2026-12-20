@@ -3,6 +3,7 @@ id: 7645
 title: 'BIFF 2012: Møte på valmueåsen'
 description: "Jeg vurderer det nostalgiske etterkrigsdramaet Møte på valmueåsen— den nyeste animerte spillefilmen fra sønnen til Hayao Miyazaki."
 image: /wp-content/uploads/2012/10/gvavrdy14-620x335.jpg
+thumb: /assets/thumbs/2012-10-22-biff-2012-mote-pa-valmueasen.jpg
 date: 2012-10-22T17:38:52+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -34,6 +35,7 @@ tags:
   - romantikk
 rating: 8
 movie: "Kokurikozaka kara"
+
 ---
 **Jeg vurderer det nostalgiske etterkrigsdramaet _Møte på valmueåsen_— den nyeste animerte spillefilmen fra sønnen til Hayao Miyazaki. <!--more-->**
 

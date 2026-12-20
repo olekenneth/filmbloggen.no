@@ -3,6 +3,7 @@ id: 2643
 title: Etterkommerne
 description: "Oscarnominerte George Clooney viser talent og mangfold i denne omdiskuterte filmen. Vi får også se skyggesiden av paradis-øya Hawaii – hvordan miljøet…"
 image: /wp-content/uploads/2012/02/THE_DESCENDANTS-620x410.jpg
+thumb: /assets/thumbs/2012-02-22-etterkommerne.jpg
 date: 2012-02-22T13:12:48+00:00
 author: brennum
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Shailene Woodley
 rating: 9
 movie: "The Descendants"
+
 ---
 **Oscarnominerte George Clooney viser talent og mangfold i denne omdiskuterte filmen. Vi får også se skyggesiden av paradis-øya Hawaii – hvordan miljøet oppfattes fra en statsborgers sted. Turist-perspektivet er det vi vanligvis får se, men her presenteres en nokså ny vinkling. Originalt og interessant.  ** ****
 

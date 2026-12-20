@@ -3,6 +3,7 @@ id: 1322
 title: Johnny English Reborn mangler det meste
 description: "Oppfølgeren til filmen Johnny English(2003) mangler alt det den første filmen hadde, og mye mer."
 image: /wp-content/uploads/2011/10/johnny-620x413.jpg
+thumb: /assets/thumbs/2011-10-07-johnny-english-reborn-mangler-det-meste.jpg
 date: 2011-10-07T16:45:55+00:00
 author: Gukmeister
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Tim McInnerny
 rating: 4
 movie: "Johnny English Reborn"
+
 ---
 **Oppfølgeren til filmen Johnny English(2003) mangler alt det den første filmen hadde, og mye mer.**
 

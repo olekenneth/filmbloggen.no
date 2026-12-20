@@ -3,6 +3,7 @@ id: 4045
 title: TV-serie om Hannibal Lecter
 description: "Mads Mikkelsen har fått hovedrollen i en ny tv-serie om Hannibal the Cannibal."
 image: /wp-content/uploads/2012/06/hannibal-lecter-620x331.jpg
+thumb: /assets/thumbs/2012-06-08-tv-serie-om-hannibal-lecter.jpg
 date: 2012-06-08T15:39:44+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -11,6 +12,7 @@ categories:
   - Artikler
   - Nyheter
   - TV
+
 ---
 **Mads Mikkelsen har fått hovedrollen i en ny tv-serie om Hannibal the Cannibal.<!--more-->**
 

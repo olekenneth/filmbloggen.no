@@ -3,6 +3,7 @@ id: 5444
 title: Fransk vennskapsdrama i Små Hvite Løgner
 description: "Små Hvite Løgner er en Fransk-regissert film som på realistisk vis tar oss med på et dykk i vennskapets positive og negative sider. Den er filmatisk…"
 image: /wp-content/uploads/2012/07/4-002-620x414.jpg
+thumb: /assets/thumbs/2012-07-25-fransk-vennskapsdrama-i-sma-hvite-logner.jpg
 date: 2012-07-25T14:58:24+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Valérie Bonneton
 rating: 7
 movie: "Les petits mouchoirs"
+
 ---
 **Små Hvite Løgner er en Fransk-regissert film som på realistisk vis tar oss med på et dykk i vennskapets positive og negative sider. Den er filmatisk vakker og hjerteskjærende og viser at ordinære ensamblefilmer kan være bedre enn superhelter.**
 

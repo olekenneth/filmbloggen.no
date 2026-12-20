@@ -3,6 +3,7 @@ id: 5999
 title: Tvetydighet i Bronson
 description: "For mange er Nicolas Winding Refn en overentusiastisk person som aldri gjør noe utav sin ambisjon for filmkunst. Men for andre er han et friskt pust i…"
 image: /wp-content/uploads/2012/08/14-620x371.gif
+thumb: /assets/thumbs/2012-08-15-tvetydighet-i-bronson.jpg
 date: 2012-08-15T17:13:21+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Nicolas Winding Refn
   - The Dark Knight Rises
   - Tom Hardy
+
 ---
 **For mange er Nicolas Winding Refn en overentusiastisk person som aldri gjør noe utav sin ambisjon for filmkunst. Men for andre er han et friskt pust i dagens filmindustri. <!--more-->**
 

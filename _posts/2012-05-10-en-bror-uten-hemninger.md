@@ -3,6 +3,7 @@ id: 3268
 title: En bror uten hemninger
 description: "Den har utvilsomt sine øyeblikk, men de kommer sjelden og man skulle helst ønske at det komiske ble prioritert framfor det traurige dramaet."
 image: /wp-content/uploads/2012/05/Paul-Rudd-My-Idiot-Brother-620x411.jpg
+thumb: /assets/thumbs/2012-05-10-en-bror-uten-hemninger.jpg
 date: 2012-05-10T15:33:08+00:00
 author: brennum
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Zooey Deschanel
 rating: 6
 movie: "Our Idiot Brother"
+
 ---
 **Den har utvilsomt sine øyeblikk, men de kommer sjelden og man skulle helst ønske at det komiske ble prioritert framfor det traurige dramaet.**
 

@@ -3,6 +3,7 @@ id: 2066
 title: Inn i det Digitale Nettverket
 description: "Det digitale universet er i fare for å utryddes og omstart er eneste utvei, men komplikasjonene er uttallige. Joseph Kosinski har laget et praktfullt…"
 image: /wp-content/uploads/2012/01/2010_tron_legacy_048-620x348.jpg
+thumb: /assets/thumbs/2012-02-01-inn-i-det-digitale-nettverket.jpg
 date: 2012-02-01T11:31:03+00:00
 author: brennum
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Olivia Wilde
 rating: 6
 movie: "Tron: Legacy"
+
 ---
 **Det digitale universet er i fare for å utryddes og omstart er eneste utvei, men komplikasjonene er uttallige. Joseph Kosinski har laget et **praktfullt**, stilistisk og ******underlig** digitalt univers, men er designen nok til å heve filmen til topps?
 **

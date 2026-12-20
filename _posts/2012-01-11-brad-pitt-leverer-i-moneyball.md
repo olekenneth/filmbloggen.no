@@ -3,6 +3,7 @@ id: 1795
 title: Brad Pitt leverer i Moneyball
 description: "Brad Pitt leverer en av sine beste skuespillerprestasjoner det siste tiåret i Moneyball. En sann historie om Billy Beane. Mannen som endret hele måten…"
 image: /wp-content/uploads/2012/01/cxkbmvw3-620x404.jpg
+thumb: /assets/thumbs/2012-01-11-brad-pitt-leverer-i-moneyball.jpg
 date: 2012-01-11T19:56:25+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -29,6 +30,7 @@ tags:
   - Tammy Blanchard
 rating: 8
 movie: "Moneyball"
+
 ---
 **Brad Pitt leverer en av sine beste skuespillerprestasjoner det siste tiåret i Moneyball. En sann historie om Billy Beane. Mannen som endret hele måten baseballklubber drives på.**<!--more-->
 

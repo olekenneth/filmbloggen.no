@@ -3,6 +3,7 @@ id: 1406
 title: Kjører over forventningene
 description: "Vi har alle sett det før, en Disney-film får gode besøkstall og film nummer to produseres fortere enn svint. Ofte med mer penger og ikke kvalitet som…"
 image: /wp-content/uploads/2011/10/jbhdyxr11-620x299.jpg
+thumb: /assets/thumbs/2011-10-12-kjorer-over-forventningene.jpg
 date: 2011-10-12T10:34:23+00:00
 author: Gukmeister
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Owen Wilson
 rating: 8
 movie: "Cars 2"
+
 ---
 <div>
   <p>

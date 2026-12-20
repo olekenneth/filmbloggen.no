@@ -3,6 +3,7 @@ id: 10070
 title: Undervurderer barna
 description: "Oz the Great and Powerful undervurderer dagens barn med alt for enkle vitser og en kjedelig moral. Det er ikke mye å se for oss litt eldre."
 image: /wp-content/uploads/2013/03/vwypked7-620x310.jpg
+thumb: /assets/thumbs/2013-03-24-undervurderer-barna.jpg
 date: 2013-03-24T16:11:27+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -12,6 +13,7 @@ categories:
   - Eventyr
 rating: 7
 movie: "Oz the Great and Powerful"
+
 ---
 **Oz the Great and Powerful undervurderer dagens barn med alt for enkle vitser og en kjedelig moral. Det er ikke mye å se for oss litt eldre.<!--more-->**
 

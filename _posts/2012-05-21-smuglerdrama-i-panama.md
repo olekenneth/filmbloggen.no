@@ -3,6 +3,7 @@ id: 3474
 title: Smuglerdrama i Panama
 description: "Contraband viser at den klarer å engasjere på noe annet enn et hjerneløst nivå – den har sjarm og er smart. Hovedproblemet ligger i action-klisjeene, de…"
 image: /wp-content/uploads/2012/05/contraband-1-620x384.jpg
+thumb: /assets/thumbs/2012-05-21-smuglerdrama-i-panama.jpg
 date: 2012-05-21T13:19:52+00:00
 author: brennum
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Mark Wahlberg
 rating: 6
 movie: "Contraband"
+
 ---
 **Contraband viser at den klarer å engasjere på noe annet enn et hjerneløst nivå – den har sjarm og er smart. Hovedproblemet ligger i action-klisjeene, de dukker til stadighet opp når man minst trenger dem og det gjør filmen mindre unik.**
 ****

@@ -3,6 +3,7 @@ id: 9057
 title: Dømt til å være middelmådig
 description: "Å lage en remake er ikke alltid like lett. Dredd har actionelementene på plass, men klarer ikke å skape noe nytt, foruten blodsprut og likvidering i sakte…"
 image: /wp-content/uploads/2013/01/DreddReview-620x412.jpg
+thumb: /assets/thumbs/2013-01-03-domt-til-a-vaere-middelmadig.jpg
 date: 2013-01-03T21:00:42+00:00
 author: brennum
 layout: post
@@ -20,6 +21,7 @@ tags:
   - science fiction
 rating: 6
 movie: "Dredd 3D"
+
 ---
 **Å lage en remake er ikke alltid like lett. Dredd har actionelementene på plass, men klarer ikke å skape noe nytt, foruten blodsprut og likvidering i sakte film. **
 ****

@@ -3,6 +3,7 @@ id: 10909
 title: Tar barnslig humor på alvor
 description: "Det har blitt sagt av mange andre at en spillefilm basert på Guardians of the Galaxy-tegneserien er noe som ikke skulle fungert på papiret. Så feil kan…"
 image: /wp-content/uploads/2014/07/Guardians-of-the-Galaxy-620x351.png
+thumb: /assets/thumbs/2014-07-31-tar-barnslig-humor-pa-alvor.jpg
 date: 2014-07-31T22:41:56+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Zoe Saldana
 rating: 9
 movie: "Guardians of the Galaxy"
+
 ---
 **Det har blitt sagt av mange andre at en spillefilm basert på Guardians of the Galaxy-tegneserien er noe som ikke skulle fungert på papiret. Så feil kan man ta. **
 

@@ -3,6 +3,7 @@ id: 7142
 title: TV-serienes anmarsj
 description: "September er den store TV-serie måneden og her er en full oversikt over premierene på de mest populære TV-seriene denne høsten."
 image: /wp-content/uploads/2012/09/lesley-knope-620x465.jpg
+thumb: /assets/thumbs/2012-09-25-tv-serienes-anmarsj.jpg
 date: 2012-09-25T13:35:11+00:00
 author: brennum
 layout: post
@@ -12,6 +13,7 @@ categories:
   - Nyheter
   - Premierer
   - TV
+
 ---
 **September er den store TV-serie måneden og her er en full oversikt over premierene på de mest populære TV-seriene denne høsten. <!--more-->**
 

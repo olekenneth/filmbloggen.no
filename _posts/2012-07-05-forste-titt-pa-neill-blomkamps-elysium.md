@@ -3,6 +3,7 @@ id: 4817
 title: 'Første titt på Neill Blomkamps ‘Elysium’'
 description: "I 2009 kom Neill Blomkamp med en uhyre sterk spillefilmdebut gjennom District 9, og siden han annonserte Elysium har forventningene mine steget i været…"
 image: /wp-content/uploads/2012/07/matt-damon-elysium-first-look-skip-crop-version-1.jpg
+thumb: /assets/thumbs/2012-07-05-forste-titt-pa-neill-blomkamps-elysium.jpg
 date: 2012-07-05T16:10:29+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Jodi Foster
   - Matt Damon
   - Neill Blomkamp
+
 ---
 I 2009 kom Neill Blomkamp med en uhyre sterk spillefilmdebut gjennom _District 9_, og siden han annonserte _Elysium_ har forventningene mine steget i været. Blomkamp og co. har da holdt kortene ekstremt tett til brystet, men nå ser det ut til at de begynner å spille dem for å bygge opp forventningene til premieren i 2013.
 

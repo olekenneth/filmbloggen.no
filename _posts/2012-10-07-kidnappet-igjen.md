@@ -3,6 +3,7 @@ id: 7368
 title: Kidnappet igjen
 description: "Filmens premiss er ikke like bra som sin forgjenger, den har sine logiske brister og kampscenene mangler glød og intensitet. Taken 2 har sine mangler, men…"
 image: /wp-content/uploads/2012/10/Taken-2-bilde-4-620x348.jpg
+thumb: /assets/thumbs/2012-10-07-kidnappet-igjen.jpg
 date: 2012-10-07T15:22:14+00:00
 author: brennum
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Rade Serbedzija
 rating: 6
 movie: "Taken 2"
+
 ---
 **Filmens premiss er ikke like bra som sin forgjenger, den har sine logiske brister og kampscenene mangler glød og intensitet. Taken 2 har sine mangler, men klarer allikevel å underholde, og det er viktigst.  **
 

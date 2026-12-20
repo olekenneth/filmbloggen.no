@@ -3,6 +3,7 @@ id: 6081
 title: Disney Strikes Back?
 description: "Har Disney begynt å lage kvalitetsbevisste TV-serier igjen etter årevis med forutsigbar søtsuppe som Hannah Montana? Sjekk ut den ferske animasjonsserien…"
 image: /wp-content/uploads/2012/08/disney-gravity-falls-01.jpg
+thumb: /assets/thumbs/2012-08-15-disney-strikes-back.jpg
 date: 2012-08-15T11:14:25+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -44,6 +45,7 @@ tags:
   - x-files
 rating: 9
 movie: "Gravity Falls"
+
 ---
 **Har Disney begynt å lage kvalitetsbevisste TV-serier igjen etter årevis med forutsigbar søtsuppe som _Hannah Montana_? Sjekk ut den ferske animasjonsserien _Gravity Falls_ og døm selv.
 **

@@ -3,6 +3,7 @@ id: 298
 title: 'Fra skuffen: Bang Bang You’re Dead'
 description: "Denne uka har jeg valgt en av de mest ekte og følelsesladde filmene som noensinne er lagd."
 image: /wp-content/uploads/2011/05/ben-in-bang-bang-you-re-dead-e1310643186716.jpg
+thumb: /assets/thumbs/2011-05-09-fra-skuffen-4-bang-bang-youre-dead.jpg
 date: 2011-05-09T10:30:52+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Tom Cavanagh
 rating: 9
 movie: "Bang Bang You're Dead"
+
 ---
 **Denne uka har jeg valgt en av de mest ekte og følelsesladde  filmene som noensinne er lagd.![](//filmbloggen.net/wp-includes/js/tinymce/plugins/wordpress/img/trans.gif)<!--more-->
 

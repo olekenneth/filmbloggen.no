@@ -3,12 +3,15 @@ id: 9388
 title: '– Kon-Tiki fortjener ikke nominasjonen'
 description: "Forrige uke ble det kjent at Norges Kon-Tiki er Oscar-nominert i kategorien «Beste utenlandske film». Nominasjonen blir bare akseptert av nasjonalisten i…"
 image: /wp-content/uploads/2012/08/kontiki.jpg
+thumb: /assets/thumbs/2013-01-16-kon-tiki-fortjener-ikke-nominasjonen.jpg
+hero: /assets/thumbs/2013-01-16-kon-tiki-fortjener-ikke-nominasjonen-l.jpg
 date: 2013-01-16T11:43:32+00:00
 author: Per Morten Mjølkeråen
 layout: post
 permalink: /2013/01/16/kon-tiki-fortjener-ikke-nominasjonen/
 categories:
   - Artikler
+
 ---
 **Forrige uke ble det kjent at Norges Kon-Tiki er Oscar-nominert i kategorien «Beste utenlandske film». Nominasjonen blir bare akseptert av nasjonalisten i meg, ikke filmelskeren.<!--more-->**
 

@@ -3,6 +3,7 @@ id: 4220
 title: Endelig en realistisk kjærlighetsvise
 description: "“Weekend” er uten tvil årets homsefilm. Men ikke se bort ifra at den også er årets kjærlighetsfilm."
 image: /wp-content/uploads/2012/06/ctyqdbv10-620x446.jpg
+thumb: /assets/thumbs/2012-06-17-endelig-en-realistisk-kjaerlighetsvise.jpg
 date: 2012-06-17T15:20:03+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Tom Cullen
 rating: 8
 movie: "Weekend"
+
 ---
 #### “Weekend” er uten tvil årets homsefilm. Men ikke se bort ifra at den også er årets kjærlighetsfilm.<!--more-->
 

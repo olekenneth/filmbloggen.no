@@ -3,6 +3,7 @@ id: 2187
 title: Noe av det beste innen animasjon i 2011
 description: "Rango med Johnny Depp har en god story og er morsom både for liten og stor."
 image: /wp-content/uploads/2012/01/rango-620x348.jpg
+thumb: /assets/thumbs/2012-02-05-noe-av-det-beste-innen-animasjon-i-2011.jpg
 date: 2012-02-05T14:40:08+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Timothy Olyphant
 rating: 8
 movie: "Rango"
+
 ---
 **Rango med Johnny Depp har en god story og er morsom både for liten og stor.**<!--more-->
 

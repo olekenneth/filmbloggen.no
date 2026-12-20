@@ -3,12 +3,14 @@ id: 7040
 title: Vant du en Avengers-DVD?
 description: "I Filmbloggens lille Avengers-konkurranse ga vi ut tre DVDer levert av Disney Norge. Under får du vinnere og riktig svar."
 image: /wp-content/uploads/2012/05/hulken-620x413.jpg
+thumb: /assets/thumbs/2012-09-13-vant-du-en-avengers-dvd.jpg
 date: 2012-09-13T15:58:16+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/09/13/vant-du-en-avengers-dvd/
 categories:
   - Konkurranser
+
 ---
 **Disse tre vant DVD av The Avengers.**<!--more-->
 

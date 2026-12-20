@@ -3,6 +3,7 @@ id: 3308
 title: Ny gangsterfilm fra 40-tallets Hollywood
 description: "Ruben Fleischer (Zombieland, 30 minutes or less) står for regien i denne kommende gangster-thrilleren med blant andre Sean Penn, Josh Brolin, Ryan Gosling…"
 image: /wp-content/uploads/2012/05/gangster-squad-movie-banner-620x412.jpg
+thumb: /assets/thumbs/2012-05-11-ny-gangsterfilm-fra-40-tallets-hollywood.jpg
 date: 2012-05-11T14:02:46+00:00
 author: brennum
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/11/ny-gangsterfilm-fra-40-tallets-hollywood/
 categories:
   - Nyheter
   - Trailere
+
 ---
 **Ruben Fleischer (Zombieland, 30 minutes or less) står for regien i denne kommende gangster-thrilleren med blant andre Sean Penn, Josh Brolin, Ryan Gosling og Emma Stone i hovedrollene. Mye tyder på at denne kan bli verdt kinobilletten.<!--more-->**
 

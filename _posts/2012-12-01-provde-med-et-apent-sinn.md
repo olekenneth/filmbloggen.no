@@ -3,6 +3,7 @@ id: 8286
 title: Prøvde å ha et åpent sinn
 description: "Jeg var fast bestemt på at jeg ikke skulle si at Twilight var dårlig bare fordi det er kult å si. Men sorry: Twilight er skikkelig dårlig."
 image: /wp-content/uploads/2012/12/pntyeee23-620x413.jpg
+thumb: /assets/thumbs/2012-12-01-provde-med-et-apent-sinn.jpg
 date: 2012-12-01T13:45:38+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -31,6 +32,7 @@ tags:
   - Taylor Lautner
 rating: 3
 movie: "The Twilight Saga: Breaking Dawn - Part 2"
+
 ---
 **Jeg var fast bestemt på at jeg ikke skulle si at Twilight var dårlig bare fordi det er kult å si. Men sorry: Twilight er skikkelig dårlig.<!--more-->**
 

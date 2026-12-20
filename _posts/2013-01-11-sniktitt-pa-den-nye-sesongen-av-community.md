@@ -3,6 +3,7 @@ id: 9251
 title: Sniktitt på den nye sesongen av Community
 description: "Skepsisen har vært stor foran den nye sesongen med Community, nå som den kommer tilbake uten seriens skaper Dan Harmon."
 image: /wp-content/uploads/2013/01/Community-Season-4-Premiere-2012-550x366.jpg
+thumb: /assets/thumbs/2013-01-11-sniktitt-pa-den-nye-sesongen-av-community.jpg
 date: 2013-01-11T14:03:48+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +21,7 @@ tags:
   - jim rash
   - Joel McHale
   - Ken Jeong
+
 ---
 **Skepsisen har vært stor foran den nye sesongen med Community, nå som den kommer tilbake uten seriens skaper Dan Harmon.** <!--more-->
 

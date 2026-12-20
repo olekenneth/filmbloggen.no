@@ -3,6 +3,7 @@ id: 3480
 title: Første sniktitt på Kon Tiki
 description: "Flotte estetiske bilder, ekte og original historie, patriotisk følelse og en storslott filmopplevelse. Kon Tiki imponerte på første sniktitt."
 image: /wp-content/uploads/2012/05/ltfwgnw15-620x410.jpg
+thumb: /assets/thumbs/2012-05-15-forste-sniktitt-pa-kon-tiki.jpg
 date: 2012-05-15T12:31:23+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/15/forste-sniktitt-pa-kon-tiki/
 categories:
   - Artikler
   - Nyheter
+
 ---
 **Flotte estetiske bilder, ekte og original historie, patriotisk følelse og en storslott filmopplevelse. Kon Tiki imponerte på første sniktitt.**<!--more-->
 

@@ -3,6 +3,7 @@ id: 8929
 title: Bli sjarmert av kilt og whisky
 description: "Med en god dose kilt, whisky og The Proclaimers er denne filmen så skotsk som en kan tenke seg. Vakker natur er også en del av denne jordnære filmen om…"
 image: /wp-content/uploads/2012/12/bojrdpa2-620x413.jpg
+thumb: /assets/thumbs/2012-12-15-bli-sjarmert-av-kilt-og-whisky.jpg
 date: 2012-12-15T12:22:46+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - William Ruane
 rating: 9
 movie: "The Angels' Share"
+
 ---
 **Med en god dose kilt, whisky og The Proclaimers er denne filmen så skotsk som en kan tenke seg. Vakker natur er også en del av denne jordnære filmen om livet til ikke akkurat mors beste barn som gjør det beste ut av sin situasjon.<!--more-->**
 

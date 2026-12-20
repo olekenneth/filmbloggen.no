@@ -3,6 +3,7 @@ id: 3880
 title: Avhengighet er ingen lek
 description: "Steve McQueen satte seg som mål å skildre virkeligheten, og med Shame har han virkelig fått det til. Sammen med Hollywood-favoritten Michael Fassbender…"
 image: /wp-content/uploads/2012/06/Michael-Fassbender-in-Shame-620x412.jpg
+thumb: /assets/thumbs/2012-06-07-avhengighet-er-ingen-lek.jpg
 date: 2012-06-07T12:32:28+00:00
 author: brennum
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Nicole Beharie
 rating: 9
 movie: "Shame"
+
 ---
 **Steve McQueen satte seg som mål å skildre virkeligheten, og med Shame har han virkelig fått det til. Sammen med Hollywood-favoritten Michael Fassbender gjør de Shame til en troverdig og minneverdig film.**
 ****

@@ -3,12 +3,14 @@ id: 6519
 title: Vinn DVD av The Avengers
 description: "Svar på tre enkle spørsmål og vinn en DVD fra den episke superheltfilmen The Avengers."
 image: /wp-content/uploads/2012/04/the-avengers-photo-01-620x465.jpg
+thumb: /assets/thumbs/2012-08-22-vinn-dvd-av-the-avengers.jpg
 date: 2012-08-22T13:57:56+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/08/22/vinn-dvd-av-the-avengers/
 categories:
   - Konkurranser
+
 ---
 **Svar på tre enkle spørsmål og vinn en DVD fra den episke superheltfilmen The Avengers.**<!--more-->
 

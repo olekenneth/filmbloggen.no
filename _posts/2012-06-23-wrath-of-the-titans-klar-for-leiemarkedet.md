@@ -3,6 +3,7 @@ id: 4253
 title: Wrath of the Titans klar for leiemarkedet
 description: "Wrath of the Titans er så full av klisjèer at det funker. Den har hevet nivået litt fra eneren, det er det ingen tvil om."
 image: /wp-content/uploads/2012/06/wrath-of-the-titans1-620x348.jpg
+thumb: /assets/thumbs/2012-06-23-wrath-of-the-titans-klar-for-leiemarkedet.jpg
 date: 2012-06-23T14:59:16+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -25,6 +26,7 @@ tags:
   - Toby Kebbell
 rating: 6
 movie: "Wrath of the Titans"
+
 ---
 **Wrath of the Titans er så full av klisjèer at det funker. Den har hevet nivået litt fra eneren, det er det ingen tvil om.<!--more--></p>
 

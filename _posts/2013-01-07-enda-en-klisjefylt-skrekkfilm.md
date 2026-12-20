@@ -3,6 +3,7 @@ id: 9162
 title: Enda en klisjéfylt skrekkfilm
 description: "The House at the End of the Street er en typisk og generisk skrekkfilm som ikke er verdt å se."
 image: /wp-content/uploads/2013/01/house-at-the-end-of-the-street-620x257.jpg
+thumb: /assets/thumbs/2013-01-07-enda-en-klisjefylt-skrekkfilm.jpg
 date: 2013-01-07T18:01:46+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -14,6 +15,7 @@ tags:
   - The House at the End of the Street
 rating: 2
 movie: "The House at the End of the Street"
+
 ---
 **The House at the End of the Street er en typisk og generisk skrekkfilm som ikke er verdt å se. **
 

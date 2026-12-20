@@ -3,6 +3,7 @@ id: 3024
 title: Michael Bay på steroider
 description: "Battleship funker bra om du skrur helt av hjernen og kun ser på vanvittige kule effekter."
 image: /wp-content/uploads/2012/04/battleship2-620x259.jpg
+thumb: /assets/thumbs/2012-04-12-michael-bay-pa-steroider.jpg
 date: 2012-04-12T17:14:16+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -29,6 +30,7 @@ tags:
   - Taylor Kitsch
 rating: 5
 movie: "Battleship"
+
 ---
 **Battleship funker bra om du skrur helt av hjernen og kun ser på vanvittige kule effekter.<!--more-->**
 

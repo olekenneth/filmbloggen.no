@@ -3,6 +3,7 @@ id: 8300
 title: Fantastisk politidrama
 description: "Manusforfatteren bak Training Day er tilbake med End of Watch. En fantastisk skildring av forholdet mellom to politibetjenter i South Central!"
 image: /wp-content/uploads/2012/12/ichfaay3-620x413.jpg
+thumb: /assets/thumbs/2012-12-01-fantastisk-politidrama.jpg
 date: 2012-12-01T16:56:54+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -31,6 +32,7 @@ tags:
   - Shondrella Avery
 rating: 8
 movie: "End of Watch"
+
 ---
 **Manusforfatteren bak Training Day er tilbake med End of Watch. En fantastisk skildring av forholdet mellom to politibetjenter i South Central!<!--more-->**
 

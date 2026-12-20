@@ -3,6 +3,7 @@ id: 6553
 title: Kunne ha vært så mye bedre
 description: "Albert Nobbs har et vanvittig interessant utgangspunkt og en film jeg på forhånd hadde veldig tro på. Dessverre så skuffer den."
 image: /wp-content/uploads/2012/08/bfxrhow5-620x413.jpg
+thumb: /assets/thumbs/2012-08-23-kunne-ha-vaert-sa-mye-bedre.jpg
 date: 2012-08-23T14:25:57+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Rodrigo García
 rating: 5
 movie: "Albert Nobbs"
+
 ---
 **Albert Nobbs har et vanvittig interessant utgangspunkt og en film jeg på forhånd hadde veldig tro på. Dessverre så skuffer den.**<!--more-->
 

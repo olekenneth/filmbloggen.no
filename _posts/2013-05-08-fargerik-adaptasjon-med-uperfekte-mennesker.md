@@ -3,6 +3,7 @@ id: 10284
 title: Fargerik adaptasjon med uperfekte mennesker
 description: "Regissøren bak Persepolis gir oss en dramakomedie om depresjon, glede, kunst, liv og død. Filmen er visuelt vakker, men hovedpersonen er rimelig…"
 image: /wp-content/uploads/2013/04/Poulet3.jpg
+thumb: /assets/thumbs/2013-05-08-fargerik-adaptasjon-med-uperfekte-mennesker.jpg
 date: 2013-05-08T01:15:46+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -32,6 +33,7 @@ tags:
   - vincent paronnaud
 rating: 8
 movie: "Poulet aux prunes"
+
 ---
 **Regissøren bak _Persepolis_ gir oss en dramakomedie om depresjon, glede, kunst, liv og død. Filmen er visuelt vakker, men hovedpersonen er rimelig usympatisk. <!--more-->**
 

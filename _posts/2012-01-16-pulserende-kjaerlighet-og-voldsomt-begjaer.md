@@ -3,6 +3,7 @@ id: 1862
 title: Pulserende kjærlighet og voldsomt begjær
 description: "Woody Allen serverer oss et gripende drama ulikt noe annet. Den britiske overklassen blir fremstilt på en fremragende måte!"
 image: /wp-content/uploads/2012/01/match-point-620x401.jpg
+thumb: /assets/thumbs/2012-01-16-pulserende-kjaerlighet-og-voldsomt-begjaer.jpg
 date: 2012-01-16T10:39:21+00:00
 author: brennum
 layout: post
@@ -16,6 +17,7 @@ tags:
   - Matthew Goode
   - Scarlett Johansson
 rating: 10
+
 ---
 **Woody Allen serverer oss et gripende drama ulikt noe annet. Den britiske overklassen blir fremstilt på en fremragende måte!**
 

@@ -3,6 +3,7 @@ id: 1004
 title: Venner med fordeler
 description: "Selv med nøyaktig samme utgangspunkt som «No Strings Attached» som kom ut i februar så synes jeg «Friends with Benefits» klarte seg overraskende bra."
 image: /wp-content/uploads/2011/09/friends-with-benefits-620x412.jpg
+thumb: /assets/thumbs/2011-09-22-venner-med-fordeler.jpg
 date: 2011-09-22T17:00:11+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Woody Harrelson
 rating: 6
 movie: "Friends with Benefits"
+
 ---
 **Selv med nøyaktig samme utgangspunkt som «No Strings Attached» som kom ut i februar så synes jeg «Friends with Benefits» klarte seg overraskende bra.<!--more-->**
 

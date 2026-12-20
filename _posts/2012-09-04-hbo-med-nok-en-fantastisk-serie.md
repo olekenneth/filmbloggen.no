@@ -3,6 +3,7 @@ id: 6317
 title: HBO med nok en fantastisk serie
 description: "HBO har klart det igjen. The Newsroom er engasjerende, morsom, dramatisk og fantastisk godt laget."
 image: /wp-content/uploads/2012/08/120809-ep08-will-600.jpg
+thumb: /assets/thumbs/2012-09-04-hbo-med-nok-en-fantastisk-serie.jpg
 date: 2012-09-04T20:11:22+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -22,6 +23,7 @@ tags:
   - jeff daniels
   - sam wortington
   - the newsroom
+
 ---
 **HBO har klart det igjen. The Newsroom er engasjerende, morsom, dramatisk og fantastisk godt laget.**<!--more-->
 

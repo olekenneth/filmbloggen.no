@@ -3,6 +3,8 @@ id: 12
 title: 'The King’s Speech'
 description: "Klarer virkelig en film som handler om taleproblemer og som bygger egentlig kun opp til en ting, en tale, å underholde i to timer?"
 image: /wp-content/uploads/2011/03/the-kings-speech.jpg
+thumb: /assets/thumbs/2011-03-31-the-kings-speech.jpg
+hero: /assets/thumbs/2011-03-31-the-kings-speech-l.jpg
 date: 2011-03-31T21:05:49+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +18,7 @@ tags:
   - Helena Bonham Carter
   - Richard Dixon
   - Robert Portal
+
 ---
 **Klarer virkelig en film som handler om taleproblemer og som bygger egentlig kun opp til en ting, en tale, å underholde i to timer?**
 

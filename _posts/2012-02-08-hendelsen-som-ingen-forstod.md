@@ -3,6 +3,7 @@ id: 2324
 title: Hendelsen som ingen forsto
 description: "USAs østkyst rystes av en rekke hendelser som ingen har noen god forklaring på. Kan det være terrorister? Eller er det Guds vrede?"
 image: /wp-content/uploads/2012/02/zooey_deschanel_the_happening_movie_image.jpg
+thumb: /assets/thumbs/2012-02-08-hendelsen-som-ingen-forstod.jpg
 date: 2012-02-08T19:14:45+00:00
 author: brennum
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Mark Wahlberg
   - Zooey Deschanel
 rating: 3
+
 ---
 **USAs østkyst rystes av en rekke hendelser som ingen har noen god forklaring på. Kan det være terrorister? Eller er det Guds vrede?
 **

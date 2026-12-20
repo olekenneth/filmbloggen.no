@@ -3,6 +3,7 @@ id: 9270
 title: Mini-comeback av Tom Cruise
 description: "Jeg hang litt etter med å se Jack Reacher på grunn av juleferie og travle dager. Etter et par gode anmeldelser var forventningene bygget rimelig høyt opp…"
 image: /wp-content/uploads/2013/01/nmuogmy10-620x413.jpg
+thumb: /assets/thumbs/2013-01-17-mini-comeback-av-tom-cruise.jpg
 date: 2013-01-17T12:21:40+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Tom Cruise
 rating: 8
 movie: "Jack Reacher"
+
 ---
 **Jeg hang litt etter med å se Jack Reacher på grunn av juleferie og travle dager. Etter et par gode anmeldelser var forventningene bygget rimelig høyt opp, og den innfridde faktisk!<!--more-->**
 

@@ -3,6 +3,7 @@ id: 5356
 title: Din favoritt-flaggermus
 description: "Alle som liker Batman har sine egne forestillinger om hva de forventer seg av et Batman-produkt. Hvilken versjon av Batman er din favoritt?"
 image: /wp-content/uploads/2012/07/Batmen-through-History2-620x282.jpg
+thumb: /assets/thumbs/2012-07-25-din-favoritt-flaggermus.jpg
 date: 2012-07-25T18:03:53+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -38,6 +39,7 @@ tags:
   - superskurk
   - the joker
   - tim burton
+
 ---
 **Alle som liker _Batman_ har sine egne forestillinger om hva de forventer seg av et Batman-produkt. Hvilken versjon av _Batman_ er din favoritt?<!--more-->**
 

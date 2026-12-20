@@ -3,6 +3,7 @@ id: 1368
 title: 'Kommandør Treholt & Ninjatroppen'
 description: "En morsom norsk film med røtter i sanne hendelser."
 image: /wp-content/uploads/2011/10/hogxrjr48-620x386.jpg
+thumb: /assets/thumbs/2011-10-09-kommandor-treholt-ninjatroppen.jpg
 date: 2011-10-09T20:29:19+00:00
 author: brennum
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Trond Viggo Torgersen
 rating: 7
 movie: "Kommandør Treholt & Ninjatroppen"
+
 ---
 **En morsom norsk film med røtter i sanne hendelser. <!--more-->**
 

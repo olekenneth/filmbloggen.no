@@ -3,6 +3,7 @@ id: 9048
 title: Brutalitet, grådighet og kapitalisme
 description: "Killing Them Softly gir et mørkt og ærlig bilde av en nasjon i økonomisk krise, og det gjør den på en smart, stilsikker og stemningsfull måte."
 image: /wp-content/uploads/2013/01/Killing-them-softly-bilde-4-620x348.jpg
+thumb: /assets/thumbs/2013-01-12-brutalitet-gradighet-og-kapitalisme-som-hovedemner.jpg
 date: 2013-01-12T17:10:53+00:00
 author: brennum
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Vincent Curatola
 rating: 8
 movie: "Killing Them Softly"
+
 ---
 **Killing Them Softly gir et mørkt og ærlig bilde av en nasjon i økonomisk krise, og det gjør den på en smart, stilsikker og stemningsfull måte.  **
 ****

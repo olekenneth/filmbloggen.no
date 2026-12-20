@@ -3,6 +3,7 @@ id: 9980
 title: 'Fra skuffen: Primer'
 description: "Primer er en liten, men perfekt filmperle med en tidsreisehistorie som er skremmende realistisk."
 image: /wp-content/uploads/2013/02/still-of-david-sullivan-and-shane-carruth-in-primer-large-picture-620x348.jpg
+thumb: /assets/thumbs/2013-02-20-fra-skuffen-primer.jpg
 date: 2013-02-20T09:52:35+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -15,6 +16,7 @@ tags:
   - Primer
   - Shane Carruth
   - Upstream Color
+
 ---
 **Primer er en liten, men perfekt filmperle med en tidsreisehistorie som er skremmende realistisk.<!--more-->**
 

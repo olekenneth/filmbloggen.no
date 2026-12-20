@@ -3,6 +3,7 @@ id: 1744
 title: Oppfølger kliner til
 description: "American Pie sjokkerte, og imponerte verdens filmpublikum i 1999. I American Pie 2 er både skuespill og komikk mange hakk bedre."
 image: /wp-content/uploads/2012/01/joelle-1-620x465.jpg
+thumb: /assets/thumbs/2012-01-10-oppfolger-kliner-til.jpg
 date: 2012-01-10T12:24:11+00:00
 author: Gukmeister
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Tara Reid
 rating: 8
 movie: "American Pie 2"
+
 ---
 **American Pie sjokkerte, og imponerte verdens filmpublikum i 1999. I American Pie 2 er både skuespill og komikk mange hakk bedre.**<!--more-->
 

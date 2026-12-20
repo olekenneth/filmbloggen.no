@@ -3,6 +3,7 @@ id: 4679
 title: 'Jeff – den hjemmeværende'
 description: "En fin historie om familie, forhold og en underfundig jakt etter skjebnen. Helhetlig bra, men budskap og rolleutvikling er litt rotete."
 image: /wp-content/uploads/2012/07/jeff-who-lives-at-home-trailer-620x341.jpg
+thumb: /assets/thumbs/2012-07-07-jeff-den-hjemmevaerende.jpg
 date: 2012-07-07T15:44:07+00:00
 author: brennum
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Susan Sarandon
 rating: 6
 movie: "Jeff, Who Lives At Home"
+
 ---
 **En fin historie om familie, forhold og en underfundig jakt etter skjebnen. Helhetlig bra, men budskap og rolleutvikling er litt rotete.  **
 **<!--more-->**

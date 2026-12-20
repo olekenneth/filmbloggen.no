@@ -3,6 +3,7 @@ id: 235
 title: 'Fra skuffen #2: Mrs. Doubtfire'
 description: "Denne uken har jeg valgt ut den legendariske Mrs. Doubtfire med Robin Williams i hovedrollen."
 image: /wp-content/uploads/2011/04/mrs-doubtfire-e1310639808344.jpg
+thumb: /assets/thumbs/2011-04-26-fra-skuffen-2-mrs-doubtfire.jpg
 date: 2011-04-26T11:37:58+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -15,6 +16,7 @@ tags:
   - Pierce Brosnan
   - Robin Williams
   - Sally Field
+
 ---
 **Denne uken har jeg valgt ut den legendariske Mrs. Doubtfire med Robin Williams i hovedrollen.**
 [<img class="alignnone size-full wp-image-236" title="Mrs-Doubtfire" src="/wp-content/uploads/2011/04/mrs-doubtfire-e1310639808344.jpg" alt="" width="618" height="400" />](/wp-content/uploads/2011/04/mrs-doubtfire-e1310639808344.jpg)

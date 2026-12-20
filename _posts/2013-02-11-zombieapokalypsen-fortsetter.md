@@ -3,6 +3,7 @@ id: 9959
 title: Zombieapokalypsen fortsetter
 description: "Zombie-tv-serien som vi alle elsker er tilbake etter en mindre pause, så her er en liten oppsummering for de som trenger det. ADVARSEL: Denne teksten…"
 image: /wp-content/uploads/2013/02/bilde-06-620x206.jpg
+thumb: /assets/thumbs/2013-02-11-zombieapokalypsen-fortsetter.jpg
 date: 2013-02-11T11:30:55+00:00
 author: Karina
 layout: post
@@ -20,6 +21,7 @@ tags:
   - skrekk
   - tv-serie
   - zombie
+
 ---
 **Zombie-tv-serien som vi alle elsker er tilbake etter en mindre pause, så her er en liten oppsummering for de som trenger det. **ADVARSEL: Denne teksten inneholder flere spoilere fra den nyeste sesongen til The Walking Dead.**** <!--more-->
 

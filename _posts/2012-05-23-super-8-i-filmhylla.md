@@ -3,6 +3,7 @@ id: 3295
 title: Super 8 i filmhylla
 description: "«Filmhylla mi» hjemme er ei hylle hvor bare gode filmer får plass og Super 8 sjarmerte seg lett inn blant helgefilmene som jeg gjerne ser om og om igjen…"
 image: /wp-content/uploads/2012/05/super-8-620x413.jpg
+thumb: /assets/thumbs/2012-05-23-super-8-i-filmhylla.jpg
 date: 2012-05-23T11:10:13+00:00
 author: Anja Charlotte
 layout: post
@@ -27,6 +28,7 @@ tags:
   - Zach Mills
 rating: 10
 movie: "Super 8"
+
 ---
 **«Filmhylla mi» hjemme er ei hylle hvor bare gode filmer får plass og Super 8 sjarmerte seg lett inn blant helgefilmene som jeg gjerne ser om og om igjen, fordi det er en god blanding av et godt stykke arbeid av unge skuespillere og et monstermysterium.<!--more-->**
 

@@ -3,6 +3,7 @@ id: 6869
 title: Sterkt kostymedrama fra Danmark
 description: "Våre naboer i Danmark er etter min mening Skandinavias ukronte filmkonger, og med En kongelig affære viser Nicolai Arcel at han bør bli invitert på fest…"
 image: /wp-content/uploads/2012/09/glntwpf10-620x348.jpg
+thumb: /assets/thumbs/2012-09-11-sterk-kostymedrama-fra-danmark.jpg
 date: 2012-09-11T17:28:20+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Trine Dyrholm
 rating: 8
 movie: "En kongelig affære"
+
 ---
 **Våre naboer i Danmark er etter min mening Skandinavias ukronte filmkonger, og med En kongelig affære viser Nicolai Arcel at han bør bli invitert på fest med Von Trier og Refn.<!--more-->**
 

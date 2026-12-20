@@ -3,6 +3,7 @@ id: 792
 title: Slem lærer!
 description: "Cameron Diaz er troverdig som bortskjemt kjerring som kun er interessert i å finne seg en mann som kan ta vare på hu. Men rollen hun har fått er ikke…"
 image: /wp-content/uploads/2011/09/cameron-diaz-bad-teacher-620x344.jpg
+thumb: /assets/thumbs/2011-09-08-slem-laerer.jpg
 date: 2011-09-08T11:20:57+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -15,6 +16,7 @@ tags:
   - Justin Timberlake
 rating: 5
 movie: "Bad Teacher"
+
 ---
 **Cameron Diaz er troverdig som bortskjemt kjerring som kun er interessert i å finne seg en mann som kan ta vare på hu. Men rollen hun har fått er ikke spesiell morsom.**
 <img class="alignnone size-large wp-image-827" src="/wp-content/uploads/2011/09/cameron-diaz-bad-teacher-620x344.jpg" alt="" width="400" height="253" /></a><a href="//filmbloggen.net/slem-laerer/cameron-diaz-bad-teacher/" rel="attachment wp-att-789"><br /> **Originaltittel: **Bad Teacher**

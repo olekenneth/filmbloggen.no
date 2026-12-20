@@ -3,6 +3,7 @@ id: 2439
 title: Klart for en ny spider-man film!
 description: "The Amazing Spider-Man har premiere 3. Juli på norske kinoer, og i den anledning tenkte jeg å sjekke hvordan stemningen er rundt den nye filmen."
 image: /wp-content/uploads/2012/02/amazing-spider-man-620x358.jpg
+thumb: /assets/thumbs/2012-02-10-klart-for-en-ny-spider-man-film.jpg
 date: 2012-02-10T15:05:19+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -14,6 +15,7 @@ tags:
   - Andrew Garfield
   - Emma Stone
   - Rhys Ifans
+
 ---
 **The Amazing Spider-Man har premiere 3. Juli på norske kinoer, og i den anledning tenkte jeg å sjekke hvordan stemningen er rundt den nye filmen.** <!--more-->
 

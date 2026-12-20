@@ -3,6 +3,7 @@ id: 2588
 title: En del drama og mye alkohol
 description: "The Rum Diary omhandler den amerikanske journalisten, Paul Kemp (Johnny Depp) som drar til Puerto Rico i 1960 for og begynne i en litt tvilsom avis."
 image: /wp-content/uploads/2012/02/the-rum-diary-620x412.jpg
+thumb: /assets/thumbs/2012-02-10-en-del-drama-og-mye-alkohol.jpg
 date: 2012-02-10T23:08:54+00:00
 author: Marius Roth
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Richard Jenkins
 rating: 8
 movie: "The Rum Diary"
+
 ---
 **The Rum Diary omhandler den amerikanske journalisten, Paul Kemp (Johnny Depp) som drar til Puerto Rico i 1960 for og begynne i en litt tvilsom avis. <!--more-->
 

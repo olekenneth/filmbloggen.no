@@ -3,6 +3,7 @@ id: 8245
 title: En unødvendig oppfølger
 description: "Underworld: Awakening skuffer, selv med rimelig lave forventninger. Hadde det ikke vært for gjensynet med Kate Beckinsale’s karakter Selene hadde ingen…"
 image: /wp-content/uploads/2012/11/bilde-05-620x311.jpg
+thumb: /assets/thumbs/2012-12-01-en-unodvendig-oppfolger.jpg
 date: 2012-12-01T13:09:26+00:00
 author: Karina
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Theo James
 rating: 4
 movie: "Underworld: Awakening"
+
 ---
 **Underworld: Awakening skuffer, selv med rimelig lave forventninger. Hadde det ikke vært for gjensynet med Kate Beckinsale’s karakter Selene hadde ingen sett koblingen med de tidligere filmene i det hele tatt.  <!--more-->**
 

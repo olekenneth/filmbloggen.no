@@ -3,6 +3,7 @@ id: 866
 title: Film For Faen!
 description: "Velkommen til den nye spalten her på Filmbloggen. Den heter enkelt og greit bare: «Film for faen» og skrives av Marthe. Til sin første film har hun valgt…"
 image: /wp-content/uploads/2011/09/s_nner_av_norge_513895m-620x413.jpg
+thumb: /assets/thumbs/2011-09-14-film-for-faen.jpg
 date: 2011-09-14T00:05:31+00:00
 author: Marthe
 layout: post
@@ -16,6 +17,7 @@ tags:
   - Trond Nilssen
 rating: 10
 movie: "Sønner av Norge"
+
 ---
 **Velkommen til den nye spalten her på Filmbloggen. Den heter enkelt og greit bare: «Film for faen» og skrives av Marthe. Til sin første film har hun valgt Sønner av Norge. ****Filmen er like sjokkerende som 70- og 80-tallet var i seg selv. Publikum ler seg gjennom scener som vi bare kunne drømme om – helt til de nå faktisk er å se på lerretet. **
 

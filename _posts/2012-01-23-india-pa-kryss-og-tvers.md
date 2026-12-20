@@ -3,6 +3,7 @@ id: 1948
 title: India på kryss og tvers
 description: "Tre brødre drar på en spirituell reise gjennom India for å knytte nye bånd slik at de igjen kan bli de brødrene de en gang var."
 image: /wp-content/uploads/2012/01/the_darjeeling_limited_movie_image_adrien_brody__jason_schwartzman_and_owen_wilson__1_.jpg
+thumb: /assets/thumbs/2012-01-23-india-pa-kryss-og-tvers.jpg
 date: 2012-01-23T14:10:58+00:00
 author: brennum
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Owen Wilson
 rating: 7
 movie: "The Darjeeling Limited"
+
 ---
 **Tre brødre drar på en spirituell reise gjennom India for å knytte nye bånd slik at de igjen kan bli de brødrene de en gang var. **
 

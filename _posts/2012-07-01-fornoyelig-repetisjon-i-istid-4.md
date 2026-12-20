@@ -3,6 +3,7 @@ id: 4600
 title: Fornøyelig repetisjon i Istid 4
 description: "Det er ikke overraskende at den høyst kommersielle Istid-serien fortsetter, men det som overrasket meg var hvor godt det fungerte. Til tross for ett par…"
 image: /wp-content/uploads/2012/07/20-620x310.jpg
+thumb: /assets/thumbs/2012-07-01-fornoyelig-repetisjon-i-istid-4.jpg
 date: 2012-07-01T11:59:12+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Sid
 rating: 7
 movie: "Ice Age 4: Continental Drift"
+
 ---
 **Det er ikke overraskende at den høyst kommersielle Istid-serien fortsetter, men det som overrasket meg var hvor godt det fungerte. Til tross for ett par problemer.<!--more-->**
 

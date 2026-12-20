@@ -3,6 +3,7 @@ id: 4818
 title: Galgenhumoristisk kortfilm om ambisjoner
 description: "Identiteten vår er ofte så sterkt knyttet til studier eller jobb at når vi ikke helt vet hva vi vil eller bør gjøre, så føler vi gjerne at vi ikke helt…"
 image: /wp-content/uploads/2012/07/Fröken-Märkvärdig-i-baren-620x437.jpg
+thumb: /assets/thumbs/2012-07-06-galgenhumoristisk-kortfilm-om-ambisjoner.jpg
 date: 2012-07-06T17:18:07+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Vanna Rosenberg
 rating: 9
 movie: "Fröken Märkvärdig & Karriären"
+
 ---
 <p style="text-align: left">
   <strong>Identiteten vår er ofte så sterkt knyttet til studier eller jobb at når vi ikke helt vet hva vi vil eller bør gjøre, så føler vi gjerne at vi ikke helt vet hvem vi <em>er</em> engang.</strong>

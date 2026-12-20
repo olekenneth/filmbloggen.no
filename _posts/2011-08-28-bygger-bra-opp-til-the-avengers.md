@@ -3,6 +3,7 @@ id: 775
 title: Bygger bra opp til The Avengers
 description: "Captain America: The First Avenger er på mange måter bare noe for å gi fansen noe å vente på fram til The Avengers i 2012. Men jeg koste meg jeg."
 image: /wp-content/uploads/2011/08/captain-america.jpg
+thumb: /assets/thumbs/2011-08-28-bygger-bra-opp-til-the-avengers.jpg
 date: 2011-08-28T21:01:07+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Tommy Lee Jones
 rating: 8
 movie: "Captain America: The First Avenger"
+
 ---
 **Captain America: The First Avenger er på mange måter bare noe for å gi fansen noe å vente på fram til The Avengers i 2012. Men jeg koste meg jeg.
 <img class="alignnone size-full wp-image-783" src="/wp-content/uploads/2011/08/captain-america.jpg" alt="" width="400" height="253" />

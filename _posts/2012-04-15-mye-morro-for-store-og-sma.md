@@ -3,6 +3,7 @@ id: 3042
 title: Mye moro for store og små
 description: "Steven Spielbergs tolkning av mesterdetektiven Tintin er særdeles presist og møysommelig laget – med tanke på karakterene, miljøet og den mystiske…"
 image: /wp-content/uploads/2012/04/the-adventures-of-tintin-movie-4-620x348.jpg
+thumb: /assets/thumbs/2012-04-15-mye-morro-for-store-og-sma.jpg
 date: 2012-04-15T15:24:19+00:00
 author: brennum
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Simon Pegg
   - Toby Jones
 rating: 8
+
 ---
 **Steven Spielbergs tolkning av mesterdetektiven Tintin er særdeles presist og møysommelig laget – med tanke på karakterene, miljøet og den mystiske stemningen som vi kjenner så godt igjen fra Tintin universet.<!--more-->**
 

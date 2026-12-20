@@ -3,6 +3,7 @@ id: 818
 title: Hodejegerne
 description: "Den nye norske storsatsingen «Hodejegerne» basert på Jo Nesbø’s bok med samme navn fungerer vanvittig bra. Jeg storkoste meg!"
 image: /wp-content/uploads/2011/09/hode-1.jpg
+thumb: /assets/thumbs/2011-09-07-hodejegerne.jpg
 date: 2011-09-07T13:25:02+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Synnøve Macody Lund
 rating: 9
 movie: "Hodejegerne"
+
 ---
 **Den nye norske storsatsingen «Hodejegerne» basert på Jo Nesbø’s bok med samme navn fungerer vanvittig bra. Jeg storkoste meg!**
 <img class="alignnone size-full wp-image-819" src="/wp-content/uploads/2011/09/hode-1.jpg" alt="" width="400" height="253" />

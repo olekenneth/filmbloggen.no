@@ -3,6 +3,7 @@ id: 2223
 title: Smarte Aper på Avveie
 description: "Det forskes på en medisin mot Alzheimers og aper blir brukt som forsøkskaniner. Bivirkningen av medisinen gjør apene smarte og lite forståelsesfulle…"
 image: /wp-content/uploads/2012/01/apes-rise-620x349.jpg
+thumb: /assets/thumbs/2012-02-03-smarte-aper-pa-avveie.jpg
 date: 2012-02-03T11:08:07+00:00
 author: brennum
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Tom Felton
   - Tyler Labine
 rating: 8
+
 ---
 **Det forskes på en medisin mot Alzheimers og aper blir brukt som forsøkskaniner. Bivirkningen av medisinen gjør apene smarte og lite forståelsesfulle. Aperevolusjonen er i gang.**
 

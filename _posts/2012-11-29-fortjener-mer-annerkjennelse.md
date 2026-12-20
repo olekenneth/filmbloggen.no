@@ -3,6 +3,7 @@ id: 8225
 title: Fortjener mer annerkjennelse
 description: "Black Death er en film som du sikkert ikke har hørt om. Til tross for et lite budsjett så er dette en skjult juvel som hadde fortjent mye mer."
 image: /wp-content/uploads/2012/11/blackdeath_009_682_1032865a-620x363.jpg
+thumb: /assets/thumbs/2012-11-29-fortjener-mer-annerkjennelse.jpg
 date: 2012-11-29T15:35:55+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Tygo Gernandt
 rating: 8
 movie: "Black Death"
+
 ---
 **Black Death er en film som du sikkert ikke har hørt om. Til tross for et lite budsjett så er dette en skjult juvel som hadde fortjent mye mer.<!--more-->**
 

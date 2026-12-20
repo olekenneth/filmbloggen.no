@@ -3,6 +3,7 @@ id: 8079
 title: Tingeling som ingeniør
 description: "Vingenes hemmelighet er den nyeste i rekken av de kreative, engasjerende filmene som forteller oss om hva Tingeling gjør på når hun ikke henger rundt med…"
 image: /wp-content/uploads/2012/11/tingeling41.jpg
+thumb: /assets/thumbs/2012-11-21-tingeling-som-ingenior.jpg
 date: 2012-11-21T02:15:19+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -44,6 +45,7 @@ tags:
   - vinter
 rating: 8
 movie: "Tinker Bell: Secrets of the Wings"
+
 ---
 **_Vingenes hemmelighet_ ** **er den nyeste i rekken av de kreative, engasjerende filmene som forteller oss om hva Tingeling gjør på når hun ikke henger rundt med Peter Pan. Hun er ingeniør. <!--more-->**
 

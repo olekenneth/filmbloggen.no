@@ -3,12 +3,14 @@ id: 9469
 title: Stor Beautiful Creatures-konkurranse
 description: "Fem heldige personer kan vinne to kinobilletter og en bok fra Beatiful Creatures hver!"
 image: /wp-content/uploads/2013/01/vxabeny8-620x412.jpg
+thumb: /assets/thumbs/2013-01-17-stor-beautiful-creatures-konkurranse.jpg
 date: 2013-01-17T15:28:39+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2013/01/17/stor-beautiful-creatures-konkurranse/
 categories:
   - Konkurranser
+
 ---
 **Fem heldige personer kan vinne to kinobilletter og en bok fra Beatiful Creatures hver!<!--more-->
 

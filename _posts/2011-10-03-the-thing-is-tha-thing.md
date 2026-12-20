@@ -3,6 +3,7 @@ id: 1255
 title: '«The Thing» er tingen!'
 description: "For første gang i historien har vi et stor hollywoodsatsing med mange norske skuespillere. «The Thing» har premiere på norske kinoer 28. oktober."
 image: /wp-content/uploads/2011/10/ovbttgr2-620x413.jpg
+thumb: /assets/thumbs/2011-10-03-the-thing-is-tha-thing.jpg
 date: 2011-10-03T14:12:37+00:00
 author: Anja Charlotte
 layout: post
@@ -14,6 +15,7 @@ tags:
   - antarktis
   - Nordmenn
   - skrekkfilm
+
 ---
 **For første gang i historien har vi et stor hollywoodsatsing med mange norske skuespillere. «The Thing» har premiere på norske kinoer 28. oktober.<!--more-->**
 

@@ -3,6 +3,7 @@ id: 6491
 title: Strålende norsk kammerspill i Kon-Tiki
 description: "Den norske filmtilstanden har vært et hett tema de siste ukene og Kon-Tiki kaster seg inn i diskusjonene på en ypperlig måte."
 image: /wp-content/uploads/2012/08/ahmxosc44-620x348.jpg
+thumb: /assets/thumbs/2012-08-21-stralende-norsk-kammerspill-i-kon-tiki.jpg
 date: 2012-08-21T18:32:20+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Tobias Sentelmann
 rating: 9
 movie: "Kon-Tiki"
+
 ---
 **Den norske filmtilstanden har vært et hett tema de siste ukene og Kon-Tiki kaster seg inn i diskusjonene på en ypperlig måte.<!--more-->**
 

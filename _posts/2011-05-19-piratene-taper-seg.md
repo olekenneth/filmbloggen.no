@@ -3,6 +3,8 @@ id: 338
 title: Piratene taper seg
 description: "Nye Pirates of the Caribbean-filmen er ikke bedre enn helt OK."
 image: /wp-content/uploads/2011/05/pirates-of-the-caribbean-1024x682.jpg
+thumb: /assets/thumbs/2011-05-19-piratene-taper-seg.jpg
+hero: /assets/thumbs/2011-05-19-piratene-taper-seg-l.jpg
 date: 2011-05-19T14:29:02+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +23,7 @@ tags:
   - Richard Griffiths
   - Rob Marshall
   - Stephen Graham
+
 ---
 **Nye Pirates of the Caribbean-filmen er ikke bedre enn helt OK.**
 [<img class="alignnone size-large wp-image-340" src="/wp-content/uploads/2011/05/pirates-of-the-caribbean-1024x682.jpg" alt="" width="620" height="412" />](/wp-content/uploads/2011/05/pirates-of-the-caribbean.jpg)

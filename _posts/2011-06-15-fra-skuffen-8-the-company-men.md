@@ -3,6 +3,7 @@ id: 415
 title: 'Fra skuffen: The Company Men'
 description: "Jeg har valgt meg ut The Company Men denne uka. En film om finanskrisa og hvordan den traff mange veldig hardt."
 image: /wp-content/uploads/2011/06/the-company-men1-620x412.jpg
+thumb: /assets/thumbs/2011-06-15-fra-skuffen-8-the-company-men.jpg
 date: 2011-06-15T15:56:07+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Tommy Lee Jones
 rating: 7
 movie: "The Company Men"
+
 ---
 **Jeg har valgt meg ut The Company Men denne uka. En film om finanskrisa og hvordan den traff mange veldig hardt.**<!--more-->
 

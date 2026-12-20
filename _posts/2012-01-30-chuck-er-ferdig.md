@@ -3,6 +3,7 @@ id: 2135
 title: Chuck er ferdig
 description: "Den populære tv-serien Chuck sendte sine to siste episoder fredag kveld."
 image: /wp-content/uploads/2012/01/chuck-season-5-cast.jpg
+thumb: /assets/thumbs/2012-01-30-chuck-er-ferdig.jpg
 date: 2012-01-30T17:32:32+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +17,7 @@ tags:
   - joshua gomez
   - Yvonne Strahovski
   - zachary levi
+
 ---
 **Den populære tv-serien Chuck sendte sine to siste episoder fredag kveld.<!--more-->
 

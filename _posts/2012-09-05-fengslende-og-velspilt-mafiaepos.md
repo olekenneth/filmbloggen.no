@@ -3,6 +3,7 @@ id: 6808
 title: Fengslende og velspilt mafiaepos
 description: "John Hillcoat er i ferd med å etablere seg som en av filmbransjens største leverandører av mørke, voldelige filmepos."
 image: /wp-content/uploads/2012/09/kctxhcr6-620x407.jpg
+thumb: /assets/thumbs/2012-09-05-fengslende-og-velspilt-mafiaepos.jpg
 date: 2012-09-05T12:36:00+00:00
 author: anders
 layout: post
@@ -13,6 +14,7 @@ categories:
   - Drama
 rating: 9
 movie: "Lawless"
+
 ---
 **John Hillcoat er i ferd med å etablere seg som en av filmbransjens største leverandører av mørke, voldelige filmepos.**
 

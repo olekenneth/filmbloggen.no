@@ -3,6 +3,7 @@ id: 3492
 title: Elsk meg igjen
 description: "The Vow er en ålreit jentefilm. Den prøvde å være noe mer, men mislykkes."
 image: /wp-content/uploads/2012/05/the-vow-620x413.jpg
+thumb: /assets/thumbs/2012-05-16-elsk-meg-igjen.jpg
 date: 2012-05-16T11:42:07+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Scott Speedman
 rating: 5
 movie: "The Vow"
+
 ---
 **The Vow er en ålreit jentefilm. Den prøvde å være noe mer, men mislykkes.<!--more-->**
 

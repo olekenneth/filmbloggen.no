@@ -3,6 +3,7 @@ id: 3858
 title: En ekte actionheltinne, basert på skuespillerinnen selv
 description: "Haywire slippes på Blu-Ray og DVD den 6. juni. Er dette noe du bør skaffe deg til samlingen din?"
 image: /wp-content/uploads/2012/05/haywire-620x412.jpg
+thumb: /assets/thumbs/2012-05-31-en-ekte-actionheltinne-basert-pa-skuespillerinnen-selv.jpg
 date: 2012-05-31T12:51:18+00:00
 author: Eileen
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Michael Fassbender
 rating: 7
 movie: "Haywire"
+
 ---
 **Haywire slippes på Blu-Ray og DVD den 6. juni. Er dette noe du bør skaffe deg til samlingen din?<!--more-->**
 

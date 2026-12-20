@@ -3,6 +3,7 @@ id: 2758
 title: Vil lage Hollywood-versjon av Hodejegerne
 description: "Mark Wahlberg er helt frelst etter å ha sett «Hodejegerne», og er fast bestemt på å få spille i og produsere en amerikansk versjon."
 image: /wp-content/uploads/2012/02/mark-wahlberg-poster-56b1b-620x414.jpg
+thumb: /assets/thumbs/2012-02-26-vil-lage-hollywood-versjon-av-hodejegerne.jpg
 date: 2012-02-26T13:19:03+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/02/26/vil-lage-hollywood-versjon-av-hodejegerne/
 categories:
   - Nyheter
   - Ukategorisert
+
 ---
 **Mark Wahlberg er helt frelst etter å ha sett «Hodejegerne», og er fast bestemt på å få spille i og produsere en amerikansk versjon.** <!--more-->
 

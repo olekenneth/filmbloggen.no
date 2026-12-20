@@ -3,6 +3,7 @@ id: 5582
 title: En verdig konklusjon av Batman-trilogien
 description: "Det har vært umulig å overse at The Dark Knight Rises hadde Norgespremiere forrige uke. Her vurderer jeg Christopher Nolans store filmepos som helhetlig…"
 image: /wp-content/uploads/2012/07/9-620x310.jpg
+thumb: /assets/thumbs/2012-07-31-en-verdig-konklusjon-av-batman-trilogien.jpg
 date: 2012-07-31T21:22:51+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -27,6 +28,7 @@ tags:
   - Morgan Freeman
   - The Dark Knight Rises
   - Tom Hardy
+
 ---
 **Det har vært umulig å overse at The Dark Knight Rises hadde Norgespremiere forrige uke. Her vurderer jeg Christopher Nolans store filmepos som helhetlig filmunderholdning og verdig konklusjon for den publikums- og kritikerroste Batman-trilogien.<!--more-->**
 

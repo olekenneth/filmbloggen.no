@@ -3,6 +3,7 @@ id: 7234
 title: Ninjaskilpaddene er tilbake
 description: "Teenage Mutant Ninja Turtles er et seiglivet konsept som stadig har returnert til popkulturbevisstheten siden oppstarten som tegneserie i 1984. Nå…"
 image: /wp-content/uploads/2012/09/teenage-mutant-ninja-turtles-2012-620x472.jpg
+thumb: /assets/thumbs/2012-09-29-ninjaskilpaddene-er-tilbake.jpg
 date: 2012-09-29T21:13:41+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -39,6 +40,7 @@ tags:
   - teenage mutant ninja turtles
   - tmnt
   - tv-serie
+
 ---
 **Teenage Mutant Ninja Turtles er et seiglivet konsept som stadig har returnert til popkulturbevisstheten siden oppstarten som tegneserie i 1984. Nå lanseres det enda en ny animasjonsserie.<!--more-->**
 

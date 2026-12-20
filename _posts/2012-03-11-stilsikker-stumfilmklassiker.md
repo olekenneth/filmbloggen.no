@@ -3,6 +3,7 @@ id: 2764
 title: Stilsikker Stumfilmklassiker
 description: "The Artist vant Oscar for beste film i år og det forundrer meg ikke. Den er genuint underholdende, stilistisk gjennomført og banebrytende på mange plan."
 image: /wp-content/uploads/2012/03/the_artist_3-620x360.jpg
+thumb: /assets/thumbs/2012-03-11-stilsikker-stumfilmklassiker.jpg
 date: 2012-03-11T15:43:56+00:00
 author: brennum
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Penelope Ann Miller
 rating: 10
 movie: "The Artist"
+
 ---
 **The Artist vant Oscar for beste film i år og det forundrer meg ikke. Den er genuint underholdende, stilistisk gjennomført og banebrytende på mange plan.**
 ****

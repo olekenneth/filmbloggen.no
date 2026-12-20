@@ -3,6 +3,7 @@ id: 43
 title: The Next Three Days (2010)
 description: "En av de mest krevende skuespillerne i Hollywood å jobbe med, men også den som leverer hver eneste gang. Jeg har tatt en kikk på Russel Crowe sin nyeste…"
 image: /wp-content/uploads/2011/04/the-next-three-days2-1-e1310635846545-620x366.jpg
+thumb: /assets/thumbs/2011-04-04-the-next-three-days-2010.jpg
 date: 2011-04-04T15:11:17+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -15,6 +16,7 @@ tags:
   - eliabeth banks
   - liam neeson
   - russel crowe
+
 ---
 **En av de mest krevende skuespillerne i Hollywood å jobbe med, men også den som leverer hver eneste gang. Jeg har tatt en kikk på Russel Crowe sin nyeste film, the next three days!**
 

@@ -3,6 +3,7 @@ id: 3208
 title: Ny Dark Knight Rises Trailer ute
 description: "The Dark Knight Rises har premiere på norske kinoer 20. juli og nå har det seg slik at det er kommet en ny trailer. Vi i Filmbloggen synes den ser meget…"
 image: /wp-content/uploads/2012/05/Bane-Batman-The-Dark-Knight-Rises-Tom-Hardy-2560x1600-620x387.jpg
+thumb: /assets/thumbs/2012-05-02-ny-dark-knight-rises-trailer-er-kommet.jpg
 date: 2012-05-02T11:52:42+00:00
 author: brennum
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/02/ny-dark-knight-rises-trailer-er-kommet/
 categories:
   - Nyheter
   - Trailere
+
 ---
 **The Dark Knight Rises har premiere på norske kinoer 20. juli og nå har det seg slik at det er kommet en ny trailer. Vi i Filmbloggen synes den ser meget lovende ut. Hva er din mening?**
 

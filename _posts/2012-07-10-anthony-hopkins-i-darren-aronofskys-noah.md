@@ -3,6 +3,7 @@ id: 4986
 title: Anthony Hopkins i Darren Aronofskys Noah
 description: "Jeg har fulgt Darren Aronofskys seneste prosjekt siden han utalte den første idéen."
 image: /wp-content/uploads/2012/07/41-620x412.jpg
+thumb: /assets/thumbs/2012-07-10-anthony-hopkins-i-darren-aronofskys-noah.jpg
 date: 2012-07-10T11:22:00+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Mathuselah
   - Noah
   - russel crowe
+
 ---
 **Jeg har fulgt Darren Aronofskys seneste prosjekt siden han utalte den første idéen. <!--more-->Nå begynner den endelig å ta form og det seneste er at Anthony Hopkins vil spille Mathuselah I Aronofskys bibelske film, Noah.
 

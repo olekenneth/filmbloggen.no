@@ -3,6 +3,7 @@ id: 7800
 title: Dyster og melankolsk 007
 description: "Filmen lykkes godt med å gå dypere inn i James Bonds fortid – hvor han kommer fra og hva som definerer ham som den personen han er. Sam Mendes gir oss en…"
 image: /wp-content/uploads/2012/10/bond21-620x413.jpg
+thumb: /assets/thumbs/2012-11-03-dyster-og-melankolsk-007.jpg
 date: 2012-11-03T13:20:10+00:00
 author: brennum
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Rory Kinnear
 rating: 9
 movie: "James Bond: Skyfall"
+
 ---
 **Filmen lykkes godt med å gå dypere inn i James Bonds fortid – hvor han kommer fra og hva som definerer ham som den personen han er. Sam Mendes gir oss en personlig, gripende og actionspekket Bond-thriller som kan sies å være en av de beste Bond-filmene på lenge.**
 

@@ -3,6 +3,7 @@ id: 2074
 title: Rocky uten regler
 description: "Warrior er en dramafilm om MMA-fighterne Brendan og Tommy Conlon sin vei til finalen i den tøffeste MMA-turneringen som noensinne er arrangert. Med Tom…"
 image: /wp-content/uploads/2012/01/warrior-620x393.jpg
+thumb: /assets/thumbs/2012-01-26-rocky-uten-regler.jpg
 date: 2012-01-26T11:30:48+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Tom Hardy
 rating: 8
 movie: "Warrior"
+
 ---
 **Warrior er en dramafilm om MMA-fighterne Brendan og Tommy Conlon sin vei til finalen i den tøffeste MMA-turneringen som noensinne er arrangert. Med Tom Hardy, Joel Edgerton og Nick Nolte.**<!--more-->
 

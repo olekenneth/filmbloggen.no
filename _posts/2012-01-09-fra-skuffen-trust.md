@@ -3,6 +3,7 @@ id: 1765
 title: 'Fra skuffen: Trust'
 description: "Etter en lang periode med eksamener og juleferie skal vi nå starte opp her på Filmbloggen igjen og vi skal igjen klare å publisere 1-2 artikler om dagen…"
 image: /wp-content/uploads/2012/01/Trust-620x413.jpg
+thumb: /assets/thumbs/2012-01-09-fra-skuffen-trust.jpg
 date: 2012-01-09T14:00:34+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Viola Davis
 rating: 8
 movie: "Trust"
+
 ---
 Etter en lang periode med eksamener og juleferie skal vi nå starte opp her på Filmbloggen igjen og vi skal igjen klare å publisere 1-2 artikler om dagen. Så nå er det bare å kikke innom hver dag! Den første «Fra skuffen» i 2012 er Trust med Clive Owen, Cathrine Keener og Liane Liberato.<!--more-->
 

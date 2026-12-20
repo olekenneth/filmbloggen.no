@@ -3,6 +3,7 @@ id: 7389
 title: Den intrikate kjærlighetsfortellingen i Final Cut
 description: "Det er ikke mange ukene til årets filmfestival i Bergen sparkes i gang, og i de siste ukene har vi sett programlisten bli fyldigere for hver uke som går…"
 image: /wp-content/uploads/2012/10/20120121-final-cut-holgyeim-es-uraim5-620x369.jpg
+thumb: /assets/thumbs/2012-10-03-den-intrikate-kjaerlighetsfortellingen-i-final-cut.jpg
 date: 2012-10-03T21:42:49+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -14,6 +15,7 @@ tags:
   - Final Cut
   - György Pálfi
   - Taxidermia
+
 ---
 **Det er ikke mange ukene til årets filmfestival i Bergen sparkes i gang, og i de siste ukene har vi sett programlisten bli fyldigere for hver uke som går. I dag kom det ytterlige 20 filmer på listen, blant dem en Ungarnsk film kalt, _Final Cut. _**
 

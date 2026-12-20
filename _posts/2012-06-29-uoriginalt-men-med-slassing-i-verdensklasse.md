@@ -3,6 +3,7 @@ id: 4567
 title: Uoriginalt, men med slåssing i verdensklasse
 description: "Jason Statham er tilbake i en av sine vanlige roller. Og i vanlig Statham-stil, leverer “Safe” på noen områder, men faller igjennom på andre."
 image: /wp-content/uploads/2012/06/tydleqo24-620x413.jpg
+thumb: /assets/thumbs/2012-06-29-uoriginalt-men-med-slassing-i-verdensklasse.jpg
 date: 2012-06-29T22:45:49+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Robert John Burke
 rating: 5
 movie: "Safe"
+
 ---
 **Jason Statham er tilbake i en av sine vanlige roller. Og i vanlig Statham-stil, leverer “Safe” på noen områder, men faller igjennom på andre.**<!--more-->
 

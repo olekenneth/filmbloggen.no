@@ -3,6 +3,7 @@ id: 764
 title: 'Fra skuffen #12: Any Given Sunday'
 description: "Det har vært en lang, død periode her på filmbloggen. Men tallene klarer på en eller annen syk måte å holde seg oppe. Nå har jeg flyttet til Volda og skal…"
 image: /wp-content/uploads/2011/08/Any-Given-Sunday-620x411.jpg
+thumb: /assets/thumbs/2011-08-26-fra-skuffen-12-any-given-sunday.jpg
 date: 2011-08-26T18:20:28+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -18,6 +19,7 @@ tags:
   - LL Cool J
 rating: 8
 movie: "Any Given Sunday"
+
 ---
 **Det har vært en lang, død periode her på filmbloggen. Men tallene klarer på en eller annen syk måte å holde seg oppe. Nå har jeg flyttet til Volda og skal prøve å komme tilbake for fullt. Kommer også til å bli mye mer filmnyheter i tiden framover.
 ** **<img class="alignnone size-large wp-image-767" src="/wp-content/uploads/2011/08/Any-Given-Sunday-620x411.jpg" alt="" width="400" height=""253" />

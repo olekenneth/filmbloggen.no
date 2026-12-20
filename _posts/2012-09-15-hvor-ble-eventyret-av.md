@@ -3,6 +3,7 @@ id: 7079
 title: Hvor ble eventyret av?
 description: "Dette var 1 time og 19 minutter med venting på at et eventyr skulle starte. Det kommer i alle fall godt med at det er en flott naken kvinne i hovedrollen."
 image: /wp-content/uploads/2012/09/2-620x348.jpg
+thumb: /assets/thumbs/2012-09-15-hvor-ble-eventyret-av.jpg
 date: 2012-09-15T15:31:39+00:00
 author: Karina
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Thriller
 rating: 5
 movie: "Thale"
+
 ---
 **Dette var 1 time og 19 minutter med venting på at et eventyr skulle starte. Det kommer i alle fall godt med at det er en flott naken kvinne i hovedrollen.<!--more-->**
 

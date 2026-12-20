@@ -3,12 +3,14 @@ id: 6793
 title: Disse har vunnet Kon-Tiki billetter!
 description: "Disse to har vunnet to kinobilletter til Kon-Tiki hver!"
 image: /wp-content/uploads/2012/08/kontiki-620x413.jpg
+thumb: /assets/thumbs/2012-09-04-disse-har-vunnet-kon-tiki-billetter.jpg
 date: 2012-09-04T20:03:54+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/09/04/disse-har-vunnet-kon-tiki-billetter/
 categories:
   - Konkurranser
+
 ---
 **Disse to har vunnet to kinobilletter til Kon-Tiki hver!**<!--more-->
 

@@ -3,6 +3,7 @@ id: 2841
 title: Skulle aldri sett dagens lys
 description: "Killers gir ingen mening og passer egentlig kun inn i en kategori. Og det er søppelkategorien."
 image: /wp-content/uploads/2012/03/killers-620x413.jpg
+thumb: /assets/thumbs/2012-03-12-skulle-aldri-sett-dagens-lys.jpg
 date: 2012-03-12T15:27:28+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Usher Raymond
 rating: 3
 movie: "Killers"
+
 ---
 **Killers gir ingen mening og passer egentlig kun inn i en kategori. Og det er søppelkategorien.**<!--more-->
 

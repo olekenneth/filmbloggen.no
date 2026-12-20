@@ -3,6 +3,7 @@ id: 6306
 title: Arnold Schwarzenegger er tilbake
 description: "Schwarzenegger har hovedrollen i den kommende filmen Last Stand sammen med blant andre Forest Whitaker, Johnny Knoxville, Peter Stormare og Rodrigo…"
 image: /wp-content/uploads/2012/08/the-last-stand-620x340.jpg
+thumb: /assets/thumbs/2012-08-24-arnold-schwarzenegger-er-tilbake.jpg
 date: 2012-08-24T12:12:30+00:00
 author: brennum
 layout: post
@@ -14,6 +15,7 @@ tags:
   - arnold Schwarzenegger. forest whitaker
   - johnny knoxville
   - Peter Stormare
+
 ---
 **Schwarzenegger har hovedrollen i den kommende filmen _Last Stand_ sammen med blant andre Forest Whitaker, Johnny Knoxville, Peter Stormare og Rodrigo Santoro. Det blir spennende å se hvorvidt Hollywood-debuten til Kim Ji-woon blir en suksess.<!--more-->**
 

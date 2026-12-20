@@ -3,6 +3,7 @@ id: 5337
 title: Blockbuster-kunst i The Dark Knight Rises
 description: "The Dark Knight Rises er den tredje og siste Batman-filmen fra Christopher Nolan. Det kan også diskuteres om det er den beste i mannens filmografi, men om…"
 image: /wp-content/uploads/2012/07/16-620x310.jpg
+thumb: /assets/thumbs/2012-07-24-blockbuster-kunst-i-the-dark-knight-rises.jpg
 date: 2012-07-24T17:01:47+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Tom Hardy
 rating: 10
 movie: "The Dark Knight Rises"
+
 ---
 **The Dark Knight Rises er den tredje og siste Batman-filmen fra Christopher Nolan. Det kan også diskuteres om det er den beste i mannens filmografi, men om den er det eller ei, er dette ordentlig Blockbuster-kunst.**
 <!--more-->

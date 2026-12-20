@@ -3,6 +3,7 @@ id: 4474
 title: 'Actionfylt «Safe House»'
 description: "Jeg må innrømme; jeg er actionjente fremfor klissekomedierfan. Og blant diverse filmer som Die Hard og Transporter har «Safe House» tatt en foreløpig…"
 image: /wp-content/uploads/2012/06/reynolds-620x310.jpg
+thumb: /assets/thumbs/2012-06-29-actionfylt-safe-house.jpg
 date: 2012-06-29T10:00:25+00:00
 author: Anja Charlotte
 layout: post
@@ -18,6 +19,7 @@ tags:
   - safe house
 rating: 10
 movie: "Safe House"
+
 ---
 **Jeg må innrømme; jeg er actionjente fremfor klissekomedierfan. Og blant diverse filmer som Die Hard og Transporter har «Safe House» tatt en foreløpig plass øverst på actionlista.<!--more-->**
 

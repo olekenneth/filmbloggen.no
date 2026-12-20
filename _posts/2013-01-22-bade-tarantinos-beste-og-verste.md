@@ -3,6 +3,7 @@ id: 9617
 title: Både Tarantinos beste og verste
 description: "«Django Unchained» byr på det beste arbeidet til Tarantino, DiCaprio og Waltz så langt i deres respektive karrierer, men filmen blir dessverre skadet av…"
 image: /wp-content/uploads/2013/01/13.jpg
+thumb: /assets/thumbs/2013-01-22-bade-tarantinos-beste-og-verste.jpg
 date: 2013-01-22T15:51:59+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Revervoir Dogs
 rating: 8
 movie: "Django Unchained"
+
 ---
 **«Django Unchained» byr på det beste arbeidet til Tarantino, DiCaprio og Waltz så langt i deres respektive karrierer, men filmen blir dessverre skadet av arbeidet til andre navn i rulleteksten.**
 

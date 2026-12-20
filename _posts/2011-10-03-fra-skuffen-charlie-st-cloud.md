@@ -3,6 +3,7 @@ id: 1246
 title: 'Fra skuffen: Charlie St. Cloud'
 description: "Det ser ut som om Zac Efron prøver å komme seg forbi stempelet som posterboy i Walt Disney-filmer. Han har fortsatt en lang vei å gå, men denne filmen er…"
 image: /wp-content/uploads/2011/10/sibrhem2-620x411.jpg
+thumb: /assets/thumbs/2011-10-03-fra-skuffen-charlie-st-cloud.jpg
 date: 2011-10-03T13:56:03+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Zac Efron
 rating: 6
 movie: "Charlie St. Cloud"
+
 ---
 ****Det ser ut som om Zac Efron prøver å komme seg forbi stempelet som posterboy i Walt Disney-filmer. Han har fortsatt en lang vei å gå, men denne filmen er ikke så dårlig som den fort kunne vært.![](//filmbloggen.net/wp-includes/js/tinymce/plugins/wordpress/img/trans.gif)<!--more-->****
 

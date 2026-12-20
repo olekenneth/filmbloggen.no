@@ -3,6 +3,7 @@ id: 5911
 title: Dataanimert ny-versjon av Total Recall
 description: "Selv med min milde optimisme er Total Recall en ytterst svak film på flere punkter."
 image: /wp-content/uploads/2012/08/11-001-620x412.jpg
+thumb: /assets/thumbs/2012-08-07-dataanimert-ny-versjon-av-total-recall.jpg
 date: 2012-08-07T20:29:05+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Total Recall
 rating: 4
 movie: "Total Recall"
+
 ---
 **Selv med min milde optimisme er _Total Recall_ en ytterst svak film på flere punkter.**
 

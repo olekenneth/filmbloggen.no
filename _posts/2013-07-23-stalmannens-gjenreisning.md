@@ -3,6 +3,8 @@ id: 10667
 title: Stålmannens gjenreisning
 description: "Zack Snyder & co gir oss en god dose superhelt-action med visuelt blendende effekter og gode skuespillerprestasjoner. Dessverre er filmen relativt…"
 image: /wp-content/uploads/2013/06/Man-of-Steel-Russell-Crowe-image-2.jpg
+thumb: /assets/thumbs/2013-07-23-stalmannens-gjenreisning.jpg
+hero: /assets/thumbs/2013-07-23-stalmannens-gjenreisning-l.jpg
 date: 2013-07-23T21:26:28+00:00
 author: brennum
 layout: post
@@ -27,6 +29,7 @@ tags:
   - Zack Snyder
 rating: 7
 movie: "Man of Steel"
+
 ---
 **Zack Snyder & co gir oss en god dose superhelt-action med visuelt blendende effekter og gode skuespillerprestasjoner. Dessverre er filmen relativt humørløs i dialog. Og det raske tempoet gjør dette til en kjapt glemt actionfilm.
 **

@@ -3,6 +3,7 @@ id: 3133
 title: Superheltene innfrir
 description: "Mannen bak Buffy – The Vampire Slayer står for regien i dette fyrverkeriet av en 3D-film. Han har ikke spart på kruttet, her finnes det både usannsynlig…"
 image: /wp-content/uploads/2012/04/the-avengers-photo-01-620x465.jpg
+thumb: /assets/thumbs/2012-04-29-superheltene-innfrir.jpg
 date: 2012-04-29T14:43:50+00:00
 author: brennum
 layout: post
@@ -27,6 +28,7 @@ tags:
   - Tom Hiddleston
 rating: 9
 movie: "The Avengers"
+
 ---
 **Mannen bak Buffy – The Vampire Slayer står for regien i dette fyrverkeriet av en 3D-film. Han har ikke spart på kruttet, her finnes det både usannsynlig gode effekter og en historie som overrasker og forbauser.**
 

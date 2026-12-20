@@ -3,12 +3,14 @@ id: 386
 title: Filmene du bør holde deg unna
 description: "Jeg har satt sammen en liste med de dårligste filmene jeg har sett i mitt liv. Kommer nok til å fylle på og/eller lage flere lister med dårlige filmer du…"
 image: /wp-content/uploads/2011/05/american-pie-book-of-love3-900x598-e1310571932338.jpg
+thumb: /assets/thumbs/2011-05-31-filmene-du-bor-holde-deg-unna.jpg
 date: 2011-05-31T14:27:42+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2011/05/31/filmene-du-bor-holde-deg-unna/
 categories:
   - Artikler
+
 ---
 Jeg har satt sammen en liste med de dårligste filmene jeg har sett i mitt liv. Kommer nok til å fylle på og/eller lage flere lister med dårlige filmer du ikke bør ta i med ildtang en gang.
 

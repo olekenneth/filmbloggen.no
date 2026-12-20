@@ -3,6 +3,7 @@ id: 6162
 title: Forlovelsen som varte for lenge
 description: "Langsom, mangelfull og toppet med klisjeer – The Five Year Engagement er som en skolerevy, sketch etter sketch, uten særlig formål for historien."
 image: /wp-content/uploads/2012/08/The-Five-Year-Engagement_03-620x413.jpg
+thumb: /assets/thumbs/2012-08-23-forlovelsen-som-varte-for-lenge.jpg
 date: 2012-08-23T12:36:23+00:00
 author: brennum
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Rhys Ifans
 rating: 4
 movie: "The five year engagement"
+
 ---
 **Langsom, mangelfull og toppet med klisjeer – The Five Year Engagement er som en skolerevy, sketch etter sketch, uten særlig formål for historien.** ****
 

@@ -3,6 +3,7 @@ id: 5162
 title: 'Topp 10: Superheltparodier (del 1)'
 description: "Sommertid er tid for superheltfilmer. Og superheltsjangeren er en perfekt grobunn for parodier."
 image: /wp-content/uploads/2012/07/mermaidman2.jpg
+thumb: /assets/thumbs/2012-07-23-topp-10-superheltparodier.jpg
 date: 2012-07-23T03:29:32+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -44,6 +45,7 @@ tags:
   - venture bros
   - wonder woman
   - zorro
+
 ---
 **Sommertid er tid for superheltfilmer. Og superheltsjangeren er en perfekt grobunn for parodier.<!--more-->**
 

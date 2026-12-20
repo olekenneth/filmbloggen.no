@@ -3,6 +3,7 @@ id: 1860
 title: Voksne mennesker med barnehjerner
 description: "Sperr øynene, barrikadér ørene og stapp en sokk i kjeften for sikkerhets skyld, denne filmen vil påføre deg ubegripelig stor skade dersom du våger å se…"
 image: /wp-content/uploads/2012/01/grown-ups-620x412.jpg
+thumb: /assets/thumbs/2012-01-13-voksne-mennesker-med-barnehjerner.jpg
 date: 2012-01-13T23:35:30+00:00
 author: brennum
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Steve Buscemi
 rating: 1
 movie: "Grown Ups"
+
 ---
 **Sperr øynene, barrikadér ørene og stapp en sokk i kjeften for sikkerhets skyld, denne filmen vil påføre deg ubegripelig stor skade dersom du våger å se den.<!--more-->
 

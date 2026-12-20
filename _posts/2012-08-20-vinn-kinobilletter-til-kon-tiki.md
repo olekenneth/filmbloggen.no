@@ -3,6 +3,7 @@ id: 6434
 title: Vinn kinobilletter til Kon-Tiki
 description: "Har du lyst til å se Norsk films nye storsatsing? Vinn billetter her."
 image: /wp-content/uploads/2012/08/kontiki-620x413.jpg
+thumb: /assets/thumbs/2012-08-20-vinn-kinobilletter-til-kon-tiki.jpg
 date: 2012-08-20T17:24:14+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -13,6 +14,7 @@ tags:
   - joachim rønning
   - kon-tiki
   - konkurranse
+
 ---
 **Har du lyst til å se Norsk films nye storsatsing? Vinn billetter her.**<!--more-->
 

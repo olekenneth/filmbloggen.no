@@ -3,6 +3,7 @@ id: 2137
 title: Filmbloggens topp 5 beste filmer i 2011
 description: "Filmbloggens skribenter har satt opp sine tre beste filmer fra 2011. Hva er din toppliste?"
 image: /wp-content/uploads/2012/01/topp3-test11-620x377.jpg
+thumb: /assets/thumbs/2012-01-31-filmbloggens-topp-5-beste-filmer-i-2011.jpg
 date: 2012-01-31T18:05:11+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -15,6 +16,7 @@ categories:
   - Romantisk
   - Sport
   - Thriller
+
 ---
 **Filmbloggens skribenter har satt opp sine tre beste filmer fra 2011. Hva er din toppliste?**<!--more-->
 

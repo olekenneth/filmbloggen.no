@@ -3,6 +3,7 @@ id: 9107
 title: Skuffelse fra begynnelse til slutt
 description: "Filmskaperne bak Texas Chainsaw 3D gjør en ny vri og lager en direkte oppfølger til den originale. Resultatet derimot er et uendelig stort gjesp."
 image: /wp-content/uploads/2013/01/bilde-texas-chainsaw-3D-01.jpg
+thumb: /assets/thumbs/2013-01-04-skuffelse-fra-begynnelse-til-slutt.jpg
 date: 2013-01-04T10:02:09+00:00
 author: Karina
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Tremaine Neverson
 rating: 1
 movie: "Texas Chainsaw 3D"
+
 ---
  **Filmskaperne bak Texas Chainsaw 3D gjør en ny vri og lager en direkte oppfølger til den originale. Resultatet derimot er et uendelig stort gjesp.<!--more-->**
 

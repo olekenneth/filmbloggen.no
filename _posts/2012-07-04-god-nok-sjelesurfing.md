@@ -3,6 +3,7 @@ id: 4668
 title: God nok Sjelesurfing
 description: "Soul Surfer er nå å finne på DVD og Blu-Ray. Det er en god familiefilm, men som blir litt for Hollywood-ifisert."
 image: /wp-content/uploads/2012/07/Soul-Surfer-Film-620x342.jpg
+thumb: /assets/thumbs/2012-07-04-god-nok-sjelesurfing.jpg
 date: 2012-07-04T11:46:28+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -27,6 +28,7 @@ tags:
   - Titus Kinimaka
 rating: 7
 movie: "Soul Surfer"
+
 ---
 **Soul Surfer er nå å finne på DVD og Blu-Ray. Det er en god familiefilm, men som blir litt for Hollywood-ifisert.<!--more-->
 

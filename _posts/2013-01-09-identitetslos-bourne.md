@@ -3,6 +3,7 @@ id: 9185
 title: Identitetsløs Bourne
 description: "The Bourne Legacy er den fjerde installasjonen i filmserien om Jason Bourne, og denne gangen har Matt Damon fått permisjon. Han er byttet ut med…"
 image: /wp-content/uploads/2013/01/xljyxdj1-620x413.jpg
+thumb: /assets/thumbs/2013-01-09-identitetslos-bourne.jpg
 date: 2013-01-09T20:51:57+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Oscar Isaac
   - Rachel Weisz
   - Scott Glenn
+
 ---
 **The Bourne Legacy er den fjerde installasjonen i filmserien om Jason Bourne, og denne gangen har Matt Damon fått permisjon. Han er byttet ut med Hollywoods nye kjeledegge, Jeremy Renner. Kjent som blant annet Hawkeye i storfilmen The Avengers. <!--more-->**
 

@@ -3,6 +3,7 @@ id: 4575
 title: Kjærlig byhyllest i To Rome with Love
 description: "To Rome with Love sklir inn i Woody Allens byhyllest-filmografi, men til tross for sjarm og humor når den ikke helt opp."
 image: /wp-content/uploads/2012/06/dlfcpbm4.jpg
+thumb: /assets/thumbs/2012-06-30-kjaerlig-byhyllest-i-to-rome-with-love.jpg
 date: 2012-06-30T10:00:35+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Woody Allen
 rating: 8
 movie: "To Rome with Love"
+
 ---
 **To Rome with Love sklir inn i Woody Allens byhyllest-filmografi, men til tross for sjarm og humor når den ikke helt opp.<!--more-->**
 

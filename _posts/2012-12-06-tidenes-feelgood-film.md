@@ -3,6 +3,7 @@ id: 8270
 title: Tidenes feelgood film
 description: "Veldig gode skuespillerprestasjoner og et solid og intuitivt manus gjør De Urørlige til en av tidenes beste feelgood-filmer."
 image: /wp-content/uploads/2012/12/Intouch2-620x395.jpg
+thumb: /assets/thumbs/2012-12-06-tidenes-feelgood-film.jpg
 date: 2012-12-06T19:30:45+00:00
 author: brennum
 layout: post
@@ -25,6 +26,7 @@ tags:
   - Omar Sy
 rating: 10
 movie: "Intouchables"
+
 ---
 **Veldig gode skuespillerprestasjoner og et solid og intuitivt manus gjør De Urørlige til en av tidenes beste feelgood-filmer.**
 ****

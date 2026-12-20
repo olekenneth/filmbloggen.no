@@ -3,12 +3,14 @@ id: 995
 title: Klassikere i nytt format
 description: "Høsten er kommet, og det er på tide å krype under teppet med popcorn i den ene hånden og fjernkontrollen i den andre. Det er mange relanseringer av filmer…"
 image: /wp-content/uploads/2011/09/bluracollage.jpg
+thumb: /assets/thumbs/2011-09-22-klassikere-i-nytt-format.jpg
 date: 2011-09-22T15:25:59+00:00
 author: Eileen
 layout: post
 permalink: /2011/09/22/klassikere-i-nytt-format/
 categories:
   - Artikler
+
 ---
 **Høsten er kommet, og det er på tide å krype under teppet med popcorn i den ene hånden og fjernkontrollen i den andre. Det er mange relanseringer av filmer denne høsten, og her er noen vi mener du bør skaffe deg.**
 

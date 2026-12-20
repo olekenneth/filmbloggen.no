@@ -3,12 +3,14 @@ id: 4537
 title: Vinnerne av SAFE-konkurransen
 description: "Klikk deg inn for å se hvem som vant vår store SAFE-konkurranse!"
 image: /wp-content/uploads/2012/06/jason-statham-safe.jpg
+thumb: /assets/thumbs/2012-06-29-vinnerne-av-safe-konkurransen.jpg
 date: 2012-06-29T15:03:30+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/06/29/vinnerne-av-safe-konkurransen/
 categories:
   - Konkurranser
+
 ---
 **Klikk deg inn for å se hvem som vant vår store SAFE-konkurranse!**<!--more-->
 

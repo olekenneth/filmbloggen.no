@@ -3,6 +3,7 @@ id: 1402
 title: Barnepiken
 description: "I Barnepiken følger vi Skeeter, Aibileen og Minny – tre veldig ulike og ekstraordinære kvinner i 60-tallets Mississippi som danner et usannsynlig vennskap…"
 image: /wp-content/uploads/2011/10/Barnepiken_219523o.jpg
+thumb: /assets/thumbs/2011-10-12-film-for-faen-barnepiken.jpg
 date: 2011-10-12T00:54:25+00:00
 author: Marthe
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Viola Davis
 rating: 8
 movie: "The Help"
+
 ---
 **I Barnepiken følger vi Skeeter, Aibileen og Minny – tre veldig ulike og ekstraordinære kvinner i 60-tallets Mississippi som danner et usannsynlig vennskap gjennom et hemmelig skriveprosjekt som bryter samfunnsmessige regler og setter dem alle i fare.<!--more-->**
 

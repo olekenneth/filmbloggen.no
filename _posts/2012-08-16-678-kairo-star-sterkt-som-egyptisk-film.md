@@ -3,6 +3,7 @@ id: 6174
 title: 678 Kairo står sterkt som egyptisk film
 description: "678 Kairo er et sterkt egyptisk samfunnsdrama som følger tre kvinners opprør mot seksuell trakassering og kvinnediskriminering."
 image: /wp-content/uploads/2012/08/11-002-620x310.jpg
+thumb: /assets/thumbs/2012-08-16-678-kairo-star-sterkt-som-egyptisk-film.jpg
 date: 2012-08-16T13:03:39+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Nelly Karim
 rating: 7
 movie: "678"
+
 ---
 **678 Kairo er et sterkt egyptisk samfunnsdrama som følger tre kvinners opprør mot seksuell trakassering og kvinnediskriminering. <!--more-->**
 

@@ -3,6 +3,7 @@ id: 10885
 title: Klisjéfri og fantastisk
 description: "Harrison Ford har sin beste rolle i «42» siden Indiana Jones og Han Solo. Han er rett og slett spektakulær i denne fortellingen om Jackie Robinson."
 image: /wp-content/uploads/2014/04/filmbloggen-42-620x409.jpg
+thumb: /assets/thumbs/2014-04-17-klisjefri-og-fantastisk.jpg
 date: 2014-04-17T20:48:38+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -30,6 +31,7 @@ tags:
   - Toby Huss
 rating: 9
 movie: "42"
+
 ---
 **Harrison Ford har sin beste rolle i «42» siden Indiana Jones og Han Solo. Han er rett og slett spektakulær i denne fortellingen om Jackie Robinson. <!--more-->**
 

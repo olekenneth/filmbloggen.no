@@ -3,6 +3,7 @@ id: 4276
 title: 'Charlie Sheen i Robert Rodriguez’ nye film'
 description: "Det er bekreftet at Charlie Sheen er med i Robert Rodriguez’ nye film Machete Kills (oppfølgeren til Machete fra 2010). Den kommer på kino i 2013."
 image: /wp-content/uploads/2012/06/Charlie-Sheen-charlie-sheen-17776967-1024-768-620x465.jpg
+thumb: /assets/thumbs/2012-06-23-charlie-sheen-i-robert-rodriguez-nye-film.jpg
 date: 2012-06-23T14:28:03+00:00
 author: brennum
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/06/23/charlie-sheen-i-robert-rodriguez-nye-film/
 categories:
   - Artikler
   - Nyheter
+
 ---
 **Det er bekreftet at Charlie Sheen er med i Robert Rodriguez’ nye film _Machete Kills_ (oppfølgeren til Machete fra 2010). Den kommer på kino i 2013.**
 

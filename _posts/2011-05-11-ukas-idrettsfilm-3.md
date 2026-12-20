@@ -3,6 +3,7 @@ id: 265
 title: 'Ukas Idrettsfilm #4: Glory Road'
 description: "Denne uka har jeg valgt ut Glory Road som Ukas Idrettsfilm."
 image: /wp-content/uploads/2011/05/glory-road-poster.jpg
+thumb: /assets/thumbs/2011-05-11-ukas-idrettsfilm-3.jpg
 date: 2011-05-11T14:05:10+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -29,6 +30,7 @@ tags:
   - Red West
   - Sam Jones III
   - Schin A.S. Kerr
+
 ---
 **Denne uka har jeg valgt ut Glory Road som Ukas Idrettsfilm.
 [<img class="alignnone size-medium wp-image-267" src="/wp-content/uploads/2011/05/glory-road-poster.jpg?w=300" alt="" width="563" height="315" />](/wp-content/uploads/2011/05/glory-road-poster.jpg)**

@@ -3,6 +3,7 @@ id: 10057
 title: 40 minutter for lang
 description: "Judd Apatow gir oss en banal skildring av fedre i 40-årsalderen – alt fra deres pinlige legetimer til deres sexvaner."
 image: /wp-content/uploads/2013/03/This-is-40-4-620x412.jpg
+thumb: /assets/thumbs/2013-05-04-40-minutter-for-lang.jpg
 date: 2013-05-04T15:17:03+00:00
 author: brennum
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Paul Rudd
 rating: 5
 movie: "This is 40"
+
 ---
 **Judd Apatow gir oss en banal skildring av fedre i 40-årsalderen – alt fra deres pinlige legetimer til deres sexvaner.
 <!--more-->**

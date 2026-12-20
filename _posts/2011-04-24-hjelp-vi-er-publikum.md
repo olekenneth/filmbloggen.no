@@ -3,6 +3,8 @@ id: 227
 title: Hjelp, vi er publikum!
 description: "Ja, det var faktisk en tanke som streifet meg mens jeg satt i salen på Klingenberg Kino. (Anmeldelse av Hjelp, vi er russ!)"
 image: /wp-content/uploads/2011/04/hjelp-vi-er-russ-1024x682.jpg
+thumb: /assets/thumbs/2011-04-24-hjelp-vi-er-publikum.jpg
+hero: /assets/thumbs/2011-04-24-hjelp-vi-er-publikum-l.jpg
 date: 2011-04-24T20:56:55+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -22,6 +24,7 @@ tags:
   - Marte Aunemo
   - norsk
   - Vinh Duy Nguyen
+
 ---
 **Ja, det var faktisk en tanke som streifet meg mens jeg satt i salen på Klingenberg Kino.**
 (Anmeldelse av Hjelp, vi er russ!)

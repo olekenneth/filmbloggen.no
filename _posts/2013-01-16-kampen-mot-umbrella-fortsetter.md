@@ -3,6 +3,7 @@ id: 9408
 title: Kampen mot Umbrella fortsetter
 description: "Milla Jovovich er tilbake som Alice i Resident Evil: Retribution og banker som vanlig en hel haug med zombier og rare mutanter. Overraskende nok så hever…"
 image: /wp-content/uploads/2013/01/Bilde-02-620x310.jpg
+thumb: /assets/thumbs/2013-01-16-kampen-mot-umbrella-fortsetter.jpg
 date: 2013-01-16T19:35:21+00:00
 author: Karina
 layout: post
@@ -21,6 +22,7 @@ tags:
   - TV-spill
 rating: 9
 movie: "Resident Evil: Retribution"
+
 ---
 **Milla Jovovich er tilbake som Alice i Resident Evil: Retribution og banker som vanlig en hel haug med zombier og rare mutanter. Overraskende nok så hever film nummer fem i serien nivået. **<!--more-->
 

@@ -3,6 +3,7 @@ id: 981
 title: Kidnappes ut av twilightuniverset
 description: "Mange forbinder nok Taylor Lautner med Twilight ettersom han har tatt over mange ungjenters hjerter ved å spille den sjalu varulven i vampyruniverset…"
 image: /wp-content/uploads/2011/09/TaylorLautner1096-620x464.jpg
+thumb: /assets/thumbs/2011-09-22-kidnappes-ut-av-twilightuniverset.jpg
 date: 2011-09-22T12:14:43+00:00
 author: Anja Charlotte
 layout: post
@@ -14,6 +15,7 @@ tags:
   - Michael Nyqvist
   - Sigourney Weaver
   - Taylor Lautner
+
 ---
 **Mange forbinder nok Taylor Lautner med Twilight** ettersom han har tatt over mange ungjenters hjerter ved å spille den sjalu varulven i vampyruniverset. Denne gangen kidnappes han inn i en ny verden.
 <img class="alignnone size-large wp-image-985" src="/wp-content/uploads/2011/09/TaylorLautner1096-620x464.jpg" alt="" width="620" height="464" />

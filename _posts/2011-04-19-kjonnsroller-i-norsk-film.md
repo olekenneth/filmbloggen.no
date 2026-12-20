@@ -3,12 +3,14 @@ id: 214
 title: Kjønnsroller i norsk film
 description: "Jeg kom over denne artikkelen skrevet av Lars Ole Kristiansen for «Ny Tid» og gitt ut på Montages sine hjemmesider."
 image: /wp-content/uploads/2011/04/fatso.jpg
+thumb: /assets/thumbs/2011-04-19-kjonnsroller-i-norsk-film.jpg
 date: 2011-04-19T11:30:53+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2011/04/19/kjonnsroller-i-norsk-film/
 categories:
   - Artikler
+
 ---
 **Jeg kom over denne artikkelen skrevet av Lars Ole Kristiansen for «Ny Tid» og gitt ut på Montages sine hjemmesider.**
 

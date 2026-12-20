@@ -3,12 +3,14 @@ id: 4628
 title: Vinnerne av Prometheus-konkurransen
 description: "Klikk deg inn for å se riktige svar og hvem som vant Prometheus-stæsj!"
 image: /wp-content/uploads/2012/07/prometheus-stæsj-620x465.jpg
+thumb: /assets/thumbs/2012-07-01-vinnerne-av-prometheus-konkurransen.jpg
 date: 2012-07-01T15:24:00+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/07/01/vinnerne-av-prometheus-konkurransen/
 categories:
   - Konkurranser
+
 ---
 **Klikk deg inn for å se riktige svar og hvem som vant Prometheus-stæsj!**<!--more-->
 

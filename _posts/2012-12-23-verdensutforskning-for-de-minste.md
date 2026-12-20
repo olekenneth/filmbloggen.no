@@ -3,6 +3,7 @@ id: 9004
 title: Verdensutforskning for de minste
 description: "Lotte og månesteinens hemmelighet er søt, uskyldig og ikke særlig utfordrende, men tar deg samtidig med på en eventyrreise spekket med kreative og…"
 image: /wp-content/uploads/2012/12/Lotte4.jpg
+thumb: /assets/thumbs/2012-12-23-verdensutforskning-for-de-minste.jpg
 date: 2012-12-23T06:28:34+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -42,6 +43,7 @@ tags:
   - Ulla Marie Broch
 rating: 8
 movie: "Lotte ja kuukivi saladus"
+
 ---
 **_Lotte og månesteinens hemmelighet_** **er søt, uskyldig og ikke særlig utfordrende, men tar deg samtidig med på en eventyrreise spekket med kreative og overraskende konsepter.<!--more-->**
 

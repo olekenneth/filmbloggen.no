@@ -3,6 +3,7 @@ id: 4848
 title: Nydelig innblikk i en uvant tilværelse
 description: "Fortryllende vakkert filmet, detaljrik skildring (av India) og et interessant ensamble med eldre mennesker – som alle og en hver har sine holdninger og…"
 image: /wp-content/uploads/2012/07/best-exotic-marigold05-620x413.jpg
+thumb: /assets/thumbs/2012-07-14-nydelig-innblikk-i-en-uvant-tilvaerelse.jpg
 date: 2012-07-14T14:30:16+00:00
 author: brennum
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Tom Wilkinson
 rating: 7
 movie: "The Best Exotic Marigold Hotel"
+
 ---
 **Fortryllende vakkert filmet, detaljrik skildring (av India) og et interessant ensamble med eldre mennesker – som alle og en hver har sine holdninger og forhold til det eksotiske landet. Denne er verdt å få med seg.**
 ****

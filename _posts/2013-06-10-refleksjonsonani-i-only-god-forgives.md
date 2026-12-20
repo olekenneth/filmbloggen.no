@@ -3,6 +3,8 @@ id: 10459
 title: Refleksjonsonani i Only God Forgives
 description: "Nicolas Winding Refn og Ryan Gosling er tilbake ilag for å ta oss med på en reise til Bangkoks neonbelyste gater. Fungerer det, eller onanerer Refn til…"
 image: /wp-content/uploads/2013/06/Only-God-Forgives1.jpg
+thumb: /assets/thumbs/2013-06-10-refleksjonsonani-i-only-god-forgives.jpg
+hero: /assets/thumbs/2013-06-10-refleksjonsonani-i-only-god-forgives-l.jpg
 date: 2013-06-10T13:15:24+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -22,6 +24,7 @@ tags:
   - Vithaya Pansringarm
 rating: 7
 movie: "Only God Forgives"
+
 ---
 **Nicolas Winding Refn og Ryan Gosling er tilbake ilag for å ta oss med på en reise til Bangkoks neonbelyste gater. Fungerer det, eller onanerer Refn til sin egen regissørrefleksjon?**
 

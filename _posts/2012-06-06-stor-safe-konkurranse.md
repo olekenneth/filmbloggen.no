@@ -3,12 +3,14 @@ id: 3972
 title: Stor SAFE-konkurranse!
 description: "Jason Statham er klar med ny film. I kjent Statham-stil banker han opp alt og alle. Vinn billetter til SAFE og en haug med gamle Statham-filmer."
 image: /wp-content/uploads/2012/06/jason-statham-safe.jpg
+thumb: /assets/thumbs/2012-06-06-stor-safe-konkurranse.jpg
 date: 2012-06-06T16:47:20+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/06/06/stor-safe-konkurranse/
 categories:
   - Konkurranser
+
 ---
 **Jason Statham er klar med ny film. I kjent Statham-stil banker han opp alt og alle. Vinn billetter til SAFE og en haug med gamle Statham-filmer.<!--more-->**
 

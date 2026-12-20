@@ -3,6 +3,8 @@ id: 9789
 title: Stem nei under Oscar-seremonien
 description: "En historie som er verdt å ha kjennskap til, fortalt på en ypperlig måte."
 image: /wp-content/uploads/2013/02/8.jpg
+thumb: /assets/thumbs/2013-02-06-stem-nei-under-oscar-seremonien.jpg
+hero: /assets/thumbs/2013-02-06-stem-nei-under-oscar-seremonien-l.jpg
 date: 2013-02-06T17:56:36+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -18,6 +20,7 @@ tags:
   - Stem Nei
 rating: 7
 movie: "No"
+
 ---
 **En historie som er verdt å ha kjennskap til, fortalt på en ypperlig måte. **
 

@@ -3,6 +3,7 @@ id: 724
 title: Harry Potter æraen er over
 description: "Ventetiden for alle blodfanene er over og flesteparten av de mest hardbarka har allerede klart å få sett den i løpet av dette første døgnet. Er du som meg…"
 image: /wp-content/uploads/2011/07/Harry-Potter-and-The-Deathly-Hallows-Part-2-Wallpapers-6-620x387.jpg
+thumb: /assets/thumbs/2011-07-15-harry-potter-aeraen-er-over.jpg
 date: 2011-07-15T18:15:04+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Rupert Grint
 rating: 8
 movie: "Harry Potter og dødstalismanene - Del 2"
+
 ---
 **Ventetiden for alle blodfanene er over og flesteparten av de mest hardbarka har allerede klart å få sett den i løpet av dette første døgnet. Er du som meg og aldri har klart å bli massivt engasjert i filmene?
 [<img class="alignnone size-large wp-image-746" title="Harry-Potter-and-The-Deathly-Hallows-Part-2-Wallpapers-6" src="/wp-content/uploads/2011/07/Harry-Potter-and-The-Deathly-Hallows-Part-2-Wallpapers-6-620x387.jpg" alt="" width="620" height="387" />](/wp-content/uploads/2011/07/Harry-Potter-and-The-Deathly-Hallows-Part-2-Wallpapers-6.jpg)

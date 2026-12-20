@@ -3,6 +3,7 @@ id: 1731
 title: 'Film For Faen: Cold Mountain'
 description: "Cold Mountain er en gripende kjærlighetshistorie fra borgerkrigen i USA mellom nord og sør statene, mellom to unge mennesker som knapt har vekslet ord med…"
 image: /wp-content/uploads/2011/11/Cold-Mountain-1-620x410.jpg
+thumb: /assets/thumbs/2011-11-09-film-for-faen-cold-mountain.jpg
 date: 2011-11-09T00:14:00+00:00
 author: Marthe
 layout: post
@@ -12,6 +13,7 @@ categories:
   - Romantisk
   - Ukategorisert
 rating: 10
+
 ---
 **Cold Mountain er en gripende kjærlighetshistorie fra borgerkrigen i USA mellom nord og sør statene, mellom to unge mennesker som knapt har vekslet ord med hverandre. **
 

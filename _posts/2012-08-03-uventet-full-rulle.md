@@ -3,6 +3,7 @@ id: 5659
 title: Uventet morsom rulle
 description: "Hvem kunne trodd at «Madagaskar 3: Full rulle i Europa» skulle være morsom, kreativ og veldig underholdende?"
 image: /wp-content/uploads/2012/08/madagaskar-620x340.jpg
+thumb: /assets/thumbs/2012-08-03-uventet-full-rulle.jpg
 date: 2012-08-03T10:30:30+00:00
 author: Thomas Lien
 layout: post
@@ -20,6 +21,7 @@ tags:
   - madagaskar
 rating: 8
 movie: "Madagascar 3: Europe’s Most Wanted"
+
 ---
 **Hvem kunne trodd at «Madagaskar 3: Full rulle i Europa» skulle være morsom, kreativ og veldig underholdende?**
 

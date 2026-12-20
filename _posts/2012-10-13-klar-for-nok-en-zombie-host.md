@@ -3,6 +3,7 @@ id: 7476
 title: Klar for nok en zombiehøst!
 description: "Da nærmer det seg start på sesong 3 av The Walking Dead som har premiere i USA på søndag. Her kommer en liten oppsummering av de to tidligere sesongene!"
 image: /wp-content/uploads/2012/10/The-walking-Dead-021-620x318.jpg
+thumb: /assets/thumbs/2012-10-13-klar-for-nok-en-zombie-host.jpg
 date: 2012-10-13T15:19:26+00:00
 author: Karina
 layout: post
@@ -24,6 +25,7 @@ tags:
   - skrekk
   - tv-serie
   - zombie
+
 ---
 **Da nærmer det seg start på sesong 3 av The Walking Dead som har premiere i USA på søndag. Her kommer en liten oppsummering av de to tidligere sesongene!<!--more-->**
 

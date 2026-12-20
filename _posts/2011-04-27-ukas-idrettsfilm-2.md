@@ -3,6 +3,8 @@ id: 190
 title: 'Ukas Idrettsfilm #2: Remember the Titans'
 description: "Denne uka hadde jeg ikke noe annet valg, jeg måtte velge en av mine favorittfilmer gjennom tidene, Remember the Titans!"
 image: /wp-content/uploads/2011/04/remember-the-titans-1024x511.jpg
+thumb: /assets/thumbs/2011-04-27-ukas-idrettsfilm-2.jpg
+hero: /assets/thumbs/2011-04-27-ukas-idrettsfilm-2-l.jpg
 date: 2011-04-27T16:30:49+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -17,6 +19,7 @@ tags:
   - Ryan Hurst
   - Will Patton
   - Wood Harris
+
 ---
 **Denne uka hadde jeg ikke noe annet valg, jeg måtte velge en av mine favorittfilmer gjennom tidene, Remember the Titans!****
 **

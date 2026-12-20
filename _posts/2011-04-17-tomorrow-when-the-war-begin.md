@@ -3,6 +3,8 @@ id: 171
 title: Australsk krigsfilm med såpestjerner
 description: "Flere av hovedrolleinnhaverne er tidligere såpestjerner med et godt utseende. Bare det gjorde at jeg ikke hadde lyst til å se den. Men en god trailer ga…"
 image: /wp-content/uploads/2011/04/tomorrow-when-the-war-began-1024x681.jpg
+thumb: /assets/thumbs/2011-04-17-tomorrow-when-the-war-begin.jpg
+hero: /assets/thumbs/2011-04-17-tomorrow-when-the-war-begin-l.jpg
 date: 2011-04-17T13:00:56+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +22,7 @@ tags:
   - Lincoln Lewis
   - Phoebe Tonkin
   - Rachel Hurd-Wood
+
 ---
 **Flere av hovedrolleinnhaverne er tidligere såpestjerner med et godt utseende. Bare det gjorde at jeg ikke hadde lyst til å se den. Men en god trailer ga meg ikke noe valg.
 **

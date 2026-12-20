@@ -3,6 +3,7 @@ id: 4404
 title: Krig om ei kjerring
 description: "«Bros before hoes» er noe gutta i «This Means War» burde ha lært seg. Man ler et par ganger, men når actionsekvensene er så kjipe og plottet så åpenbart…"
 image: /wp-content/uploads/2012/06/oadbdpq8-620x412.jpg
+thumb: /assets/thumbs/2012-06-27-krig-om-ei-kjerring.jpg
 date: 2012-06-27T20:35:29+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -27,6 +28,7 @@ tags:
   - Warren Christie
 rating: 4
 movie: "This Means War"
+
 ---
 **«Bros before hoes» er noe gutta i «This Means War» burde ha lært seg. Man ler et par ganger, men når actionsekvensene er så kjipe og plottet så åpenbart – da er det ikke nok.**<!--more-->
 

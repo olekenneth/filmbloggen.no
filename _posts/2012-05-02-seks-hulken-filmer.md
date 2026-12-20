@@ -3,6 +3,7 @@ id: 3263
 title: Ruffalo klar for seks Hulken-filmer
 description: "Mark Ruffalo var fantastisk som Hulken i den nye Avengers-filmen. Han imponerte også studiosjefene og har nå signert en kontrakt som gjør han klar for…"
 image: /wp-content/uploads/2012/05/hulken-620x413.jpg
+thumb: /assets/thumbs/2012-05-02-seks-hulken-filmer.jpg
 date: 2012-05-02T16:41:52+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/02/seks-hulken-filmer/
 categories:
   - Artikler
   - Nyheter
+
 ---
 **Mark Ruffalo var fantastisk som Hulken i den nye Avengers-filmen. Han imponerte også studiosjefene og har nå signert en kontrakt som gjør han klar for potensiellt hele _seks_ Hulken-filmer.<!--more-->**
 

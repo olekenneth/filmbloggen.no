@@ -3,6 +3,7 @@ id: 8324
 title: 'Rock på «Glee-vis»'
 description: "En hyllest til 80-tallets rockeballader med Tom Cruise i spissen som alkoholisert rockestjerne er et interessant utgangspunkt. Dessverre blir konseptet…"
 image: /wp-content/uploads/2012/12/Rock-of-Ages_3-620x413.jpg
+thumb: /assets/thumbs/2012-12-09-rock-pa-glee-vis.jpg
 date: 2012-12-09T15:04:42+00:00
 author: brennum
 layout: post
@@ -27,6 +28,7 @@ tags:
   - Tom Cruise
 rating: 4
 movie: "Rock Of Ages"
+
 ---
 **En hyllest til 80-tallets rockeballader med Tom Cruise i spissen som alkoholisert rockestjerne er et interessant utgangspunkt. Dessverre blir konseptet ødelagt av en fullstendig uoriginal og overfladisk historie.**
 ****

@@ -3,6 +3,7 @@ id: 7057
 title: Forrykende ny trailer av Looper
 description: "Actionlegenden Bruce Willis og den svært populære Joseph Gordon-Lewitt er å se i den kommende science-fiction filmen Looper. Regissør Rian Johnson…"
 image: /wp-content/uploads/2012/09/looper_2012-2-2022x1289-620x395.jpg
+thumb: /assets/thumbs/2012-09-20-forrykende-ny-trailer-av-looper.jpg
 date: 2012-09-20T15:57:58+00:00
 author: brennum
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/09/20/forrykende-ny-trailer-av-looper/
 categories:
   - Nyheter
   - Trailere
+
 ---
 **Actionlegenden Bruce Willis og den svært populære Joseph Gordon-Lewitt er å se i den kommende science-fiction filmen _Looper_. Regissør Rian Johnson, (mannen bak The Brothers Bloom) gir oss denne gangen en film om tidsreise og organisert mafiavirksomhet. Denne futuristiske filmen kommer til norske kinoer 12.Oktober 2012.  **
 

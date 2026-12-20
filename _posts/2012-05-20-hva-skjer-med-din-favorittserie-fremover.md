@@ -3,6 +3,7 @@ id: 3600
 title: Hva skjer med din favorittserie fremover?
 description: "Er du redd for at du ikke får fortsette å se på din favorittserie? Eller trenger du kanskje bare tips til serier fordi du skal jobbe mye i sommer? Her er…"
 image: /wp-content/uploads/2012/05/house-m-d_9fca7df0-620x465.jpg
+thumb: /assets/thumbs/2012-05-20-hva-skjer-med-din-favorittserie-fremover.jpg
 date: 2012-05-20T14:18:01+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/20/hva-skjer-med-din-favorittserie-fremover/
 categories:
   - Artikler
   - TV
+
 ---
 **Er du redd for at du ikke får fortsette å se på din favorittserie? Eller trenger du kanskje bare tips til serier fordi du skal jobbe mye i sommer? Her er Filmbloggens oversikt over hvilke serier som fortsetter og hvilke som er kansellert.**<!--more-->
 

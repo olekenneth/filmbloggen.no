@@ -3,6 +3,7 @@ id: 9853
 title: Morsom tidskapsel
 description: "Disneys nyeste animerte spillefilm, Wreck-It Ralph, er et sjarmerende og underholdende kjærlighetsbrev til både klassiske og nyere video- og PC-spill."
 image: /wp-content/uploads/2013/02/RALPHBilde2-620x259.jpg
+thumb: /assets/thumbs/2013-02-10-morsom-tidskapsel.jpg
 date: 2013-02-10T18:34:05+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -43,6 +44,7 @@ tags:
   - Wreck-It Ralph
 rating: 8
 movie: "Wreck-It Ralph"
+
 ---
 **Disneys nyeste animerte spillefilm, _Wreck-It Ralph,_ er et sjarmerende og underholdende kjærlighetsbrev til både klassiske og nyere video- og PC-spill. **
 

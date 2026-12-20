@@ -3,6 +3,7 @@ id: 4436
 title: Oppbrukt humor
 description: "Wanderlust med Jennifer Aniston og Paul Rudd i hovedrollene blir bare pinlig. Den humoren der ting blir dratt så langt at det bare blir flaut er oppbrukt…"
 image: /wp-content/uploads/2012/06/hxtkhxi6-620x355.jpg
+thumb: /assets/thumbs/2012-06-28-oppbrukt-humor.jpg
 date: 2012-06-28T11:04:10+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Ray Liotta
 rating: 2
 movie: "Wanderlust"
+
 ---
 **Wanderlust med Jennifer Aniston og Paul Rudd i hovedrollene blir bare pinlig. Den humoren der ting blir dratt så langt at det bare blir flaut er oppbrukt og funker ikke.**<!--more-->
 

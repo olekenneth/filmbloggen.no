@@ -3,6 +3,8 @@ id: 10669
 title: Stemmelegg Despicable Me 2!
 description: "Oppfølgeren til den populære animasjonsfilmen Despicable Me ( Grusomme meg , 2010) har Norgespremiere 5. juli. Nå får du muligheten til å stemmelegge dine…"
 image: /wp-content/uploads/2013/06/dm1.jpg
+thumb: /assets/thumbs/2013-06-23-stemmelegg-despicable-me-2.jpg
+hero: /assets/thumbs/2013-06-23-stemmelegg-despicable-me-2-l.jpg
 date: 2013-06-23T18:55:00+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -22,6 +24,7 @@ tags:
   - norgespremiere
   - stemmelegging
   - superskurk
+
 ---
 <p style="text-align: center;">
   <p style="text-align: center;">

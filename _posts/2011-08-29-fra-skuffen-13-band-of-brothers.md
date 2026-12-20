@@ -3,6 +3,7 @@ id: 808
 title: 'Fra skuffen #13: Band of Brothers'
 description: "Den beste «filmen» som er laget om andre verdenskrig etter min mening. Selv om den teknisk sett er en mini-serie så skal man slite med å finne en mer…"
 image: /wp-content/uploads/2011/08/filmbloggen-net-seppo_band_of_brothers-620x267.jpg
+thumb: /assets/thumbs/2011-08-29-fra-skuffen-13-band-of-brothers.jpg
 date: 2011-08-29T19:26:36+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Tom Hanks
 rating: 10
 movie: "Band of Brothers"
+
 ---
 **Den beste «filmen» som er laget om andre verdenskrig etter min mening. Selv om den teknisk sett er en mini-serie så skal man slite med å finne en mer gjennomført og velskreven historie om andre verdenskrig. Uansett medium. Denne ukas «Fra skuffen» er Band of Brothers.**
 <img class="alignnone size-large wp-image-809" src="/wp-content/uploads/2011/08/filmbloggen-net-seppo_band_of_brothers-620x267.jpg" alt="" width="620" height="267" />

@@ -3,6 +3,7 @@ id: 1135
 title: 'Film for Faen: Bridesmaids'
 description: "Bridesmaids er årets morsomste jentefilm! Historien baserer seg på Annie, som er forlover, og gjør alt feil. Hun er en typisk singel jente som har møtt…"
 image: /wp-content/uploads/2011/09/cbygimx11-620x411.jpg
+thumb: /assets/thumbs/2011-09-28-film-for-faen-3.jpg
 date: 2011-09-28T00:01:27+00:00
 author: Marthe
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Wendi McLendon-Covey
 rating: 8
 movie: "Bridesmaids"
+
 ---
 **Bridesmaids**** er årets morsomste jentefilm! Historien baserer seg på Annie, som er forlover, og gjør alt feil. Hun er en typisk singel jente som har møtt alt for mange feil menn, slik at hun ikke kjenner igjen en bra mann når hun ser han. Se hvordan tyll og blonder forvandles til en rivalisering for å vinne brudens hjerte.**
 

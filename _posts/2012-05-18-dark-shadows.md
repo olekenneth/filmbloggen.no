@@ -3,6 +3,7 @@ id: 3542
 title: Mørke skygger med tynn historie
 description: "Selv om Dark Shadows er en fryd for øyet, har den flere hull i historien. Men filmen er faktisk basert på en TV- serie med over 1200 episoder."
 image: /wp-content/uploads/2012/05/ds.jpg
+thumb: /assets/thumbs/2012-05-18-dark-shadows.jpg
 date: 2012-05-18T12:54:26+00:00
 author: Eileen
 layout: post
@@ -16,6 +17,7 @@ tags:
   - tim burton
 rating: 5
 movie: "Dark Shadows"
+
 ---
 **Selv om Dark Shadows er en fryd for øyet, har den flere hull i historien. Men filmen er faktisk basert på en TV- serie med over 1200 episoder.<!--more-->**
 

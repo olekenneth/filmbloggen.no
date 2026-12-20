@@ -3,6 +3,7 @@ id: 4230
 title: 'Auteurisk Spaghetti Western i <em>Django Unchained</em>-trailer'
 description: "Django Unchained er den neste filmen fra auteur-regissør, Quentin Tarantino og har norsk kinopremiere 8. februar 2013. Denne uken har vi fått en…"
 image: /wp-content/uploads/2012/06/django1-e1339638921529.jpg
+thumb: /assets/thumbs/2012-06-17-auteurisk-spaghetti-western-i-django-unchained-trailer.jpg
 date: 2012-06-17T17:24:29+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -16,6 +17,7 @@ tags:
   - Django Unchained
   - Inglourious Basterds
   - Quentin Tarantino
+
 ---
 **Django Unchained er den neste filmen fra auteur-regissør, Quentin Tarantino og har norsk kinopremiere 8. februar 2013. Denne uken har vi fått en internasjonal trailer som viser oss Tarantinos Spaghetti Western-visjon. **
 

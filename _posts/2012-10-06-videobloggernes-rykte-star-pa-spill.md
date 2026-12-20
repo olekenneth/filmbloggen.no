@@ -3,6 +3,7 @@ id: 7170
 title: Videobloggernes rykte står på spill
 description: "Dette er en film som tilfredstiller en særdeles liten målgruppe og det er etter min mening et under at filmen ble realisert. Den har et uklart budskap og…"
 image: /wp-content/uploads/2012/09/TrianaogElse772-620x321.jpg
+thumb: /assets/thumbs/2012-10-06-videobloggernes-rykte-star-pa-spill.jpg
 date: 2012-10-06T13:12:59+00:00
 author: brennum
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Triana Iglesias Holten
 rating: 4
 movie: "Tina & Bettina - The movie"
+
 ---
 **Dette er en film som tilfredstiller en særdeles liten målgruppe og det er etter min mening et under at filmen ble realisert. Den har et uklart budskap og et uinteressant handlingsforløp.**
 

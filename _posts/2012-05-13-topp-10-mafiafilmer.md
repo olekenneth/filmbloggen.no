@@ -3,6 +3,7 @@ id: 3389
 title: 'Topp 10: Mafiafilmer'
 description: "Mafiafilmer er noe vi i filmbloggen har særdeles god sans for og vi har etter nøye gjennomgang satt opp en liste av de beste mafiafilmene. Her er topp 10…"
 image: /wp-content/uploads/2012/05/420586-the_untouchables_original-620x348.jpg
+thumb: /assets/thumbs/2012-05-13-topp-10-mafiafilmer.jpg
 date: 2012-05-13T13:40:38+00:00
 author: brennum
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/13/topp-10-mafiafilmer/
 categories:
   - Artikler
   - Topp 10
+
 ---
 **Mafiafilmer er noe vi i filmbloggen har særdeles god sans for og vi har etter nøye gjennomgang satt opp en liste av de beste mafiafilmene. Her er topp 10 listen:**
 

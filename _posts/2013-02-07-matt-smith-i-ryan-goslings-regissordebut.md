@@ -3,6 +3,7 @@ id: 9840
 title: Matt Smith i Ryan Goslings regissørdebut
 description: "Dr. Who møter Driver i en mørk noir fantasi-film. Dette kan bli spennende."
 image: /wp-content/uploads/2013/02/Matt-Smith.jpg
+thumb: /assets/thumbs/2013-02-07-matt-smith-i-ryan-goslings-regissordebut.jpg
 date: 2013-02-07T18:39:49+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -15,6 +16,7 @@ tags:
   - How to Catch a Monster
   - Matt Smith
   - Ryan Gosling
+
 ---
 **Dr. Who møter Driver i en mørk noir fantasi-film. Dette kan bli spennende.**
 

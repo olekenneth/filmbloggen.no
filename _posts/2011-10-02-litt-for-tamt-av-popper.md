@@ -3,6 +3,7 @@ id: 1220
 title: Litt for tamt av Popper
 description: "Mr. Poppers Penguins er en småkjedelig barnefilm som ikke helt klarer å engasjere. Men Jim Carrey har nå et par øyeblikk som gjør filmen OK."
 image: /wp-content/uploads/2011/10/iwnvelk15-620x348.jpg
+thumb: /assets/thumbs/2011-10-02-litt-for-tamt-av-popper.jpg
 date: 2011-10-02T19:39:48+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +17,7 @@ tags:
   - Mark Waters
 rating: 4
 movie: "Mr. Poppers Penguins"
+
 ---
 **Mr. Poppers Penguins er en småkjedelig barnefilm som ikke helt klarer å engasjere. Men Jim Carrey har nå et par øyeblikk som gjør filmen OK.**<!--more-->
 

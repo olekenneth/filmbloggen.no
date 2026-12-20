@@ -3,6 +3,7 @@ id: 9771
 title: 'Fra skuffen: Lesbian Vampire Killers'
 description: "En fantastisk skrekk/komedie om hensynsløse lesbiske vampyrer og to usannsynlige helter som ikke helt vet hva de holder på med."
 image: /wp-content/uploads/2013/02/Bilde-03.jpg
+thumb: /assets/thumbs/2013-02-06-fra-skuffen-lesbian-vampire-killers.jpg
 date: 2013-02-06T21:18:59+00:00
 author: Karina
 layout: post
@@ -22,6 +23,7 @@ tags:
   - vampyr
 rating: 8
 movie: " Lesbian Vampire Killers"
+
 ---
 **En fantastisk skrekk/komedie om hensynsløse lesbiske vampyrer og to usannsynlige helter som ikke helt vet hva de holder på med.<!--more-->**
 

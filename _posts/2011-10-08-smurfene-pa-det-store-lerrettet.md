@@ -3,6 +3,7 @@ id: 1339
 title: Smurfene på det store lerrettet
 description: "Animasjonsfilmen om Smurfene var absolutt ikke krise, og den brakte tilbake mange gode minner. Men dette er nok en film som ikke klarer å engasjere det…"
 image: /wp-content/uploads/2011/10/kekbcss15-620x348.jpg
+thumb: /assets/thumbs/2011-10-08-smurfene-pa-det-store-lerrettet.jpg
 date: 2011-10-08T11:17:31+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Tim Gunn
 rating: 3
 movie: "The Smurfs"
+
 ---
 **Animasjonsfilmen om Smurfene var absolutt ikke krise, og den brakte tilbake mange gode minner. Men dette er nok en film som ikke klarer å engasjere det litt eldre publikum.**<!--more-->
 

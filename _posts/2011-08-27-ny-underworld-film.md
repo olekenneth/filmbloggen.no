@@ -3,12 +3,14 @@ id: 777
 title: Ny Underworld-film
 description: "Tro det eller ei men det er ikke tull. Det kommer nok en Underworld-film. Den fjerde i rekken! Jeg likte godt de to første Underworld-filmene. Den tredje…"
 image: /wp-content/uploads/2011/08/kate-beckinsale-in-underworld-awakening_500x333.jpg
+thumb: /assets/thumbs/2011-08-27-ny-underworld-film.jpg
 date: 2011-08-27T18:39:15+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2011/08/27/ny-underworld-film/
 categories:
   - Trailere
+
 ---
 **Tro det eller ei men det er ikke tull. Det kommer nok en Underworld-film. Den fjerde i rekken!
 <img class="alignnone size-full wp-image-778" src="/wp-content/uploads/2011/08/kate-beckinsale-in-underworld-awakening_500x333.jpg" alt="" width="400" height="253" />

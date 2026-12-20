@@ -3,6 +3,7 @@ id: 3100
 title: Hvem er hvem i Game of Thrones
 description: "Her er den fullstendige oversikten over de forskjellige store familiene og hvilken sammenheng alle de nye karakterene har med de gamle."
 image: /wp-content/uploads/2012/04/Skjermbilde-2012-04-25-kl.-12.29.19-620x379.png
+thumb: /assets/thumbs/2012-04-25-fullstendig-oversikt-over-game-of-thrones.jpg
 date: 2012-04-25T11:41:46+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -44,6 +45,7 @@ tags:
   - tv
   - tyrell
   - Wildlings
+
 ---
 **Her er den fullstendige oversikten over de forskjellige store familiene og hvilken sammenheng alle de nye karakterene har med de gamle.**<!--more-->
 

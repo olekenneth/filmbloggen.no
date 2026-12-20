@@ -3,6 +3,7 @@ id: 6002
 title: Verdens morsomste bjørn
 description: "Enkelte filmer får deg til å le høyt og lenge av ting du egentlig ikke skal le av. Ted er en slik film."
 image: /wp-content/uploads/2012/08/ted2-620x348.jpg
+thumb: /assets/thumbs/2012-08-09-verdens-morsomste-bjorn.jpg
 date: 2012-08-09T12:00:30+00:00
 author: Thomas Lien
 layout: post
@@ -25,6 +26,7 @@ tags:
   - Seth Macfarlane
 rating: 9
 movie: "Ted"
+
 ---
 **Enkelte filmer får deg til å le høyt og lenge av ting du egentlig ikke skal le av. Ted er en slik film.**<!--more-->
 

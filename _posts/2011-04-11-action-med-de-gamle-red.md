@@ -3,6 +3,8 @@ id: 104
 title: Action med de gamle
 description: "Pensjonistaction i tusen. Morsom, tullete og ikke seriøs i det hele tatt. Rett og slett god underholdning! (Anmeldelse av RED)"
 image: /wp-content/uploads/2011/04/red-1024x682.jpg
+thumb: /assets/thumbs/2011-04-11-action-med-de-gamle-red.jpg
+hero: /assets/thumbs/2011-04-11-action-med-de-gamle-red-l.jpg
 date: 2011-04-11T20:03:36+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +18,7 @@ tags:
   - Mary-Lousie Parker
   - Morgan Freeman
   - Robert Schwentke
+
 ---
 **Pensjonistaction i tusen. Morsom, tullete og ikke seriøs i det hele tatt. Rett og slett god underholdning!
 ** ****(Anmeldelse av RED)****

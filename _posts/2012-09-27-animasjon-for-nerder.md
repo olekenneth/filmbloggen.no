@@ -3,6 +3,7 @@ id: 7223
 title: Animasjon for nerder
 description: "Personlig kan jeg ikke få nok av superhelter. Det er noe som har sitti igjen fra jeg var liten. Hvem har ikke lyst til å kunne fly? Denne uken vil jeg…"
 image: /wp-content/uploads/2012/09/110927-JLD_10-620x348.jpg
+thumb: /assets/thumbs/2012-09-27-animasjon-for-nerder.jpg
 date: 2012-09-27T14:10:27+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Nathan Fillion
   - Susan Eisenberg
   - Tim Daly
+
 ---
 **Personlig kan jeg ikke få nok av superhelter. Det er noe som har sitti igjen fra jeg var liten. Hvem har ikke lyst til å kunne fly? Denne uken vil jeg anbefale animasjonsfilmen Justice League Doom som kom ut i februar.**<!--more-->
 

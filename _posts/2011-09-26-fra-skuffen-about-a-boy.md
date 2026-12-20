@@ -3,6 +3,7 @@ id: 1095
 title: 'Fra skuffen: About a boy'
 description: "Denne ukas «Fra skuffen» er den britiske komedien «About a boy» fra 2002 med Hugh Grant i hovedrollen."
 image: /wp-content/uploads/2011/09/about_a_boy_2002_hugh_grant-620x496.jpg
+thumb: /assets/thumbs/2011-09-26-fra-skuffen-about-a-boy.jpg
 date: 2011-09-26T13:59:03+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Toni Collette
 rating: 6
 movie: "About a boy"
+
 ---
 **Denne ukas «Fra skuffen» er den britiske komedien «About a boy» fra 2002 med Hugh Grant i hovedrollen.<!--more-->**
 

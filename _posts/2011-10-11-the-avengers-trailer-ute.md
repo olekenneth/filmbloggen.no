@@ -3,6 +3,7 @@ id: 1385
 title: The Avengers-trailer ute!
 description: "For dere som ikke vet hva The Avengers er så er det mer eller mindre det Thor, Iron Man 1 & 2, Captain America, The Incredible Hulk m. fl. har bygget opp…"
 image: /wp-content/uploads/2011/10/the-avengers-620x387.jpg
+thumb: /assets/thumbs/2011-10-11-the-avengers-trailer-ute.jpg
 date: 2011-10-11T17:17:28+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Samuel L. Jackson
   - Scarlett Johansson
   - Stellan Skarsgård
+
 ---
 **Og den ser ut som en småvåt drøm..<!--more-->
 

@@ -3,6 +3,7 @@ id: 9505
 title: Slettes ikke miserabelt
 description: "Les Misérables er vakker og vil nok gi deg både gåsehud og en våt øyekrok, men Tom Hoopers musikal debut innfrir desverre ikke alle forventningene."
 image: /wp-content/uploads/2013/01/6-620x310.jpg
+thumb: /assets/thumbs/2013-01-18-slettes-ikke-miserabelt.jpg
 date: 2013-01-18T18:15:53+00:00
 author: julie
 layout: post
@@ -31,6 +32,7 @@ tags:
   - Samatha Barks
 rating: 8
 movie: "Les Misérables"
+
 ---
 **Les Misérables er vakker og vil nok gi deg både gåsehud og en våt øyekrok, men Tom Hoopers musikal debut innfrir desverre ikke alle forventningene.**
 

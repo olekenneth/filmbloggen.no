@@ -3,6 +3,7 @@ id: 147
 title: Ny boksefilm med potensiale
 description: "I september blir «Warrior» lansert. Med Tom Hardy, Nick Nolte and Joel Edgerton i hovedrollene!"
 image: /wp-content/uploads/2011/04/warrior-movie-photo-01-550x349.jpg
+thumb: /assets/thumbs/2011-04-12-ny-boksefilm-med-potensiale.jpg
 date: 2011-04-12T12:30:45+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -11,6 +12,7 @@ categories:
   - Action
   - Drama
   - Trailere
+
 ---
 **I september blir «Warrior» lansert. Med Tom Hardy, Nick Nolte and Joel Edgerton i hovedrollene!**
 

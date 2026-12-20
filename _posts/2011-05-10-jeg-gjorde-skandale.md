@@ -3,6 +3,8 @@ id: 310
 title: Jeg gjorde skandale!
 description: "Å jeg elsker Russel Brand-humoren! Jeg ble nødt til å le skikkelig høyt ved flere anledninger! (Anmeldelse av Arthur)"
 image: /wp-content/uploads/2011/05/arthur-1024x681.jpg
+thumb: /assets/thumbs/2011-05-10-jeg-gjorde-skandale.jpg
+hero: /assets/thumbs/2011-05-10-jeg-gjorde-skandale-l.jpg
 date: 2011-05-10T13:39:35+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -18,6 +20,7 @@ tags:
   - Luis Guzmán
   - Nick Nolte
   - Russell Brand
+
 ---
 **Å jeg elsker Russel Brand-humoren! Jeg ble nødt til å le skikkelig høyt ved flere anledninger!**
 (Anmeldelse av Arthur)

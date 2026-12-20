@@ -3,6 +3,7 @@ id: 4283
 title: 'Topp 10: Dårlig skuespill'
 description: "Her er nok en topp ti liste, denne omhandler dårlige skuespillerprestasjoner – hva som gikk galt i produksjonen og hvordan skuespillet endte opp med å bli…"
 image: /wp-content/uploads/2012/06/2011_ghost_rider_spirit_of_vengeance_001-620x409.jpg
+thumb: /assets/thumbs/2012-07-02-topp-10-darlig-skuespill.jpg
 date: 2012-07-02T19:04:11+00:00
 author: brennum
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/07/02/topp-10-darlig-skuespill/
 categories:
   - Artikler
   - Topp 10
+
 ---
 **Her er nok en topp ti liste, denne omhandler dårlige skuespillerprestasjoner – hva som gikk galt i produksjonen og hvordan skuespillet endte opp med å bli legendarisk dårlig. <!--more-->**
 

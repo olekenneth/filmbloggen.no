@@ -3,6 +3,7 @@ id: 1620
 title: Gammel klassiker sjarmerer fortsatt
 description: "American Pie imponerte og sjokkerte med grovt språk og nakenscener i 1999. Oppskriften fungerer særdeles godt, også tolv år etter premieren."
 image: /wp-content/uploads/2011/10/american-pie-2-620x419.jpg
+thumb: /assets/thumbs/2011-10-24-gammel-klassiker-sjarmerer-fortsatt.jpg
 date: 2011-10-24T17:10:17+00:00
 author: Gukmeister
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Thomas Nicholas
 rating: 8
 movie: "American Pie"
+
 ---
 **American Pie imponerte og sjokkerte med grovt språk og nakenscener i 1999. Oppskriften fungerer særdeles godt, også tolv år etter premieren.**<!--more-->
 

@@ -3,6 +3,7 @@ id: 363
 title: 'Ukas Idrettsfilm #6: We Are Marshall'
 description: "Ukas Idrettsfilm er den amerikanske fotballfilmen We Are Marshall."
 image: /wp-content/uploads/2011/05/we-are-marshall1.jpg
+thumb: /assets/thumbs/2011-05-26-ukas-idrettsfilm-6.jpg
 date: 2011-05-26T14:27:42+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -15,6 +16,7 @@ tags:
   - Matthew Fox
   - Matthew McConaughey
   - McG
+
 ---
 **Ukas Idrettsfilm er den amerikanske fotballfilmen We Are Marshall.
 <img class="alignnone size-medium wp-image-366" src="/wp-content/uploads/2011/05/we-are-marshall1.jpg?w=300" alt="" width="618" height="438" />

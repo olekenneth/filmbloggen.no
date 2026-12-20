@@ -3,12 +3,14 @@ id: 1168
 title: Paranormal Activity 3
 description: "Advarsel: Dette er ikke en film for lettskremte sjeler. Se trailer her."
 image: /wp-content/uploads/2011/09/xigatlb2-620x348.jpg
+thumb: /assets/thumbs/2011-09-29-paranormal-activity-3.jpg
 date: 2011-09-29T13:29:32+00:00
 author: Anja Charlotte
 layout: post
 permalink: /2011/09/29/paranormal-activity-3/
 categories:
   - Trailere
+
 ---
 **Advarsel: Dette er ikke en film for lettskremte sjeler. Se trailer her.<!--more-->
 

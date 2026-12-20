@@ -3,6 +3,7 @@ id: 6780
 title: Forplantningsavtaler og hverdagsproblematikk
 description: "Filmen tar for seg et noe underlig scenario: To venner som vil ha barn sammen. Ærlig fortalt, men den virker til tider meget overfladisk. Skuepillet hever…"
 image: /wp-content/uploads/2012/08/Friends-With-Kids-4-620x349.jpg
+thumb: /assets/thumbs/2012-09-13-forplantningsavtaler-og-hverdagsproblematikk.jpg
 date: 2012-09-13T16:35:25+00:00
 author: brennum
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Megan Fox
 rating: 5
 movie: "Friends With Kids"
+
 ---
 **Filmen tar for seg et noe underlig scenario: To venner som vil ha barn sammen. Ærlig fortalt, men den virker til tider meget overfladisk. Skuepillet hever filmen til å bli en akseptabel, dog noe forutsigbar film.**
 ****

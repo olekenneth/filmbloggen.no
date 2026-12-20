@@ -3,6 +3,7 @@ id: 1312
 title: 'Film For Faen: Life as we know it'
 description: "Life as we know it er en søt, morsom og koselig film som handler om Holly og Eric, som etter en katastrofal første date sitter de igjen med to ting…"
 image: /wp-content/uploads/2011/10/LIFE-articleLarge.jpg
+thumb: /assets/thumbs/2011-10-05-film-for-faen-life-as-we-know-it.jpg
 date: 2011-10-05T15:33:52+00:00
 author: Marthe
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Kristin Rusk Robinson
 rating: 8
 movie: "Life as we know it"
+
 ---
 **Life as we know it er en søt, morsom og koselig film som handler om Holly og Eric, som etter en katastrofal første date sitter de igjen med to ting felles: at de misliker hverandre og kjærligheten til fadderbarnet Sophie.<!--more-->**
 

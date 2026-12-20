@@ -3,6 +3,8 @@ id: 331
 title: HBO med serien alle prater om
 description: "Game of Thrones med vanvittige 9.5 i IMDb-rating."
 image: /wp-content/uploads/2011/05/game-of-thrones-8-1024x681.jpg
+thumb: /assets/thumbs/2011-05-20-hbo-fortsetter.jpg
+hero: /assets/thumbs/2011-05-20-hbo-fortsetter-l.jpg
 date: 2011-05-20T12:33:54+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -11,6 +13,7 @@ categories:
   - Action
   - Drama
   - Eventyr
+
 ---
 **Game of Thrones med vanvittige 9.5 i IMDb-rating.**
 [<img class="alignnone size-large wp-image-333" title="game-of-thrones" src="/wp-content/uploads/2011/05/game-of-thrones-8-1024x681.jpg" alt="" width="620" height="412" />](/wp-content/uploads/2011/05/game-of-thrones-8.jpg)

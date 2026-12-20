@@ -3,6 +3,7 @@ id: 9632
 title: Usjenert voksenfilm
 description: "The Sessions slår sammen to vanskelige temaer, handikap og sex, på en stilfull måte."
 image: /wp-content/uploads/2013/01/xpyvdpp3-620x413.jpg
+thumb: /assets/thumbs/2013-01-24-usjenert-voksenfilm.jpg
 date: 2013-01-24T12:39:40+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -15,6 +16,7 @@ tags:
   - John Hawkes
   - Moon Bloodgood
   - William H. Macy
+
 ---
 **The Sessions slår sammen to vanskelige temaer, handikap og sex, på en stilfull måte.**<!--more-->
 

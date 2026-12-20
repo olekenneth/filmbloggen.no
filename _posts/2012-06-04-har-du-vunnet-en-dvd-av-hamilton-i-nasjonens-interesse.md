@@ -3,12 +3,14 @@ id: 3939
 title: 'Har du vunnet en DVD av Hamilton – I Nasjonens Interesse?'
 description: "Klikk deg inn for å se hvem som vant konkurransen."
 image: /wp-content/uploads/2012/05/hamilton-620x429.jpg
+thumb: /assets/thumbs/2012-06-04-har-du-vunnet-en-dvd-av-hamilton-i-nasjonens-interesse.jpg
 date: 2012-06-04T12:39:44+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/06/04/har-du-vunnet-en-dvd-av-hamilton-i-nasjonens-interesse/
 categories:
   - Konkurranser
+
 ---
 **Klikk deg inn for å se hvem som vant konkurransen.<!--more-->**
 

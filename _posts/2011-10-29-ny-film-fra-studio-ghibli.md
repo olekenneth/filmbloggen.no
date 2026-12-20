@@ -3,6 +3,7 @@ id: 1686
 title: Ny film fra Studio Ghibli
 description: "i den forstand at deres «nye» kinofilm endelig kommer til Norge, ett år etter at den kom ut i Japan. «The Secret World of Arrietty» eller «Arietta» som…"
 image: /wp-content/uploads/2011/10/the-secret-world-of-arrietty-620x335.jpg
+thumb: /assets/thumbs/2011-10-29-ny-film-fra-studio-ghibli.jpg
 date: 2011-10-29T17:17:01+00:00
 author: Anja Charlotte
 layout: post
@@ -13,6 +14,7 @@ tags:
   - Anime
   - Hayao Miyazaki
   - Studio Ghibli
+
 ---
 **i den forstand at deres _«nye»_ kinofilm endelig kommer til Norge, ett år etter at den kom ut i Japan.
 <img class="alignnone size-large wp-image-1694" src="/wp-content/uploads/2011/10/the-secret-world-of-arrietty-620x335.jpg" alt="" width="620" height="335" />

@@ -3,6 +3,7 @@ id: 3229
 title: Prometheus!
 description: "Denne filmen er en slags forgjenger til Ridley Scotts sci-fi thriller Alien fra 1979. Historien finner sted før handlingen i Alien, men den er ikke…"
 image: /wp-content/uploads/2012/05/prometheus-movie-image1-620x394.jpg
+thumb: /assets/thumbs/2012-05-04-prometheus.jpg
 date: 2012-05-04T16:32:25+00:00
 author: brennum
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/04/prometheus/
 categories:
   - Nyheter
   - Trailere
+
 ---
 **Denne filmen er en slags forgjenger til Ridley Scotts sci-fi thriller Alien fra 1979. Historien finner sted før handlingen i Alien, men den er ikke direkte koblet til Alien-serien. Den er originalt utviklet på sin egen finurlige måte.**
 

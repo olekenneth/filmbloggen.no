@@ -3,6 +3,7 @@ id: 10104
 title: 'Fra skuffen: Megamind'
 description: "Megamind er vittig, vakker og vel verdt å se— til tross for at den ikke tar steget fullt ut med å utfordre superheltsjangeren den parodierer."
 image: /wp-content/uploads/2013/03/Megamind2-620x263.jpg
+thumb: /assets/thumbs/2013-03-25-fra-skuffen-megamind.jpg
 date: 2013-03-25T23:23:29+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -43,6 +44,7 @@ tags:
   - Will Ferrell
 rating: 8
 movie: "Megamind"
+
 ---
 **_Megamind_** **er vittig, vakker og vel verdt å se— til tross for at den ikke tar steget fullt ut med å utfordre superheltsjangeren den parodierer.<!--more-->**
 

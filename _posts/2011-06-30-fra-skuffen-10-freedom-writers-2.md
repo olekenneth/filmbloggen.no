@@ -3,6 +3,7 @@ id: 454
 title: 'Fra skuffen #10: Freedom Writers'
 description: "Den tårevåte sanne historien om the Freedom Writers fra ghettoen i USA."
 image: /wp-content/uploads/2011/06/freedom-writers-e1310569090809.jpg
+thumb: /assets/thumbs/2011-06-30-fra-skuffen-10-freedom-writers-2.jpg
 date: 2011-06-30T23:24:45+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Mario
   - Patrick Dempsey
   - Scott Glenn
+
 ---
 **Den tårevåte sanne historien om the Freedom Writers fra ghettoen i USA.**
 

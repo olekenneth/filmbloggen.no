@@ -3,6 +3,7 @@ id: 9653
 title: Resirkulert, støtende og kjedelig
 description: "Jeg har gitt Tim Burton stadig nye sjanser de siste årene siden jeg liker de tidligere filmene hans, men nå er det nok. Med Frankenweenie skuffer han meg…"
 image: /wp-content/uploads/2013/01/15-3-620x334.jpg
+thumb: /assets/thumbs/2013-01-29-resirkulert-stotende-og-kjedelig.jpg
 date: 2013-01-29T02:13:19+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -39,6 +40,7 @@ tags:
   - Winona Ryder
 rating: 6
 movie: "Frankenweenie"
+
 ---
 **Jeg har gitt Tim Burton stadig nye sjanser de siste årene siden jeg liker de tidligere filmene hans, men nå er det nok. Med _Frankenweenie_ skuffer han meg igjen.<!--more-->**
 

@@ -3,6 +3,7 @@ id: 3131
 title: '– Folk må få øynene opp for dokumentarfilmen'
 description: "Dokfilmfestivalen 2012 ble åpnet i Volda onsdag. Leder Synnøve Horvei har lyst til å skape noe både for den vanlige mannen i gata og en god arena for folk…"
 image: /wp-content/uploads/2012/04/dokfilm20122-620x412.jpg
+thumb: /assets/thumbs/2012-04-27-folk-ma-fa-oynene-opp-for-dokumentarfilmen.jpg
 date: 2012-04-27T17:45:21+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/04/27/folk-ma-fa-oynene-opp-for-dokumentarfilmen/
 categories:
   - Artikler
   - Nyheter
+
 ---
 **Dokfilmfestivalen 2012 ble åpnet i Volda onsdag. Leder Synnøve Horvei har lyst til å skape noe både for den vanlige mannen i gata og en god arena for folk i bransjen.**<!--more-->
 

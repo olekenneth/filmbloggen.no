@@ -3,6 +3,7 @@ id: 5617
 title: Eventyrlig Pirathyllest
 description: "Filmen oppnår å ta noe såpass oppbrukt som pirater og gjør det til noe vellykket – da tenker jeg på den godt bearbeidede historien, den knallgode…"
 image: /wp-content/uploads/2012/08/pirates-band-misfits-picture01-620x412.jpg
+thumb: /assets/thumbs/2012-08-03-eventyrlig-pirathyllest.jpg
 date: 2012-08-03T18:20:55+00:00
 author: brennum
 layout: post
@@ -25,6 +26,7 @@ tags:
   - Salma Hayek
 rating: 8
 movie: "The Pirates! Band of misfits"
+
 ---
 **Filmen oppnår å ta noe såpass oppbrukt som pirater og gjør det til noe vellykket – da tenker jeg på den godt bearbeidede historien, den knallgode animasjonen og de humoristiske snuttene der alt med pirater settes på spissen.**
 

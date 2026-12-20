@@ -3,6 +3,7 @@ id: 7795
 title: En tankevekker
 description: "Filmen baserer seg på tiltaket den norske regjeringen gjorde i 2009: å gi enslige asylsøkende barn midlertidig oppholdstillatelse. Men de må returneres…"
 image: /wp-content/uploads/2012/10/goli-de-andre-e1350986811532-620x348.jpg
+thumb: /assets/thumbs/2012-10-28-en-tankevekker.jpg
 date: 2012-10-28T14:25:50+00:00
 author: Eileen
 layout: post
@@ -11,6 +12,7 @@ categories:
   - Anmeldelser
   - Annet
 rating: 9
+
 ---
 **Filmen baserer seg på tiltaket den norske regjeringen gjorde i 2009: å gi enslige asylsøkende barn midlertidig oppholdstillatelse. Men de må returneres til hjemlandet når de fyller 18 år. <!--more-->**
 

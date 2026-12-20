@@ -3,6 +3,7 @@ id: 9340
 title: En eneste stor kitsch
 description: "Gangster Squad låner fra Zack Snyder, Boardwalk Empire og andre plasser, men klarer ikke helt å gjøre noe nytt."
 image: /wp-content/uploads/2013/01/26-620x310.jpg
+thumb: /assets/thumbs/2013-01-14-en-eneste-stor-kitsch-i-gangster-squad.jpg
 date: 2013-01-14T19:26:47+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Ryan Gosling
 rating: 5
 movie: "Gangster Squad"
+
 ---
 **Gangster Squad låner fra Zack Snyder, Boardwalk Empire** **og andre plasser, men klarer ikke helt å gjøre noe nytt.**
 <!--more-->

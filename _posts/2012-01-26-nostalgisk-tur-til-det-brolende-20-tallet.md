@@ -3,6 +3,7 @@ id: 1958
 title: Nostalgisk tur til det brølende 20-tallet
 description: "Reisen går fra vår tidsalder til det romantiske 20-tallet. Derifra går reisen enda lenger tilbake i tid. En nær uendelig lang nostalgisk reise."
 image: /wp-content/uploads/2012/01/Midnight_in_Paris_219213a-620x413.jpg
+thumb: /assets/thumbs/2012-01-26-nostalgisk-tur-til-det-brolende-20-tallet.jpg
 date: 2012-01-26T14:49:06+00:00
 author: brennum
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Tom Hiddleston
 rating: 8
 movie: "Midnight in Paris"
+
 ---
 **Reisen går fra vår tidsalder til det romantiske 20-tallet. Derifra går reisen enda lenger tilbake i tid. En nær uendelig lang nostalgisk reise.**
 

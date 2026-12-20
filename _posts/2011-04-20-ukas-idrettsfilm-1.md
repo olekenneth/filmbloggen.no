@@ -3,6 +3,8 @@ id: 206
 title: 'Ukas Idrettsfilm #1: Coach Carter'
 description: "I min andre artikkelserie kommer jeg til å velge ut en ny idrettsfilm hver onsdag som jeg anmelder. Den første jeg valgte er Coach Carter."
 image: /wp-content/uploads/2011/04/coach-carter.jpg
+thumb: /assets/thumbs/2011-04-20-ukas-idrettsfilm-1.jpg
+hero: /assets/thumbs/2011-04-20-ukas-idrettsfilm-1-l.jpg
 date: 2011-04-20T16:30:17+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +18,7 @@ tags:
   - "Robert Ri'chard"
   - Samuel L. Jackson
   - Thomas Carter
+
 ---
 **I min andre artikkelserie kommer jeg til å velge ut en ny idrettsfilm hver onsdag som jeg anmelder. Den første jeg valgte er Coach Carter.****
 <img class="alignnone size-medium wp-image-208" src="/wp-content/uploads/2011/04/coach-carter.jpg?w=300" alt="" width="566" height="424" />**

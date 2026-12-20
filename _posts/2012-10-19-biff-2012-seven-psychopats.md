@@ -3,6 +3,7 @@ id: 7577
 title: 'BIFF 2012: Seven Psychopats'
 description: "Martin McDonaghs andre spillefilm kjører sitt eget løp, og det fungerer ypperlig."
 image: /wp-content/uploads/2012/10/Seven-Psychopaths-Images-28-620x413.jpg
+thumb: /assets/thumbs/2012-10-19-biff-2012-seven-psychopats.jpg
 date: 2012-10-19T14:35:49+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Seven Psychopats
 rating: 8
 movie: "Seven Psychopats"
+
 ---
 **Martin McDonaghs andre spillefilm kjører sitt eget løp, og det fungerer ypperlig.**
 

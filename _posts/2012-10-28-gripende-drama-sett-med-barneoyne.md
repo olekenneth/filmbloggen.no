@@ -3,6 +3,7 @@ id: 7824
 title: Gripende drama sett med barneøyne
 description: "”They think we’re all gonna drown down here. But we ain’t going nowhere.”"
 image: /wp-content/uploads/2012/10/beasts2.jpg
+thumb: /assets/thumbs/2012-10-28-gripende-drama-sett-med-barneoyne.jpg
 date: 2012-10-28T21:39:10+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -29,6 +30,7 @@ tags:
   - Quvenzhané Wallis
 rating: 9
 movie: "Beasts of the Southern Wild"
+
 ---
 **”They think we’re all gonna drown down here. But we ain’t going nowhere.”<!--more-->**
 

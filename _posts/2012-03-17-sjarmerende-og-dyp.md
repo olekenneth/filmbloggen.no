@@ -3,6 +3,7 @@ id: 2870
 title: Sjarmerende og dyp
 description: "Martin Scorseses Hugo er leken og fin for de minste og dyp for de voksne. Hugo er noe for alle aldre."
 image: /wp-content/uploads/2012/03/hugo-cabret-620x413.jpg
+thumb: /assets/thumbs/2012-03-17-sjarmerende-og-dyp.jpg
 date: 2012-03-17T12:22:12+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Ray Winstone
   - Richard Griffiths
   - Sacha Baron Cohen
+
 ---
 **Martin Scorseses Hugo er leken og fin for de minste og dyp for de voksne. Hugo er noe for alle aldre.**<!--more-->
 

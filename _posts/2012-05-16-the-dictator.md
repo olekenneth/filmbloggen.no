@@ -3,6 +3,7 @@ id: 3409
 title: Lattermild Diktator
 description: "Sacha Baron Cohen er tilbake på lerretet, denne gangen uten skjulte kameraer og improviserte aktiviteter. Spillefilmen er fornøyelig og særdeles…"
 image: /wp-content/uploads/2012/05/The-Dictator_07-620x413.jpg
+thumb: /assets/thumbs/2012-05-16-the-dictator.jpg
 date: 2012-05-16T13:11:06+00:00
 author: brennum
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Sacha Baron Cohen
 rating: 7
 movie: "The Dictator"
+
 ---
 **Sacha Baron Cohen er tilbake på lerretet, denne gangen uten skjulte kameraer og improviserte aktiviteter. Spillefilmen er fornøyelig og særdeles lattermild, men historien i seg selv er ganske enkel og det er kanskje filmens svake punkt. **
 ****

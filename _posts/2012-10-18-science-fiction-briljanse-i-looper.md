@@ -3,6 +3,7 @@ id: 7526
 title: Science Fiction-briljanse
 description: "Looper er den type film som kommer alt for sjeldent. Fullstendig original, fryktelig underholdende og visuelt perfekt."
 image: /wp-content/uploads/2012/10/2-620x413.jpg
+thumb: /assets/thumbs/2012-10-18-science-fiction-briljanse-i-looper.jpg
 date: 2012-10-18T15:05:52+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Paul Dano
 rating: 9
 movie: "Looper"
+
 ---
 **Looper er den type film som kommer alt for sjeldent. Fullstendig original, fryktelig underholdende og visuelt perfekt.<!--more-->**
 

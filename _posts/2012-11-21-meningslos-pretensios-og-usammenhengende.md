@@ -3,6 +3,7 @@ id: 8077
 title: Meningsløs, pretensiøs og usammenhengende
 description: "Oliver Stone har med Savages klart å vise at meksikanske karteller er nådeløse og at hasjdyrkere dyrker hasj. Ikke noe nytt som poengteres, fremheves…"
 image: /wp-content/uploads/2012/11/Savages-bilde-2-620x348.jpg
+thumb: /assets/thumbs/2012-11-21-meningslos-pretensios-og-usammenhengende.jpg
 date: 2012-11-21T13:23:05+00:00
 author: brennum
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Thriller
 rating: 5
 movie: "Savages"
+
 ---
 **Oliver Stone har med Savages klart å vise at meksikanske karteller er nådeløse og at hasjdyrkere dyrker hasj. Ikke noe nytt som poengteres, fremheves eller settes i et perspektiv som er gjenkjennelig for oss som seere.**
 ****

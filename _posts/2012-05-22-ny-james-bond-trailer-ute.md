@@ -3,6 +3,7 @@ id: 3562
 title: Ny James Bond trailer ute
 description: "Skyfall har premiere på norske kinoer 26.oktober dette året og traileren gir oss en smakebit av hva vi kan forvente oss."
 image: /wp-content/uploads/2012/05/skyfall_2012_banner-e1337593787840-620x348.jpg
+thumb: /assets/thumbs/2012-05-22-ny-james-bond-trailer-ute.jpg
 date: 2012-05-22T13:57:42+00:00
 author: brennum
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/22/ny-james-bond-trailer-ute/
 categories:
   - Nyheter
   - Trailere
+
 ---
 **Skyfall har premiere på norske kinoer 26.oktober dette året og traileren gir oss en smakebit av hva vi kan forvente oss.**
 

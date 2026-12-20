@@ -3,6 +3,7 @@ id: 2154
 title: Smittefare for svingende!
 description: "Verden trues av et mystisk og fortspredende virus. Hvordan det sprer seg er det ingen som vet. Det vi vet er at alt hviler i hendene på et fåtall leger…"
 image: /wp-content/uploads/2012/01/contagion-still2-620x348.jpg
+thumb: /assets/thumbs/2012-02-02-smittefare-for-svingende.jpg
 date: 2012-02-02T13:50:43+00:00
 author: brennum
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Marion Cotillard
   - Matt Damon
 rating: 9
+
 ---
 **Verden trues av et mystisk og fortspredende virus. Hvordan det sprer seg er det ingen som vet. Det vi vet er at alt hviler i hendene på et fåtall leger som må finne en kur, og det raskt!**
 

@@ -3,6 +3,7 @@ id: 1753
 title: 'Film For Faen: Easy A'
 description: "Etter at en liten hvit løgn om å miste jomfrudommen kommer ut, opplever den veloppdragne high school jenta (Emma Stone) at livet blir som Hester Prynnes…"
 image: /wp-content/uploads/2011/11/easya-1293279011.jpg
+thumb: /assets/thumbs/2011-11-23-film-for-faen-easy-a.jpg
 date: 2011-11-23T22:06:17+00:00
 author: Marthe
 layout: post
@@ -11,6 +12,7 @@ categories:
   - Komedie
   - Romantisk
 rating: 10
+
 ---
 **Etter at en liten hvit løgn om å miste jomfrudommen kommer ut, opplever den veloppdragne high school jenta (Emma Stone) at livet blir som Hester Prynnes liv i «The Scarlet Letter», en historie hun akkurat nå leser på skolen, helt til hun bestemmer seg for å bruke ryktet til å heve sin sosiale og finansielle status.**
 

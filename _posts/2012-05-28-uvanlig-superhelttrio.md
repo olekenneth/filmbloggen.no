@@ -3,6 +3,7 @@ id: 3767
 title: Uvanlig Superhelttrio
 description: "Ansvaret som følger med det å ha superkrefter og grensene for hva som tolkes som rettferdig oppførsel, er hva Josh Trank har valgt å fokusere på i denne…"
 image: /wp-content/uploads/2012/05/Chronicle11-620x438.jpg
+thumb: /assets/thumbs/2012-05-28-uvanlig-superhelttrio.jpg
 date: 2012-05-28T16:19:35+00:00
 author: brennum
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Michael Kelly
 rating: 7
 movie: "Chronicle"
+
 ---
 **Ansvaret som følger med det å ha superkrefter og grensene for hva som tolkes som rettferdig oppførsel, er hva Josh Trank har valgt å fokusere på i denne uvanlige superheltfilmen.**
 ****

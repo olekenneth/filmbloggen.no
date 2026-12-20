@@ -3,6 +3,7 @@ id: 4640
 title: Unødvendig gjensyn i American Reunion
 description: "Sammenkomsten byr på mange fine mimringsstunder og skøyerstreker – det er filmens sterke side. Dens svake side er at den «re-hasher» alt fra de tidligere…"
 image: /wp-content/uploads/2012/07/american-reunion-pic-620x413.jpg
+thumb: /assets/thumbs/2012-07-04-unodvendig-gjensyn-i-american-reunion.jpg
 date: 2012-07-04T17:47:10+00:00
 author: brennum
 layout: post
@@ -25,6 +26,7 @@ tags:
   - Thomas Ian Nicholas
 rating: 5
 movie: "American Pie: Reunion"
+
 ---
 **Sammenkomsten byr på mange fine mimringsstunder og skøyerstreker – det er filmens sterke side. Dens svake side er at den «re-hasher» alt fra de tidligere filmene. De burde heller samarbeidet om å skape noe publikum ikke ville forventet.**
 

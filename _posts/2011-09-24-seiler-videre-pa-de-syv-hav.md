@@ -3,6 +3,8 @@ id: 1030
 title: Seiler videre på de syv hav
 description: "Jack Sparrow blir igjen å se på kinolerretet i 2013 om alt går som det skal."
 image: /wp-content/uploads/2011/05/pirates-of-the-caribbean-1024x682.jpg
+thumb: /assets/thumbs/2011-09-24-seiler-videre-pa-de-syv-hav.jpg
+hero: /assets/thumbs/2011-09-24-seiler-videre-pa-de-syv-hav-l.jpg
 date: 2011-09-24T19:45:33+00:00
 author: Anja Charlotte
 layout: post
@@ -13,6 +15,7 @@ tags:
   - Johnny Depp
   - Pirates of the caribbean
   - Russell Brand
+
 ---
 **Jack Sparrow blir igjen å se på kinolerretet i 2013** om alt går som det skal.
 <!--more-->

@@ -3,6 +3,7 @@ id: 956
 title: Film For Faen
 description: "Min søsters vokter er en utrolig skildring av hverdagslivet til de som er direkte eller indirekte rammet av kreft i familien. Dette er en rørende historie…"
 image: /wp-content/uploads/2011/09/my_sisters_keeper_2009_1024x768_132766-620x415.jpg
+thumb: /assets/thumbs/2011-09-21-film-for-faen-2.jpg
 date: 2011-09-21T10:10:41+00:00
 author: Marthe
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Sofia Vassilieva
   - Thomas Dekker
 rating: 8
+
 ---
 ## **MIN SØSTERS VOKTER**
 

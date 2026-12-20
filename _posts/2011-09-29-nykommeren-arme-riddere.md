@@ -3,6 +3,7 @@ id: 1213
 title: 'Nykommeren «Arme Riddere»'
 description: "Arme Riddere er basert på historien til Norges største krimforfatter, Jo Nesbø, og har premiere 2. desember i år. Historien handler om fire karer som…"
 image: /wp-content/uploads/2011/09/ArmeRiddere-620x387.jpg
+thumb: /assets/thumbs/2011-09-29-nykommeren-arme-riddere.jpg
 date: 2011-09-29T19:23:36+00:00
 author: Marthe
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Kyrre Hellum
   - Lena Kristin Ellingsen
   - Mads Ousdal
+
 ---
 **Arme Riddere er basert på historien til Norges største krimforfatter, Jo Nesbø, og har premiere 2. desember i år.  Historien handler om fire karer som sammen fikk tolv rette i tipping og 1.739.361 kr i fanget. Pengene skulle vise seg å være vanskelig å dele på fire. **
 

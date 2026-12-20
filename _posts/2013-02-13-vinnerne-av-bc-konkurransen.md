@@ -3,12 +3,14 @@ id: 9996
 title: Vinnerne av BC-konkurransen
 description: "Her er vinnerne av Beautiful Creatures-konkurransen."
 image: /wp-content/uploads/2013/01/vxabeny8-620x412.jpg
+thumb: /assets/thumbs/2013-02-13-vinnerne-av-bc-konkurransen.jpg
 date: 2013-02-13T15:16:19+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2013/02/13/vinnerne-av-bc-konkurransen/
 categories:
   - Konkurranser
+
 ---
 **Her er vinnerne av Beautiful Creatures-konkurransen.<!--more-->**
 

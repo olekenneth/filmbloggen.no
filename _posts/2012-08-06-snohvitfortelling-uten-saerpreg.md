@@ -3,6 +3,7 @@ id: 5644
 title: Snøhvitfortelling med dårlig særpreg
 description: "Et hvert forsøk på nyskapende vendinger på en fortelling som er blitt fortalt og omskapt i uendelige omløp ender i dårlige kreasjoner. Det er sørgelig å…"
 image: /wp-content/uploads/2012/08/Mirror_Mirror_i01-620x367.jpg
+thumb: /assets/thumbs/2012-08-06-snohvitfortelling-uten-saerpreg.jpg
 date: 2012-08-06T16:32:23+00:00
 author: brennum
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Sebastian Saraceno
 rating: 4
 movie: "Mirror Mirror"
+
 ---
 **Et hvert forsøk på nyskapende vendinger på en fortelling som er blitt fortalt og omskapt i uendelige omløp ender i dårlige kreasjoner. Det er sørgelig å se dem harselere med det som i utgangspunktet er en fin fortelling.**
 ****

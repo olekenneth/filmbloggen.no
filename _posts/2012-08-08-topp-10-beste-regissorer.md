@@ -3,6 +3,7 @@ id: 5030
 title: 'Topp 10: Beste Regissører'
 description: "I de siste ukene har vi her i Filmbloggen snakket mye om filmregissører og hvem som egentlig fortjener en plass på vår toppliste. Etter flere diskusjoner…"
 image: /wp-content/uploads/2012/08/Goddard-620x193.png
+thumb: /assets/thumbs/2012-08-08-topp-10-beste-regissorer.jpg
 date: 2012-08-08T12:29:26+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Stanley Kubrick
   - Steve McQueen
   - topp 10
+
 ---
 **I de siste ukene har vi her i Filmbloggen snakket mye om filmregissører og hvem som egentlig fortjener en plass på vår toppliste. Etter flere diskusjoner har vi satt opp en liste som representerer Filmbloggens favoritter. **
 

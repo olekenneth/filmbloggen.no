@@ -3,6 +3,7 @@ id: 917
 title: 'Fra skuffen: Cast Away'
 description: "Denne uka har jeg valgt meg ut en gammel Tom Hanks-film som jeg mener er vanvittig undervurdert: Cast Away."
 image: /wp-content/uploads/2011/09/cab-620x413.jpg
+thumb: /assets/thumbs/2011-09-19-fra-skuffen-cast-away.jpg
 date: 2011-09-19T17:49:31+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Tom Hanks
 rating: 9
 movie: "Cast Away"
+
 ---
 **Denne uka har jeg valgt meg ut en gammel Tom Hanks-film som jeg mener er vanvittig undervurdert: Cast Away.**
 <img class="alignnone size-large wp-image-920" src="/wp-content/uploads/2011/09/cab-620x413.jpg" alt="" width="400" height="253" /><br /> **Originaltittel:** Cast Away

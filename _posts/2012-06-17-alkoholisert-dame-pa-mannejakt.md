@@ -3,6 +3,7 @@ id: 4034
 title: Alkoholisert dame på mannejakt
 description: "Charlize Theron spiller en voksen dame som oppfører seg som en hormonell fjortis – det alene er underholdende. Men historien er relativt uinteressant, og…"
 image: /wp-content/uploads/2012/06/Young-Adult-bilde-3-620x348.jpg
+thumb: /assets/thumbs/2012-06-17-alkoholisert-dame-pa-mannejakt.jpg
 date: 2012-06-17T13:56:50+00:00
 author: brennum
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Richard Bekins
 rating: 7
 movie: "Young Adult"
+
 ---
 **Charlize Theron spiller en voksen dame som oppfører seg som en hormonell fjortis – det alene er underholdende. Men historien er relativt uinteressant, og man kan spå handlingens utfall lenge før det skjer.
 **

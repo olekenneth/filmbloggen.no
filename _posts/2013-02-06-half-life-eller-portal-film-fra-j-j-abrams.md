@@ -3,6 +3,7 @@ id: 9817
 title: Half-Life eller Portal-film fra J.J. Abrams?
 description: "Han har ikke nok å gjøre med Star Trek: Into Darkness og Star Wars: Episode VII."
 image: /wp-content/uploads/2013/02/jjgabe530.jpg
+thumb: /assets/thumbs/2013-02-06-half-life-eller-portal-film-fra-j-j-abrams.jpg
 date: 2013-02-06T19:29:33+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Star Trek
   - Star Wars
   - Steam
+
 ---
 **Han har ikke nok å gjøre med Star Trek: Into Darkness og Star Wars: Episode VII. **
 

@@ -3,6 +3,8 @@ id: 21
 title: 'Transformers: Dark of the Moon (oppdatert)'
 description: "Tre bilder til den oppkommende Transformers filmen er blitt lekket."
 image: /wp-content/uploads/2011/04/hr_transformers-_dark_of_the_moon_7.jpg
+thumb: /assets/thumbs/2011-04-01-transformers-dark-of-the-moon-trailer.jpg
+hero: /assets/thumbs/2011-04-01-transformers-dark-of-the-moon-trailer-l.jpg
 date: 2011-04-01T07:54:52+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -15,6 +17,7 @@ tags:
   - Shia LaBeouf
   - Steven Spielberg
   - Tyrese Gibson
+
 ---
 **Tre bilder til den oppkommende Transformers filmen er blitt lekket.**
 

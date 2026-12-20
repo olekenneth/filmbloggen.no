@@ -3,6 +3,7 @@ id: 8056
 title: Actionfylt Sesongstart
 description: "Ny lokalisering, enda mer zombier og mange nye karakterer. Tror nok at sesong 3 kommer til og bli den beste sesongen så langt. ADVARSEL: Denne teksten…"
 image: /wp-content/uploads/2012/11/Bilde-The-Walking-Dead-Sesong-3-Del-1-02-620x348.png
+thumb: /assets/thumbs/2012-11-12-actionfylt-sesongstart.jpg
 date: 2012-11-12T15:38:17+00:00
 author: Karina
 layout: post
@@ -25,6 +26,7 @@ tags:
   - tv-serie
   - walkers
   - zombie
+
 ---
 <p style="text-align: left">
   <strong>Ny lokalisering, enda mer zombier og mange nye karakterer. Tror nok at sesong 3 kommer til og bli den beste sesongen så langt. </strong><strong>ADVARSEL: Denne teksten inneholder flere spoilere fra den nyeste sesongen til The Walking Dead.</strong>

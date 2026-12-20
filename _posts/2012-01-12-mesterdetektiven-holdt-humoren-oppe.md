@@ -3,6 +3,7 @@ id: 1791
 title: Mesterdetektiven med enklere plott og bedre humor
 description: "Robert Downey Jr. er tilbake i nok en storfilm om detektiven Sherlock Holmes. Vi fortsetter der vi slapp i forrige film og Holmes jakter etter Professor…"
 image: /wp-content/uploads/2012/01/afqlyiu6-620x412.jpg
+thumb: /assets/thumbs/2012-01-12-mesterdetektiven-holdt-humoren-oppe.jpg
 date: 2012-01-12T12:07:50+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Stephen Fry
 rating: 8
 movie: "Sherlock Holmes: A Game of Shadows"
+
 ---
 **Robert Downey Jr. er tilbake i nok en storfilm om detektiven Sherlock Holmes. Vi fortsetter der vi slapp i forrige film og Holmes jakter etter Professor Moriarty.** <!--more-->
 

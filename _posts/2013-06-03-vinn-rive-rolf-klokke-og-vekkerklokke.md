@@ -3,12 +3,14 @@ id: 10435
 title: Vinn Rive Rolf-klokke og vekkerklokke
 description: "Vinn 8-bits Rive Rolf-klokke og Rive Rolf-vekkerklokke ved å svare på tre spørsmål."
 image: /wp-content/uploads/2013/06/Alarm-Clock-side.jpg
+thumb: /assets/thumbs/2013-06-03-vinn-rive-rolf-klokke-og-vekkerklokke.jpg
 date: 2013-06-03T19:05:44+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2013/06/03/vinn-rive-rolf-klokke-og-vekkerklokke/
 categories:
   - Konkurranser
+
 ---
 **Vinn 8-bits Rive Rolf-klokke og Rive Rolf-vekkerklokke ved å svare på tre spørsmål.**<!--more-->
 

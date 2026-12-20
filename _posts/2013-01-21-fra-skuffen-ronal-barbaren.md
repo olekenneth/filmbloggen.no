@@ -3,6 +3,7 @@ id: 9525
 title: 'Fra skuffen: Ronal Barbaren'
 description: "I disse Hobbiten-tider graver vi frem en dansk animasjonsfilm som parodierer fantasysjangeren— særlig Tolkien. Dette er en uhøytidelig motgift mot…"
 image: /wp-content/uploads/2013/01/vlcsnap-2013-01-20-01h18m35s243-620x261.png
+thumb: /assets/thumbs/2013-01-21-fra-skuffen-ronal-barbaren.jpg
 date: 2013-01-21T19:28:27+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -38,6 +39,7 @@ tags:
   - the thief and the cobbler
 rating: 7
 movie: "Ronal Barbaren"
+
 ---
 **I disse _Hobbiten_-tider graver vi frem en dansk animasjonsfilm som parodierer fantasysjangeren— særlig Tolkien. Dette er en uhøytidelig motgift mot oversensurerte amerikanske animasjonsfilmer, men den kan dessverre også være provoserende klisjéfylt.**
 

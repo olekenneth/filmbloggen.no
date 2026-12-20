@@ -3,6 +3,7 @@ id: 7987
 title: Julenissen er britisk
 description: "Hvordan klarer julenissen å levere gaver til alle barn i verden på en eneste natt? Britiske Aardman Animation gir deg løsningen på gåten."
 image: /wp-content/uploads/2012/11/arthurchristmasnothingtosee.jpg
+thumb: /assets/thumbs/2012-11-06-julenissen-er-britisk.jpg
 date: 2012-11-06T18:26:30+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -35,6 +36,7 @@ tags:
   - sony pictures
 rating: 8
 movie: "Arthur Christmas"
+
 ---
 **Hvordan klarer julenissen å levere gaver til alle barn i verden på en eneste natt? Britiske Aardman Animation gir deg løsningen på gåten. <!--more-->**
 

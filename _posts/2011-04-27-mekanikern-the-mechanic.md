@@ -3,6 +3,8 @@ id: 240
 title: Mekanikern
 description: "Jason Statham som en harding som skal drepe alle (nok en gang). The Mechanic har premiere fredag!"
 image: /wp-content/uploads/2011/04/the-mechanic-1024x682.jpg
+thumb: /assets/thumbs/2011-04-27-mekanikern-the-mechanic.jpg
+hero: /assets/thumbs/2011-04-27-mekanikern-the-mechanic-l.jpg
 date: 2011-04-27T13:26:46+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +18,7 @@ tags:
   - Jeff Chase
   - Mini Anden
   - Tony Goldwyn
+
 ---
 **Jason Statham som en harding som skal drepe alle (nok en gang). The Mechanic har premiere fredag!**
 [<img class="alignnone size-large wp-image-244" title="the mechanic" src="/wp-content/uploads/2011/04/the-mechanic-1024x682.jpg" alt="" width="620" height="412" />](/wp-content/uploads/2011/04/the-mechanic.jpg)

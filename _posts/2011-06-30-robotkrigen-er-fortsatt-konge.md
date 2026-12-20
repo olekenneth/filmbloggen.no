@@ -3,6 +3,7 @@ id: 450
 title: Robotkrigen er fortsatt konge!
 description: "En av sommerens klart største filmer hadde verdenspremiere onsdag 29. juni og jeg hadde jo selvfølgelig ikke noe annet valg enn å ta turen for å være der…"
 image: /wp-content/uploads/2011/04/transformers-dark-of-the-moon-9.jpg
+thumb: /assets/thumbs/2011-06-30-robotkrigen-er-fortsatt-konge.jpg
 date: 2011-06-30T11:30:15+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Rosie Huntington-Whiteley
   - Shia LaBeouf
   - Tyrese Gibson
+
 ---
 **En av sommerens klart største filmer hadde verdenspremiere onsdag 29. juni og jeg hadde jo selvfølgelig ikke noe annet valg enn å ta turen for å være der på første visning på dagen. Som vanlig skuffet ikke duoen Michael Bay og Steven Spielberg. FOR EN FILM!**
 (Anmeldelse av Transformers: Dark of the Moon)

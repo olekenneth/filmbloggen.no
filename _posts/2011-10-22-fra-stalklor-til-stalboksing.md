@@ -3,6 +3,7 @@ id: 1599
 title: Fra stålklør til stålboksing
 description: "Hva får du når du blander «karate kid» og «transformers»? Jo, filmen REAL STEEL. Etter å ha spilt i filmer som Deception, Australia, X-Men origins og…"
 image: /wp-content/uploads/2011/10/xluvkuv1-620x413.jpg
+thumb: /assets/thumbs/2011-10-22-fra-stalklor-til-stalboksing.jpg
 date: 2011-10-22T17:06:09+00:00
 author: Anja Charlotte
 layout: post
@@ -15,6 +16,7 @@ tags:
   - Hugh Jackman
   - Real Steel
   - Roboter
+
 ---
 **Hva får du når du blander «karate kid» og «transformers»? Jo, filmen REAL STEEL.**
 <img class="alignnone size-large wp-image-1607" src="/wp-content/uploads/2011/10/xluvkuv1-620x413.jpg" alt="" width="620" height="413" />

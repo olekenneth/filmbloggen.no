@@ -3,6 +3,7 @@ id: 1440
 title: 'Film For Faen: Et Døgn i New York'
 description: "«Et døgn i New York» med Olsen tvillingene er et typisk eksempel på et forhold mellom tvillingsøstre som er den rake motsetning av hverandre, og hvor…"
 image: /wp-content/uploads/2011/10/337837-6-1270194458258.jpg
+thumb: /assets/thumbs/2011-10-12-film-for-faen-et-dogn-i-new-york.jpg
 date: 2011-10-12T20:51:45+00:00
 author: Marthe
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Mary-Kate Olsen
 rating: 2
 movie: "New York Minute"
+
 ---
 **«Et døgn i New York» med Olsen tvillingene er et typisk eksempel på et forhold mellom tvillingsøstre som er den rake motsetning av hverandre, og hvor historien alltid ender godt. <!--more-->**
 

@@ -3,6 +3,7 @@ id: 10903
 title: Hercules gir det du forventer
 description: "Hercules gir deg god action og tre nordmenn i sverd og sandaler-film. Det er som forventet, men ikke akkurat minneverdig."
 image: /wp-content/uploads/2014/07/Hercules-nordmen-620x281.jpg
+thumb: /assets/thumbs/2014-07-31-hercules-gir-det-du-forventer.jpg
 date: 2014-07-31T22:19:54+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -20,6 +21,7 @@ tags:
   - The Rock
 rating: 4
 movie: "Hercules"
+
 ---
 **Hercules gir deg god action og tre nordmenn i sverd og sandaler-film. Det er som forventet, men ikke akkurat minneverdig.**
 

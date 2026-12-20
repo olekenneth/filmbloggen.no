@@ -3,6 +3,8 @@ id: 408
 title: Seth Rogen som Alien
 description: "Jeg vet at de aller fleste har sett på Seth Rogen som et Alien i mange år allerede. Han er jo tross alt såpass hårete at han umulig kan være fra jorda…"
 image: /wp-content/uploads/2011/06/paul-1024x576.jpg
+thumb: /assets/thumbs/2011-06-10-seth-rogen-som-alien.jpg
+hero: /assets/thumbs/2011-06-10-seth-rogen-som-alien-l.jpg
 date: 2011-06-10T15:06:57+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -24,6 +26,7 @@ tags:
   - Seth Rogen
   - Sigourney Weaver
   - Simon Pegg
+
 ---
 **Jeg vet at de aller fleste har sett på Seth Rogen som et Alien i mange år allerede. Han er jo tross alt såpass hårete at han umulig kan være fra jorda. Men i denne filmen har han bare stemmen til «Paul» som prøver å rømme tilbake til sin verden etter over 50 år i fangenskap på jorda.**
 

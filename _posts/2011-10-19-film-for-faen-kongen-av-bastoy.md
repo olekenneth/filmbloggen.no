@@ -3,6 +3,8 @@ id: 1511
 title: 'Film For Faen: Kongen av Bastøy'
 description: "Erling ankommer Bastøy med sin egen agenda; å komme seg bort derfra fortest mulig. Og han er villig til å gå langt for å slippe unna et undertrykkende og…"
 image: /wp-content/uploads/2011/10/Kongen-av-Bastoy-bilde-4.jpg
+thumb: /assets/thumbs/2011-10-19-film-for-faen-kongen-av-bastoy.jpg
+hero: /assets/thumbs/2011-10-19-film-for-faen-kongen-av-bastoy-l.jpg
 date: 2011-10-19T00:53:20+00:00
 author: Marthe
 layout: post
@@ -16,6 +18,7 @@ tags:
   - Trond Nilssen
 rating: 10
 movie: "Kongen av Bastøy"
+
 ---
 **Erling ankommer Bastøy med sin egen agenda; å komme seg bort derfra fortest mulig. Og han er villig til å gå langt for å slippe unna et undertrykkende og brutalt regime.**
 

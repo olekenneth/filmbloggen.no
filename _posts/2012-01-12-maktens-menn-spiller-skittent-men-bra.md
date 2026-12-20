@@ -3,6 +3,7 @@ id: 1821
 title: Maktens menn spiller skittent, men bra!
 description: "Guvernør Mike Morris (George Clooney) kjemper for å bli demokratenes presidentkandidat. Morris representerer den ærlige politikeren som ikke vil ty til…"
 image: /wp-content/uploads/2012/01/nouriqq16-620x413.jpg
+thumb: /assets/thumbs/2012-01-12-maktens-menn-spiller-skittent-men-bra.jpg
 date: 2012-01-12T23:21:14+00:00
 author: vegard
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Ryan Gosling
 rating: 8
 movie: "The ides of March"
+
 ---
 **Guvernør  Mike Morris (George Clooney) kjemper for å bli demokratenes presidentkandidat. Morris representerer den ærlige politikeren som ikke vil ty til skitne midler for å bli president, men i kulissene lurer de slue valgkamplederne.**
 

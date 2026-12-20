@@ -3,6 +3,8 @@ id: 184
 title: 'Fra skuffen: The Pursuit of Happyness'
 description: "En av Hollywoods største navn i denne perioden Will Smith leverte en av sine beste prestasjoner når han spiller i den sanne historien om Chris Gardner."
 image: /wp-content/uploads/2011/04/pursuit-1024x682.jpg
+thumb: /assets/thumbs/2011-04-18-fra-skuffen-1.jpg
+hero: /assets/thumbs/2011-04-18-fra-skuffen-1-l.jpg
 date: 2011-04-18T16:30:50+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -17,6 +19,7 @@ tags:
   - Will Smith
 rating: 8
 movie: "The Pursuit of Happyness"
+
 ---
 **En av Hollywoods største navn i denne perioden Will Smith leverte en av sine beste prestasjoner når han spiller i den sanne historien om Chris Gardner.<!--more-->**
 

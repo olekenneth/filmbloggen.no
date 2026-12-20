@@ -3,6 +3,7 @@ id: 1658
 title: Fra magi til det overnaturlige
 description: "Daniel Radcliffe er tilbake på kinolerretet i 2012, men denne gangen som advokat i en film om gjenferd."
 image: /wp-content/uploads/2011/10/TheWoman-620x465.jpg
+thumb: /assets/thumbs/2011-10-27-fra-magi-til-det-overnaturlige.jpg
 date: 2011-10-27T12:00:09+00:00
 author: Anja Charlotte
 layout: post
@@ -13,6 +14,7 @@ tags:
   - Daniel Radcliffe
   - Ghosts
   - The Woman in Black
+
 ---
 **Daniel Radcliffe er tilbake på kinolerretet i 2012**, men denne gangen **som advokat** i en film om gjenferd.
 

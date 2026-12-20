@@ -3,6 +3,7 @@ id: 4542
 title: Første titt på Sheens nye serie
 description: "I går hadde Anger Management premiere på amerikansk TV. Og etter å ha sett de to første episodene er jeg ikke akkurat imponert."
 image: /wp-content/uploads/2012/06/Charlie-Sheen-Anger-Management-Star-620x296.jpg
+thumb: /assets/thumbs/2012-06-29-forste-titt-pa-sheens-nye-serie.jpg
 date: 2012-06-29T18:16:45+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/06/29/forste-titt-pa-sheens-nye-serie/
 categories:
   - Artikler
   - TV
+
 ---
 **I går hadde Anger Management premiere på amerikansk TV. Og etter å ha sett de to første episodene er jeg ikke akkurat imponert. **<!--more-->
 

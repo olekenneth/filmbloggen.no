@@ -3,6 +3,7 @@ id: 2811
 title: Den perfekte superhelten
 description: "John Carter er en visuell nytelse, som har en perfekt blanding av action, humor og effekter."
 image: /wp-content/uploads/2012/03/john-carter-620x412.jpg
+thumb: /assets/thumbs/2012-03-10-den-perfekte-superhelt.jpg
 date: 2012-03-10T18:41:26+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -26,6 +27,7 @@ tags:
   - with Thomas Hayden Church
 rating: 8
 movie: "John Carter"
+
 ---
 **John Carter er en visuell nytelse, som har en perfekt blanding av action, humor og effekter.**<!--more-->
 

@@ -3,6 +3,7 @@ id: 5114
 title: Sjarm og samfunnskritikk i Magic Mike
 description: "På overflaten er Magic Mike en morsom vri på objektifiseringen av kjønnsroller i film, men den markerer også Soderberghs andre titt på finanskrisen i…"
 image: /wp-content/uploads/2012/07/4-001-620x412.jpg
+thumb: /assets/thumbs/2012-07-18-sjarm-og-samfunnskritikk-i-magic-mike.jpg
 date: 2012-07-18T14:35:43+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -25,6 +26,7 @@ tags:
   - The Girlfriend Experience
 rating: 6
 movie: "Magic Mike"
+
 ---
 **På overflaten er Magic Mike en morsom vri på objektifiseringen av kjønnsroller i film, men den markerer også Soderberghs andre titt på finanskrisen i Amerika. Dessverre klarer den ikke å gjøre det The Girlfriend Experience gjorde i 2009.**
 

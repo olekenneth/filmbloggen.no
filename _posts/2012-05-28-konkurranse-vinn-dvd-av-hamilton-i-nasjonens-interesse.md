@@ -3,12 +3,14 @@ id: 3828
 title: 'Konkurranse: Vinn DVD av Hamilton – I Nasjonens Interesse'
 description: "Svar på tre enkle spørsmål og vinn en DVD av «Hamilton – I Nasjonens Interesse»."
 image: /wp-content/uploads/2012/05/hamilton-620x429.jpg
+thumb: /assets/thumbs/2012-05-28-konkurranse-vinn-dvd-av-hamilton-i-nasjonens-interesse.jpg
 date: 2012-05-28T17:03:01+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/05/28/konkurranse-vinn-dvd-av-hamilton-i-nasjonens-interesse/
 categories:
   - Konkurranser
+
 ---
 **Svar på tre enkle spørsmål og vinn en DVD av «Hamilton – I Nasjonens Interesse».**<!--more-->
 

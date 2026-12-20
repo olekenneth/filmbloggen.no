@@ -3,6 +3,7 @@ id: 1454
 title: Morsomheter og mordforsøk
 description: "Horrible Bosses er stjernespekket og veldig godt gjennomført!"
 image: /wp-content/uploads/2011/10/jkfjqyd33-620x413.jpg
+thumb: /assets/thumbs/2011-10-18-morsomheter-og-mordforsok.jpg
 date: 2011-10-18T16:32:31+00:00
 author: brennum
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Kevin Spacey
 rating: 8
 movie: "Horrible Bosses"
+
 ---
 **Horrible Bosses er stjernespekket og veldig godt gjennomført!**<!--more-->
 

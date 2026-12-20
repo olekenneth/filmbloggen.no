@@ -3,6 +3,7 @@ id: 6899
 title: Frykt og avsky i småby-Amerika
 description: "ParaNorman er en forbløffende animert og uvanlig skrekkhistorie hvor nesten alle fordommer blir tilbakebevist. Den er vel verdt kinopengene— men ikke hvis…"
 image: /wp-content/uploads/2012/09/ParaNorman2.jpg
+thumb: /assets/thumbs/2012-09-11-frykt-og-avsky-i-smaby-amerika.jpg
 date: 2012-09-11T17:52:44+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -38,6 +39,7 @@ tags:
   - zombie
 rating: 9
 movie: "ParaNorman"
+
 ---
 **ParaNorman er en forbløffende animert og uvanlig skrekkhistorie hvor nesten alle fordommer blir tilbakebevist. Den er vel verdt kinopengene— men ikke hvis du ser den med norsk dubbing.<!--more-->**
 

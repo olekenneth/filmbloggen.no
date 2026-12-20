@@ -3,6 +3,7 @@ id: 9663
 title: Virkelighetsflukt
 description: "Robert Zemeckis nye film Flight byr på skuespillerprestasjoner i særklasse og actionfylt katastroferedning. Kappløpet om en Oscar har nettopp fått en mer…"
 image: /wp-content/uploads/2013/01/ojqkpsy17-620x465.jpg
+thumb: /assets/thumbs/2013-01-27-virkelighetsflukt.jpg
 date: 2013-01-27T00:02:45+00:00
 author: julie
 layout: post
@@ -29,6 +30,7 @@ tags:
   - Tamara Tunie
 rating: 9
 movie: "Flight"
+
 ---
 ****Robert Zemeckis nye film Flight byr på skuespillerprestasjoner i særklasse og actionfylt katastroferedning. Kappløpet om en Oscar har nettopp fått en mer enn verdig deltaker.<!--more-->****
 

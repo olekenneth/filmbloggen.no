@@ -3,6 +3,7 @@ id: 5156
 title: Kevin James som MMA-fighter
 description: "Ja, du leste riktig. Tjukkingen fra Kongen av Queens har rollen som Scott Voss i «Here Comes the Boom». Og han ser faen meg litt «butch» ut."
 image: /wp-content/uploads/2012/07/HereBoom.jpg
+thumb: /assets/thumbs/2012-07-26-kevin-james-som-mma-fighter.jpg
 date: 2012-07-26T13:06:28+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +17,7 @@ tags:
   - melissa peterman
   - oppkommende
   - selma hayek
+
 ---
 **Ja, du leste riktig. Tjukkingen fra Kongen av Queens har rollen som Scott Voss i «Here Comes the Boom». Og han ser faen meg litt «butch» ut.**<!--more-->
 

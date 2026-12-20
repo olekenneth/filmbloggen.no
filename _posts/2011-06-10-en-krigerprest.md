@@ -3,6 +3,7 @@ id: 404
 title: En krigerprest!
 description: "En helt OK film med Paul Bettany som en krigerprest som beskytter menneskeheten mot vampyrene."
 image: /wp-content/uploads/2011/06/priest1-620x413.jpg
+thumb: /assets/thumbs/2011-06-10-en-krigerprest.jpg
 date: 2011-06-10T00:41:22+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Maggie Q
   - Paul Bettany
   - Scott Charles Stewart
+
 ---
 ****En helt OK film med Paul Bettany som en krigerprest som beskytter menneskeheten mot vampyrene.
 [<img class="alignnone size-large wp-image-612" title="priest riktig" src="/wp-content/uploads/2011/06/priest1-620x413.jpg" alt="" width="620" height="413" />](/wp-content/uploads/2011/06/priest1.jpg)

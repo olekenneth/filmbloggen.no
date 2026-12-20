@@ -3,6 +3,7 @@ id: 1647
 title: 'Film For Faen: The Wedding Date'
 description: "Kat Ellis returnerer til sine foreldre i London til søsterens bryllup. Redd for å konfrontere sin tidligere forlovede, som dumpet henne to år tidligere…"
 image: /wp-content/uploads/2011/10/wedding-date-the-20050131003531025-620x408.jpg
+thumb: /assets/thumbs/2011-10-26-film-for-faen-the-wedding-date.jpg
 date: 2011-10-26T16:40:33+00:00
 author: Marthe
 layout: post
@@ -12,6 +13,7 @@ categories:
   - Romantisk
 rating: 8
 movie: "The Wedding Date"
+
 ---
 **Kat Ellis returnerer til sine foreldre i London til søsterens bryllup. Redd for å konfrontere sin tidligere forlovede, som dumpet henne to år tidligere, hyrer hun en topp-skuff mannlig eskorte til å posere som hennes nye kjæreste.**
 

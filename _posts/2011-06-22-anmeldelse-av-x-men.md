@@ -3,6 +3,8 @@ id: 432
 title: Anmeldelse av X-Men
 description: "Jeg må ærlig innrømme at jeg misunner de som ikke har sett de foregående filmene, fordi hadde denne filmen stått for seg selv hadde den blitt skikkelig…"
 image: /wp-content/uploads/2011/06/x-men-first-class-1024x642.jpg
+thumb: /assets/thumbs/2011-06-22-anmeldelse-av-x-men.jpg
+hero: /assets/thumbs/2011-06-22-anmeldelse-av-x-men-l.jpg
 date: 2011-06-22T01:00:04+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -18,6 +20,7 @@ tags:
   - Matthew Vaughn
   - Michael Fassbender
   - Nicholas Hoult
+
 ---
 ****Jeg må ærlig innrømme at jeg misunner de som ikke har sett de foregående filmene, fordi hadde denne filmen stått for seg selv hadde den blitt skikkelig magisk.
 [<img class="alignnone size-large wp-image-433" title="X-men" src="/wp-content/uploads/2011/06/x-men-first-class-1024x642.jpg" alt="" width="620" height="388" />](//filmbloggen.net/?attachment_id=433)

@@ -3,6 +3,7 @@ id: 4049
 title: Orgasmepreget Snøhvit
 description: "“Snow White and the Huntsman” er årets andre Snøhvit-filmatisering, og denne er noe mørkere og henvender seg til et mer voksent publikum enn hva “Lille…"
 image: /wp-content/uploads/2012/06/snow-white-620x263.jpg
+thumb: /assets/thumbs/2012-06-08-orgasmepreget-snohvit.jpg
 date: 2012-06-08T15:56:25+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Vincent Regan
 rating: 4
 movie: "Snow White and the Huntsman"
+
 ---
 **“Snow White and the Huntsman” er årets andre Snøhvit-filmatisering, og denne er noe mørkere og henvender seg til et mer voksent publikum enn hva “Lille speil på veggen der” gjorde. Det er likevel minimalt med blod og gørr også her – hvilket er nokså tåpelig. Dette er jo alvor.<!--more-->**
 

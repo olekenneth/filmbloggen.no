@@ -3,6 +3,7 @@ id: 3663
 title: En tynn Jonah Hill med samme penishumor
 description: "Jeg var redd for at fordi Jonah Hill hadde gått ned så mange kilo i 21 Jump Street at han kom til å forandre seg. Men rollen til Hill var akkurat som vi…"
 image: /wp-content/uploads/2012/05/ualuycu4-620x413.jpg
+thumb: /assets/thumbs/2012-06-13-en-tynn-jonah-hill-med-samme-penishumor.jpg
 date: 2012-06-13T14:54:33+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Rob Riggle
 rating: 7
 movie: "21 Jump Street"
+
 ---
 **Jeg var redd for at fordi Jonah Hill hadde gått ned så mange kilo i 21 Jump Street at han kom til å forandre seg. Men rollen til Hill var akkurat som vi er vant til.**<!--more-->
 

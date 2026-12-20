@@ -3,6 +3,8 @@ id: 10727
 title: Søt, men skuffende
 description: "Despicable Me 2 har mye kreativ visuell humor, men overfokuserer dessverre på mindre interessante figurer."
 image: /wp-content/uploads/2013/07/12.jpg
+thumb: /assets/thumbs/2013-07-17-sot-men-skuffende.jpg
+hero: /assets/thumbs/2013-07-17-sot-men-skuffende-l.jpg
 date: 2013-07-17T15:47:23+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -33,6 +35,7 @@ tags:
   - Steve Carell
 rating: 7
 movie: "Despicable Me 2"
+
 ---
 **_Despicable Me 2_** **har mye kreativ visuell humor, men overfokuserer dessverre på mindre interessante figurer. <!--more-->**
 

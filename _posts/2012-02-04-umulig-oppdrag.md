@@ -3,6 +3,7 @@ id: 2225
 title: Nok Et Umulig Oppdrag
 description: "Ethan Hunt har nok et umulig oppdrag å utføre, denne gangen med en helt ny gjeng og langt flere hendige gadgets."
 image: /wp-content/uploads/2012/02/mission-impossible-ghost-protocol-620x442.jpg
+thumb: /assets/thumbs/2012-02-04-umulig-oppdrag.jpg
 date: 2012-02-04T17:11:07+00:00
 author: brennum
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Tom Cruise
 rating: 8
 movie: "Mission: Impossible - Ghost Protocol"
+
 ---
 **Ethan Hunt har nok et umulig oppdrag å utføre, denne gangen med en helt ny gjeng og langt flere hendige gadgets.**
 

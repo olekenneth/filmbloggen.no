@@ -3,6 +3,8 @@ id: 1
 title: 'Ukas Idrettsfilm #8: The Fighter'
 description: "En motiverende og sterk historie om bokseren Micky Ward."
 image: /wp-content/uploads/2011/03/the-fighter2.jpg
+thumb: /assets/thumbs/2011-03-31-the-fighter.jpg
+hero: /assets/thumbs/2011-03-31-the-fighter-l.jpg
 date: 2011-03-31T20:35:49+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +22,7 @@ tags:
   - Mark Wahlberg
   - Melissa Leo
   - Salvatore Santone
+
 ---
 **En motiverende og sterk historie om bokseren Micky Ward.**
 

@@ -3,6 +3,7 @@ id: 6271
 title: Enda en actionbom med The Expendables 2
 description: "The Expendables har et perfekt utgangspunkt for å skape en klassisk actionfilm, men verken denne eller den første klarer det."
 image: /wp-content/uploads/2012/08/11-003-620x413.jpg
+thumb: /assets/thumbs/2012-08-17-enda-en-actionbom-med-the-expendables-2.jpg
 date: 2012-08-17T09:37:34+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -21,6 +22,7 @@ tags:
   - The Expendables 2
 rating: 4
 movie: "The Expendables 2"
+
 ---
 **The Expendables har et perfekt utgangspunkt for å skape en klassisk actionfilm, men verken denne eller den første klarer det. <!--more-->**
 

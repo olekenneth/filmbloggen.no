@@ -3,6 +3,7 @@ id: 1847
 title: Abduction påfører mental smerte
 description: "Abduction har bare ikke et horribelt manus, skuespillere og en dialog man får vondt i hodet av. Det er ikke en gang gode effekter i actionscenene. Ikke…"
 image: /wp-content/uploads/2012/01/vsghehn5-620x412.jpg
+thumb: /assets/thumbs/2012-01-13-abduction-paforer-mental-smerte.jpg
 date: 2012-01-13T11:06:26+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Taylor Lautner
 rating: 2
 movie: "Abduction"
+
 ---
 **Abduction har bare ikke et horribelt manus, skuespillere og en dialog man får vondt i hodet av. Det er ikke en gang gode effekter i actionscenene. Ikke utsett deg selv for Abduction.**<!--more-->
 

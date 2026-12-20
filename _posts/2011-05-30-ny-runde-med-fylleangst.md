@@ -3,6 +3,7 @@ id: 376
 title: Ny runde med fylleangst!
 description: "The Hangover hadde ENDELIG premiere på fredag. Og den holder virkelig nivået oppe!!"
 image: /wp-content/uploads/2011/05/hangover-2-e1310576095397-620x463.jpg
+thumb: /assets/thumbs/2011-05-30-ny-runde-med-fylleangst.jpg
 date: 2011-05-30T13:47:20+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -18,6 +19,7 @@ tags:
   - liam neeson
   - Todd Phillips
   - Zack Galifianakis
+
 ---
 **The Hangover hadde ENDELIG premiere på fredag. Og den holder virkelig nivået oppe!!**
 

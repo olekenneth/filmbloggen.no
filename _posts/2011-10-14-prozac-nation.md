@@ -3,6 +3,7 @@ id: 1439
 title: Prozac Nation
 description: "Erik Skjoldbjærg leverer en nokså interessant dramafilm om rusmisbruk, familieforhold og psykisk lidelse. Den har historiemessige brister, men skuespillet…"
 image: /wp-content/uploads/2011/10/1-620x412.jpg
+thumb: /assets/thumbs/2011-10-14-prozac-nation.jpg
 date: 2011-10-14T12:53:31+00:00
 author: brennum
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Michelle Williams
 rating: 5
 movie: "Prozac Nation"
+
 ---
 ** **Erik Skjoldbjærg leverer en nokså interessant dramafilm om** ****rusmisbruk, familieforhold og psykisk lidelse. Den har historiemessige brister, men skuespillet er bra.
 **

@@ -3,6 +3,8 @@ id: 3305
 title: 'Topp 10: Idrettsfilmer'
 description: "For de som har lest Filmbloggen en stund vet at jeg har alltid vært en stor fan av idrettsfilmer. Vet ikke hva det er for noe, men de har alltid fascinert…"
 image: /wp-content/uploads/2011/04/coach-carter.jpg
+thumb: /assets/thumbs/2012-05-09-topp-10-idrettsfilmer.jpg
+hero: /assets/thumbs/2012-05-09-topp-10-idrettsfilmer-l.jpg
 date: 2012-05-09T12:42:14+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +12,7 @@ permalink: /2012/05/09/topp-10-idrettsfilmer/
 categories:
   - Artikler
   - Topp 10
+
 ---
 **For de som har lest Filmbloggen en stund vet at jeg har alltid vært en stor fan av idrettsfilmer. Vet ikke hva det er for noe, men de har alltid fascinert meg. Her er min topp 10 liste:**<!--more-->
 

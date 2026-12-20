@@ -3,6 +3,7 @@ id: 7508
 title: Blir ingen zombieaction i desember
 description: "Hadde et håp om at dette var en dårlig spøk! Men det er altså bestemt at Resident Evil: Retribution ikke skal vises på kino i Norge!"
 image: /wp-content/uploads/2012/10/Resident-Evil-Retribution-02.jpg
+thumb: /assets/thumbs/2012-10-16-blir-ingen-zombie-action-i-desember.jpg
 date: 2012-10-16T19:02:13+00:00
 author: Karina
 layout: post
@@ -15,6 +16,7 @@ tags:
   - Nyhet
   - Resident Evil 5
   - Retribution
+
 ---
 **Hadde et håp om at dette var en dårlig spøk! Men det er altså bestemt at Resident Evil: Retribution ikke skal vises på kino i Norge!**
 

@@ -3,6 +3,7 @@ id: 1289
 title: 'Terra Nova – Spielbergs dinosaur-serie'
 description: "Året er 2149, jorda er overbefolket og når planeten holder på å dø finner forskere en måte å reise tilbake i tid, for å bygge en ny sivilisasjon."
 image: /wp-content/uploads/2011/10/TerraNova2-620x387.jpg
+thumb: /assets/thumbs/2011-10-04-terra-nova-spielbergs-dinosaur-serie.jpg
 date: 2011-10-04T10:48:52+00:00
 author: Anja Charlotte
 layout: post
@@ -15,6 +16,7 @@ tags:
   - Stephen Lang
   - Stephen Spielberg
   - Terra Nova
+
 ---
 **Året er 2149, jorda er overbefolket og når planeten holder på å dø finner forskere en måte å reise tilbake i tid, for å bygge en ny sivilisasjon.<!--more-->**
 

@@ -3,6 +3,7 @@ id: 2104
 title: Robotboksing med Jackman
 description: "Hugh Jackman har hovedrollen i Real Steel. Skuespillet og animasjonen er strålende, men manuset og rolleutviklingen derimot er katastrofe. En film med…"
 image: /wp-content/uploads/2012/01/real-steel2-620x413.jpg
+thumb: /assets/thumbs/2012-01-27-robotboksing-med-jackman.jpg
 date: 2012-01-27T17:46:09+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Kevin Durand
 rating: 6
 movie: "Real Steel"
+
 ---
 **Hugh Jackman har hovedrollen i Real Steel. Skuespillet og animasjonen er strålende, men manuset og rolleutviklingen derimot er katastrofe. En film med potensiale som bare ble ok.<!--more-->**
 

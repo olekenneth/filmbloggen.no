@@ -3,6 +3,7 @@ id: 2896
 title: Reality-tv med livet på spill
 description: "The Hunger Games’ univers er lite troverdig og tvers igjennom kjedelig. Bøkene til Suzanne Collins er blitt en suksess blant ungdom, men jeg føler…"
 image: /wp-content/uploads/2012/03/the-hunger-games-movie-for-dummies-img-620x413.jpg
+thumb: /assets/thumbs/2012-03-29-reality-tv-med-livet-pa-spill.jpg
 date: 2012-03-29T16:25:25+00:00
 author: brennum
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Woody Harrelson
 rating: 5
 movie: "The Hunger Games"
+
 ---
 **The Hunger Games’ univers er lite troverdig og tvers igjennom kjedelig. Bøkene til Suzanne Collins er blitt en suksess blant ungdom, men jeg føler forøvrig at filmen kunne vi vært foruten.**
 ****

@@ -3,6 +3,7 @@ id: 1533
 title: Hva skjer med Wesley Snipes?
 description: "En av Hollywoods desidert tøffeste og macho skuespillere, Wesley Snipes aka Blade, er foreløpig å finne i fengsel etter at han i 2008 ble funnet skyldig i…"
 image: /wp-content/uploads/2011/10/yrgowlg2-620x415.jpg
+thumb: /assets/thumbs/2011-10-20-hva-skjer-med-wesley-snipes.jpg
 date: 2011-10-20T15:54:41+00:00
 author: Anja Charlotte
 layout: post
@@ -13,6 +14,7 @@ tags:
   - Blade
   - Fengsel
   - Wesley Snipes
+
 ---
 **Er i fengsel for å sone til 2013.**
 

@@ -3,6 +3,7 @@ id: 128
 title: Koselig og standard
 description: "Rachel McAdams og Harrison Ford i en romantisk komedie. Utganspunktet er jo litt interessant. (Anmeldelse av Morning Glory)"
 image: /wp-content/uploads/2011/04/morning-glory-e1310639205692-620x400.jpg
+thumb: /assets/thumbs/2011-04-12-koselig-og-standard.jpg
 date: 2011-04-12T16:00:04+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Rachel McAdams
   - Reed Birney
   - Vanessa Aspillaga
+
 ---
 **Rachel McAdams og Harrison Ford i en romantisk komedie. Utganspunktet er jo litt interessant.**
 (Anmeldelse av Morning Glory)

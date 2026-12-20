@@ -3,6 +3,7 @@ id: 9813
 title: Uinspirert Jeremy Renner
 description: "Hansel and Gretel: Witch Hunters klarer ikke å engasjere meg i det hele tatt. Verken i den positive eller i den negative retningen. Dette er nemlig ikke…"
 image: /wp-content/uploads/2013/02/mdwhlno8-620x412.jpg
+thumb: /assets/thumbs/2013-02-09-uinspirert-jeremy-renner.jpg
 date: 2013-02-09T23:52:15+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -12,6 +13,7 @@ categories:
   - Eventyr
 rating: 4
 movie: "Hansel and Gretel: Witch Hunters"
+
 ---
 **Hansel and Gretel: Witch Hunters klarer ikke å engasjere meg i det hele tatt. Verken i den positive eller i den negative retningen. Dette er nemlig ikke noe mer enn «greit nok», selv etter hodeløs actionstandard.<!--more-->**
 

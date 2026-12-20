@@ -3,6 +3,7 @@ id: 5553
 title: Harry Potter for voksne
 description: "I «The Woman in Black» skal Daniel Radcliffe overbevise oss om at han kan spille andre enn Harry Potter på film. Skummel er den uansett."
 image: /wp-content/uploads/2012/07/The-Woman-in-Black-620x411.jpg
+thumb: /assets/thumbs/2012-07-28-harry-potter-mot-spokelset.jpg
 date: 2012-07-28T15:33:52+00:00
 author: Thomas Lien
 layout: post
@@ -29,6 +30,7 @@ tags:
   - Victor McGuire
 rating: 7
 movie: "The Woman in Black"
+
 ---
 **I «The Woman in Black» skal Daniel Radcliffe overbevise oss om at han kan spille andre enn Harry Potter på film. Skummel er den uansett.<!--more-->**
 

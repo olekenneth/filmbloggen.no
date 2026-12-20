@@ -3,6 +3,7 @@ id: 7165
 title: Moderne western
 description: "Vi har tatt en liten titt på den amerikanske dramaserien Justified."
 image: /wp-content/uploads/2012/09/Justified-Wallpaper-justified-13027063-900-563-620x387.jpg
+thumb: /assets/thumbs/2012-09-24-moderne-western.jpg
 date: 2012-09-24T16:45:37+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -12,6 +13,7 @@ categories:
   - Anmeldelser
   - Drama
   - TV
+
 ---
 **Vi har tatt en liten titt på den amerikanske dramaserien Justified.**<!--more-->
 

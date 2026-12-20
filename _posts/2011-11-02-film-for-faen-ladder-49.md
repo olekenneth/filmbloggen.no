@@ -3,6 +3,7 @@ id: 1715
 title: 'Film For Faen: Ladder 49'
 description: "Ladder 49 er en utrolig god skildring av brannmenns hverdager, hvordan det er blant gutta på stasjonen, og ikke minst hvordan det er hjemme."
 image: /wp-content/uploads/2011/11/ladder-49-9-620x413.jpg
+thumb: /assets/thumbs/2011-11-02-film-for-faen-ladder-49.jpg
 date: 2011-11-02T12:47:34+00:00
 author: Marthe
 layout: post
@@ -12,6 +13,7 @@ categories:
   - Drama
 rating: 10
 movie: "Ladder 49"
+
 ---
 **Ladder 49 er en utrolig god skildring av brannmenns hverdager, hvordan det er blant gutta på stasjonen, og ikke minst hvordan det er hjemme.**
 

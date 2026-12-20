@@ -3,6 +3,7 @@ id: 1941
 title: Galgenhumor og kreft
 description: "En fantastisk kompiskomedie med god karakterutvikling og du ler til du detter ut av skolen."
 image: /wp-content/uploads/2012/01/50.50-620x412.jpg
+thumb: /assets/thumbs/2012-01-24-galgenhumor-og-kreft.jpg
 date: 2012-01-24T19:10:39+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Will Reiser
 rating: 9
 movie: "50 / 50"
+
 ---
 ****En fantastisk kompiskomedie med god karakterutvikling og du ler til du detter ut av skolen.<!--more-->****
 

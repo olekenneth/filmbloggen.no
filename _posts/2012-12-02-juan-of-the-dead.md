@@ -3,6 +3,7 @@ id: 7755
 title: Juan of the Dead
 description: "Varm opp lattermusklene og nyt blodige, spektakulære scener i denne spansk-cubanske herligheten!"
 image: /wp-content/uploads/2012/10/Juan-of-The-Dead-bilde-04-620x333.png
+thumb: /assets/thumbs/2012-12-02-juan-of-the-dead.jpg
 date: 2012-12-02T12:44:07+00:00
 author: Karina
 layout: post
@@ -21,6 +22,7 @@ tags:
   - skrekk
 rating: 9
 movie: "Juan de los Muertos"
+
 ---
 **Varm opp lattermusklene og nyt blodige, spektakulære scener i denne spansk-cubanske herligheten!<!--more-->**
 

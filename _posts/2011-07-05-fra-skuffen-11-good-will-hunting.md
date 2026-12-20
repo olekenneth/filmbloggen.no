@@ -3,6 +3,7 @@ id: 486
 title: 'Fra skuffen #11: Good Will Hunting'
 description: "Denne uka har jeg valgt en gammel klassiker med Matt Damon og Ben Affleck."
 image: /wp-content/uploads/2011/07/good_will_hunting.jpg
+thumb: /assets/thumbs/2011-07-05-fra-skuffen-11-good-will-hunting.jpg
 date: 2011-07-05T16:06:16+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +17,7 @@ tags:
   - Minnie Driver
   - Robin Williams
   - Stellan Skarsgård
+
 ---
 **Denne uka har jeg valgt en gammel klassiker med Matt Damon og Ben Affleck.**<!--more-->
 

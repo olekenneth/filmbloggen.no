@@ -3,6 +3,7 @@ id: 257
 title: Marvel-magien fortsetter
 description: "Gjett om jeg har gleda meg lenge til å se Thor. Den skuffet ikke i et sekund! (Anmeldelse av Thor)"
 image: /wp-content/uploads/2011/04/thor2-e1310589960998-620x484.jpg
+thumb: /assets/thumbs/2011-04-29-marvel-magien-fortsetter.jpg
 date: 2011-04-29T11:24:34+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Samuel L. Jackson
   - Stellan Skarsgård
   - Tom Hiddleston
+
 ---
 **Gjett om jeg har gleda meg lenge til å se Thor. Den skuffet ikke i et sekund!
 ** (Anmeldelse av Thor)

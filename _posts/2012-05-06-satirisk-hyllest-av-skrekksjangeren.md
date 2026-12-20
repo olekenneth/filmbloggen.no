@@ -3,6 +3,7 @@ id: 3299
 title: Satirisk hyllest av skrekksjangeren
 description: "Joss Whedon står bak manuset i nok en fantastisk film. Sist uke var han aktuell som regissør og manusforfatter på The Avengers. Den 11. mai bør du komme…"
 image: /wp-content/uploads/2012/05/lqcxklt2-620x413.jpg
+thumb: /assets/thumbs/2012-05-06-satirisk-hyllest-av-skrekksjangeren.jpg
 date: 2012-05-06T13:44:22+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Kristen Connolly
 rating: 9
 movie: "The Cabin in the Woods"
+
 ---
 **Joss Whedon står bak manuset i nok en fantastisk film. Sist uke var han aktuell som regissør og manusforfatter på The Avengers. Den 11. mai bør du komme deg på kino og se hans nyeste verk.**<!--more-->
 

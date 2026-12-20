@@ -3,6 +3,7 @@ id: 10556
 title: Menneskelige dyr i vannmaleriverden
 description: "Ernest & Celestine er vakkert animert og akkurat passe spennende og morsom."
 image: /wp-content/uploads/2013/06/vlcsnap-2013-06-20-02h48m24s15.png
+thumb: /assets/thumbs/2013-06-20-menneskelige-dyr-i-vannmaleriverden.jpg
 date: 2013-06-20T23:20:00+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -37,6 +38,7 @@ tags:
   - Vincent Patar
 rating: 8
 movie: "Ernest & Celestine"
+
 ---
 <b style="mso-bidi-font-weight: normal;"><i style="mso-bidi-font-style: normal;">Ernest & Celestine</i> er vakkert animert og akkurat passe spennende og morsom. <!--more--></b>
 

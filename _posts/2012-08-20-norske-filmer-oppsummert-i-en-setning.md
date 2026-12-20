@@ -3,6 +3,7 @@ id: 6321
 title: Norske filmer oppsummert i én setning
 description: "Årets sannsynligvis beste norske film «Kon-Tiki» har premiere denne uka. For at du skal få tid til å se den har vi oppsummert et knippe norske filmer med…"
 image: /wp-content/uploads/2012/08/Uno-ferdig.jpg
+thumb: /assets/thumbs/2012-08-20-norske-filmer-oppsummert-i-en-setning.jpg
 date: 2012-08-20T12:18:33+00:00
 author: Thomas Lien
 layout: post
@@ -25,6 +26,7 @@ tags:
   - Tomme Tønner
   - Trolljegeren
   - Uno
+
 ---
 **Årets sannsynligvis beste norske film «Kon-Tiki» har premiere denne uka. For at du skal få tid til å se den har vi oppsummert et knippe norske filmer med én setning.**
 

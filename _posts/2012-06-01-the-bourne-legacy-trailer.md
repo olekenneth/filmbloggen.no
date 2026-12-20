@@ -3,6 +3,7 @@ id: 3889
 title: The Bourne Legacy-trailer
 description: "Jeremy Renner har virkelig vært i siget i det siste. Nå er han klar med ny film: The Bourne Legacy."
 image: /wp-content/uploads/2012/06/xljyxdj1-620x413.jpg
+thumb: /assets/thumbs/2012-06-01-the-bourne-legacy-trailer.jpg
 date: 2012-06-01T11:03:36+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Rachel Weisz
   - Scott Glenn
   - Stacy Keach
+
 ---
 **Jeremy Renner har virkelig vært i siget i det siste. Nå er han klar med ny film: The Bourne Legacy.<!--more-->**
 

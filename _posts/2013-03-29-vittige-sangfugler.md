@@ -3,6 +3,7 @@ id: 10186
 title: Vittige sangfugler
 description: "Pitch Perfect er en feelgood-film myntet på Glee-generasjonen og tilhengere av forutsigbare romanser. Allikevel har den musikknumre som er irriterende…"
 image: /wp-content/uploads/2013/03/32-620x310.jpg
+thumb: /assets/thumbs/2013-03-29-vittige-sangfugler.jpg
 date: 2013-03-29T15:17:10+00:00
 author: julie
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Skylar Astin
 rating: 8
 movie: "Pitch Perfect"
+
 ---
 **Pitch Perfect er en feelgood-film myntet på Glee-generasjonen og tilhengere av forutsigbare romanser. Allikevel har den musikknumre som er irriterende fengende.
 <!--more-->**

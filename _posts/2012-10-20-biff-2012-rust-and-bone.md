@@ -3,6 +3,7 @@ id: 7611
 title: 'BIFF 2012: Rust and Bone'
 description: "Rust and Bone er mitt første møte med den franske regissøren Jacques Audiard, men etter dette er jeg nødt til å se flere!"
 image: /wp-content/uploads/2012/10/13-620x310.jpg
+thumb: /assets/thumbs/2012-10-20-biff-2012-rust-and-bone.jpg
 date: 2012-10-20T17:43:26+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Thomas Bidegain
 rating: 6
 movie: "De rouille et d'os"
+
 ---
 **Rust and Bone er mitt første møte med den franske regissøren Jacques Audiard, men etter dette er jeg nødt til å se flere!<!--more-->**
 

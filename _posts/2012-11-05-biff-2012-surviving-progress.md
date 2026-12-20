@@ -3,6 +3,7 @@ id: 7940
 title: 'BIFF 2012: Surviving Progress'
 description: "Hvordan skal menneskeheten overleve når vi har en stadig voksende befolkning og stadig minkende naturressurser? Dokumentaren Surviving Progress gir ikke…"
 image: /wp-content/uploads/2012/11/surviving_suit-620x357.jpg
+thumb: /assets/thumbs/2012-11-05-biff-2012-surviving-progress.jpg
 date: 2012-11-05T01:41:31+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -33,6 +34,7 @@ tags:
   - teknologi
 rating: 7
 movie: "Surviving Progress"
+
 ---
 **Hvordan skal menneskeheten overleve når vi har en stadig voksende befolkning og stadig minkende naturressurser? Dokumentaren _Surviving Progress_ gir ikke svaret, men setter i alle fall tankene våre i gang rundt temaet. <!--more-->**
 

@@ -3,6 +3,8 @@ id: 394
 title: Limitless var genial
 description: "Hvor mange har ikke lyst til å være i stand til å bruke 100 prosent av hjernekapasiteten og bli til en helt perfekt versjon av oss selv? Originaltittel…"
 image: /wp-content/uploads/2011/06/limitless-1024x682.jpg
+thumb: /assets/thumbs/2011-06-09-limitless-var-genial.jpg
+hero: /assets/thumbs/2011-06-09-limitless-var-genial-l.jpg
 date: 2011-06-09T21:34:49+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -20,6 +22,7 @@ tags:
   - Robert De Niro
   - Robert John Burke
   - Tomas Arana
+
 ---
 **Hvor mange har ikke lyst til å være i stand til å bruke 100 prosent av hjernekapasiteten og bli til en helt perfekt versjon av oss selv?**
 [<img class="alignnone size-large wp-image-395" title="Limitless" src="/wp-content/uploads/2011/06/limitless-1024x682.jpg" alt="" width="620" height="412" />](/wp-content/uploads/2011/06/limitless.jpg)[

@@ -3,6 +3,7 @@ id: 1228
 title: Action på repeat
 description: "Source Code er nå ute på både DVD og Blu-Ray. Dette er en film du bør få med deg!"
 image: /wp-content/uploads/2011/10/utnduyu4-620x345.jpg
+thumb: /assets/thumbs/2011-10-02-action-pa-repeat.jpg
 date: 2011-10-02T17:55:44+00:00
 author: Eileen
 layout: post
@@ -23,6 +24,7 @@ tags:
   - Vera Farmiga
 rating: 8
 movie: "Source Code"
+
 ---
 **Source Code er nå ute på både DVD og Blu-Ray. Dette er en film du bør få med deg!![](//filmbloggen.net/wp-includes/js/tinymce/plugins/wordpress/img/trans.gif)<!--more-->
 

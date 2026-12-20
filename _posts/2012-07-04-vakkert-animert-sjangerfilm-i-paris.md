@@ -3,6 +3,7 @@ id: 4689
 title: Vakkert animert sjangerfilm i Paris
 description: "En forutsigbar fortelling vi har sett mange ganger før, men som klarer å holde interessen og spenningskurven oppe med nydelig 2D-animasjon og proffe…"
 image: /wp-content/uploads/2012/07/6-1-620x348.jpg
+thumb: /assets/thumbs/2012-07-04-vakkert-animert-sjangerfilm-i-paris.jpg
 date: 2012-07-04T18:13:32+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -24,6 +25,7 @@ tags:
   - un vie de chat
 rating: 7
 movie: "Une vie de chat"
+
 ---
 **En forutsigbar fortelling vi har sett mange ganger før, men som klarer å holde interessen og spenningskurven oppe med nydelig 2D-animasjon og proffe ****actionscener.<!--more-->**
 

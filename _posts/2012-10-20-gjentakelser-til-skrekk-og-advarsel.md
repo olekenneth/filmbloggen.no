@@ -3,6 +3,7 @@ id: 7553
 title: Gjentakelser til skrekk og advarsel
 description: "Ingenting er bedre enn nervepirrende filmer der man sitter med dynen godt opp til nesetippen mens man ser på. Men fjerdemann ut i serien virker heller…"
 image: /wp-content/uploads/2012/10/paranormal-activity-4-Bilde-05-620x321.jpg
+thumb: /assets/thumbs/2012-10-20-gjentakelser-til-skrekk-og-advarsel.jpg
 date: 2012-10-20T17:53:56+00:00
 author: Karina
 layout: post
@@ -22,6 +23,7 @@ tags:
   - tennåringsskrekk
 rating: 4
 movie: "Paranormal Activity 4"
+
 ---
 **Ingenting er bedre enn nervepirrende filmer der man sitter med dynen godt opp til nesetippen mens man ser på. Men fjerdemann ut i serien virker heller bare skrekkelig kjent.<!--more-->**
 

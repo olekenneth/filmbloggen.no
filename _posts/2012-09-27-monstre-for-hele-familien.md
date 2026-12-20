@@ -3,6 +3,7 @@ id: 7190
 title: Monstre for hele familien
 description: "Sjekk inn på Hotel Transylvania og bli en av gjestene blant Dracula og monstre som skjuler seg i mørke langt unna mennesker. Men er disse fryktinngytende…"
 image: /wp-content/uploads/2012/09/hotel-transylvania-04-620x334.jpg
+thumb: /assets/thumbs/2012-09-27-monstre-for-hele-familien.jpg
 date: 2012-09-27T14:22:22+00:00
 author: Karina
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Steve Buscemi
 rating: 8
 movie: "Hotel Transylvania"
+
 ---
 **Sjekk inn på Hotel Transylvania og bli en av gjestene blant Dracula og monstre som skjuler seg i mørke langt unna mennesker. Men er disse fryktinngytende skapningene egentlig noe å frykte? <!--more-->**
 

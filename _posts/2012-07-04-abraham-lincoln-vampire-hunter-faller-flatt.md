@@ -3,6 +3,7 @@ id: 4650
 title: 'Abraham Lincoln: Vampire Hunter faller flatt'
 description: "Abraham Lincoln: Vampire Hunter er basert på boken med samme navn og det eneste filmen gir oss er greie actionscener og en bekreftelse på at bok til film…"
 image: /wp-content/uploads/2012/07/7-620x413.jpg
+thumb: /assets/thumbs/2012-07-04-abraham-lincoln-vampire-hunter-faller-flatt.jpg
 date: 2012-07-04T09:50:38+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Timur Bekmambetov
 rating: 6
 movie: "Abraham Lincoln: Vampire Hunter"
+
 ---
 **Abraham Lincoln: Vampire Hunter er basert på boken med samme navn og det eneste filmen gir oss er greie actionscener og en bekreftelse på at bok til film adaptasjoner ikke alltid fungerer.<!--more-->**
 

@@ -3,6 +3,7 @@ id: 5071
 title: Klisjèfylt adrenalin i Man on a Ledge
 description: "Man on a Ledge er fullstendig urealistisk å mangler grep på den virkelige verden, og det er bare en av filmens mange problemer."
 image: /wp-content/uploads/2012/07/oetgada12-620x412.jpg
+thumb: /assets/thumbs/2012-07-16-klisjefylt-adrenalin-i-man-on-a-ledge.jpg
 date: 2012-07-16T12:13:03+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -24,6 +25,7 @@ tags:
   - Titus Welliver
 rating: 5
 movie: "Man on a Ledge"
+
 ---
 **Man on a Ledge er fullstendig urealistisk å mangler grep på den virkelige verden, og det er bare en av filmens mange problemer.<!--more-->
 

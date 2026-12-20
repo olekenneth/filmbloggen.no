@@ -3,6 +3,7 @@ id: 1886
 title: Øyvinds Topp 3 Fra Bunnen
 description: "Her er en liste over filmer jeg skulle ønske jeg ikke hadde sett."
 image: /wp-content/uploads/2012/01/conan_the_barbarian-2011-rock-hard-fitness1-620x620.jpg
+thumb: /assets/thumbs/2012-01-25-oyvinds-topp-3-styr-unna.jpg
 date: 2012-01-25T15:28:49+00:00
 author: brennum
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Rose McGowan
   - Stephen Lang
   - Sturla Rui
+
 ---
 <p style="text-align: left">
   <strong>Her er en liste over filmer jeg skulle ønske jeg ikke hadde sett.</strong>

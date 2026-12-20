@@ -3,12 +3,14 @@ id: 9999
 title: Yippee-ki-yay konkurranse
 description: "Vinn effekter fra A Good Day to Die Hard ved å svare på tre spørsmål."
 image: /wp-content/uploads/2013/02/eurhjno25-620x413.jpg
+thumb: /assets/thumbs/2013-02-20-yippee-ki-yay-konkurranse.jpg
 date: 2013-02-20T10:05:09+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2013/02/20/yippee-ki-yay-konkurranse/
 categories:
   - Konkurranser
+
 ---
 **Vinn effekter fra A Good Day to Die Hard ved å svare på tre spørsmål.<!--more-->**
 

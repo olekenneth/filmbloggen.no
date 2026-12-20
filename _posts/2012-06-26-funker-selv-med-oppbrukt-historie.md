@@ -3,6 +3,7 @@ id: 4313
 title: Funker bra med oppbrukt oppskrift
 description: "Pus i Støvler funker vanvittig bra med å putte inn barnehistoriene Jack og Bønnestengelen, Lille Trille og flere andre. Den er både morsom og sjarmerende."
 image: /wp-content/uploads/2012/06/puss-in-boots-620x263.jpg
+thumb: /assets/thumbs/2012-06-26-funker-selv-med-oppbrukt-historie.jpg
 date: 2012-06-26T21:57:23+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Zach Galifianakis
 rating: 8
 movie: "Puss in Boots"
+
 ---
 **Pus i Støvler funker vanvittig bra med å putte inn barnehistoriene Jack og Bønnestengelen, Lille Trille og flere andre. Den er både morsom og sjarmerende.**<!--more-->
 

@@ -3,6 +3,7 @@ id: 7779
 title: 'BIFF: Holy Motors'
 description: "Holy Motors er uten tvil den mest bemerkelsesverdige filmene så langt i år."
 image: /wp-content/uploads/2012/10/holy-motors-21-620x348.jpg
+thumb: /assets/thumbs/2012-10-28-biff-holy-motors.jpg
 date: 2012-10-28T17:40:03+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Nicolas Winding Refn
 rating: 9
 movie: "Holy Motors"
+
 ---
 **Holy Motors er uten tvil den mest bemerkelsesverdige filmene så langt i år.<!--more-->**
 

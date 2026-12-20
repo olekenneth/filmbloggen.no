@@ -3,6 +3,7 @@ id: 2528
 title: Slutten av House annonsert!
 description: "Den åttende sesongen av House blir den siste, for en av Fox sine største suksesser."
 image: /wp-content/uploads/2012/02/House-hugh-laurie-5450677-800-600-620x465.jpg
+thumb: /assets/thumbs/2012-02-09-slutten-av-house-annonsert.jpg
 date: 2012-02-09T22:40:51+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -14,6 +15,7 @@ tags:
   - hugh laurie
   - Jennifer Morrison
   - Olivia Wilde
+
 ---
 **Den åttende sesongen av House blir den siste, for en av Fox sine største suksesser.**<!--more-->
 

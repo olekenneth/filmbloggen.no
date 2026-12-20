@@ -3,6 +3,7 @@ id: 2781
 title: Smalltalk med Fienden
 description: "Petter Næss har laget et lettsindig og sentimentalt drama om tyske og britiske soldater som møter på utfordringer i den norske fjellheimen. Det er bra til…"
 image: /wp-content/uploads/2012/03/322863-np_jpg_98257d-620x348.jpg
+thumb: /assets/thumbs/2012-03-21-smalltalk-med-fienden.jpg
 date: 2012-03-21T17:46:37+00:00
 author: brennum
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Stig Henrik Hoff
 rating: 6
 movie: "Into the White"
+
 ---
 **Petter Næss har laget et lettsindig og sentimentalt drama om tyske og britiske soldater som møter på utfordringer i den norske fjellheimen. Det er bra til tider, men stemningen varierer veldig, og helhetsinntrykket trekker ned.**
 ****

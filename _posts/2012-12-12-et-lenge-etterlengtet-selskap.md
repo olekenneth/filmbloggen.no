@@ -3,6 +3,7 @@ id: 8788
 title: Et lenge etterlengtet selskap
 description: "Første del av Hobbiten er endelig her. Den er like visuelt overveldende som man kan forvente seg fra regissør Peter Jackson, men ikke alle kommer til å…"
 image: /wp-content/uploads/2012/12/Hobbit2.jpg
+thumb: /assets/thumbs/2012-12-12-et-lenge-etterlengtet-selskap.jpg
 date: 2012-12-12T19:33:18+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -47,6 +48,7 @@ tags:
   - wingnut films
 rating: 9
 movie: "The Hobbit: An Unexpected Journey"
+
 ---
 **Første del av**** _Hobbiten_**** ****er endelig her. Den er like visuelt overveldende som man kan forvente seg fra regissør Peter Jackson, men ikke alle kommer til å være like fornøyd med manuset. <!--more-->**
 

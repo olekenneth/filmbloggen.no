@@ -3,6 +3,7 @@ id: 3139
 title: Tåpelig og typisk fremstilling av nyttårsfeiring
 description: "Det er ikke mangel på gode skuespillere – Robert De Niro, Michelle Pfeiffer og Halle Berry er med – men det er mangel på alt annet. Spar dine øyne denne…"
 image: /wp-content/uploads/2012/04/New-Years-Eve-bilde-2-620x348.jpg
+thumb: /assets/thumbs/2012-05-01-tapelig-og-typisk-fremstilt-nyttarsfeiring.jpg
 date: 2012-05-01T18:10:23+00:00
 author: brennum
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Sofía Vergara
   - Zac Efron
 rating: 3
+
 ---
 **Det er ikke mangel på gode skuespillere – Robert De Niro, Michelle Pfeiffer og Halle Berry er med – men det er mangel på alt annet. Spar dine øyne denne fornærmelsen av en film.**
 **<!--more-->**

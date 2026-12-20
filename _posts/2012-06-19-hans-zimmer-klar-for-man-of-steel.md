@@ -3,6 +3,7 @@ id: 4270
 title: Hans Zimmer klar for Man of Steel
 description: "Den talentfulle Zimmer har laget musikken for Batman-trilogien og Inception som alle fire er filmer av Christopher Nolan. Nå skal de jobbe sammen igjen."
 image: /wp-content/uploads/2012/06/CHRISTOPHER-NOLAN-620x511.jpg
+thumb: /assets/thumbs/2012-06-19-hans-zimmer-klar-for-man-of-steel.jpg
 date: 2012-06-19T11:54:52+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/06/19/hans-zimmer-klar-for-man-of-steel/
 categories:
   - Artikler
   - Nyheter
+
 ---
 **Den talentfulle Zimmer har laget musikken for Batman-trilogien og Inception som alle fire er filmer av Christopher Nolan. Nå skal de jobbe sammen igjen.**<!--more-->
 

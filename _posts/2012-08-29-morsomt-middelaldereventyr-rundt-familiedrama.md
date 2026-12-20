@@ -3,6 +3,7 @@ id: 6606
 title: Morsomt middelaldereventyr rundt familiedrama
 description: "Det skuffet å høre at Pixars aller første kvinnelige protagonist var en prinsesse. Heldigvis står hun sammen med dronningen midt i en action-fylt, morsom…"
 image: /wp-content/uploads/2012/08/brave1-620x258.jpg
+thumb: /assets/thumbs/2012-08-29-morsomt-middelaldereventyr-rundt-familiedrama.jpg
 date: 2012-08-29T23:05:08+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -42,6 +43,7 @@ tags:
   - skottland
 rating: 8
 movie: "Brave"
+
 ---
 **Det skuffet å høre at Pixars aller første kvinnelige protagonist var en prinsesse. Heldigvis står hun sammen med dronningen midt i en action-fylt, morsom film om arrangerte ekteskap, familiekonflikter og tvilsom magi.     <!--more-->**
 

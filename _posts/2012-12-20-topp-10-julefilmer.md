@@ -3,12 +3,14 @@ id: 8763
 title: 'Topp 10: Julefilmer'
 description: "Siden det nærmer seg jul har jeg laget en topp 10 liste over beste julefilmer. Det er komedier, skrekk og action – noe for en hver smak."
 image: /wp-content/uploads/2012/12/A-Very-Harold-Kumar-3D-Christmas-Promotional-Photo-harold-and-kumar-26145829-1280-852-620x412.jpg
+thumb: /assets/thumbs/2012-12-20-topp-10-julefilmer.jpg
 date: 2012-12-20T12:51:20+00:00
 author: brennum
 layout: post
 permalink: /2012/12/20/topp-10-julefilmer/
 categories:
   - Topp 10
+
 ---
 **Siden det nærmer seg jul har jeg laget en topp 10 liste over beste julefilmer. Det er komedier, skrekk og action – noe for en hver smak.**
 

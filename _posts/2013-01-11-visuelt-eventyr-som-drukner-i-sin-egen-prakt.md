@@ -3,6 +3,7 @@ id: 9059
 title: Visuelt eventyr som drukner i sin egen prakt
 description: "Ang Lees fortelling om Pi er rørende og fabelaktig visuelt sett. Den nådde dessverre ikke opp mot mine forventninger, mye på grunn av den enkle…"
 image: /wp-content/uploads/2013/01/8.FILM_.Life-of-Pi1-620x348.jpg
+thumb: /assets/thumbs/2013-01-11-visuelt-eventyr-som-drukner-i-sin-egen-prakt.jpg
 date: 2013-01-11T11:32:04+00:00
 author: brennum
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Suraj Sharma
 rating: 7
 movie: "Life of Pi"
+
 ---
 **Ang Lees fortelling om Pi er rørende og fabelaktig visuelt sett. Den nådde dessverre ikke opp mot mine forventninger, mye på grunn av den enkle fortellerformen.  **
 ****

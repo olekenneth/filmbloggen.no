@@ -3,6 +3,7 @@ id: 10697
 title: The Bling Ring er trashy perfeksjon
 description: "The Bling Ring er den nyeste filmen i Sofia Coppolas fargerike filmografi, og er kanskje den beste."
 image: /wp-content/uploads/2013/06/The-Bling-Ring-1.jpg
+thumb: /assets/thumbs/2013-06-27-the-bling-ring-er-trashy-perfeksjon.jpg
 date: 2013-06-27T15:47:32+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -23,6 +24,7 @@ tags:
   - The Bling Ring
 rating: 8
 movie: "The Bling Ring"
+
 ---
 **The Bling Ring er den nyeste filmen i Sofia Coppolas fargerike filmografi, og er kanskje den beste.**
 

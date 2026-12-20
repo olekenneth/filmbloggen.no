@@ -3,12 +3,14 @@ id: 3782
 title: Vinnerne av The Best Exotic Marigold Hotel-konkurransen!
 description: "Var du en av de heldige som vant t-skjorte? Klikk deg inn for å se!"
 image: /wp-content/uploads/2012/05/the-best-exotic-620x413.jpg
+thumb: /assets/thumbs/2012-05-27-vinnerne-av-the-best-exotic-marigold-hotel-konkurransen.jpg
 date: 2012-05-27T22:54:44+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/05/27/vinnerne-av-the-best-exotic-marigold-hotel-konkurransen/
 categories:
   - Konkurranser
+
 ---
 **Var du en av de heldige som vant t-skjorte? Klikk deg inn for å se!**<!--more-->
 

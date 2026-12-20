@@ -3,6 +3,7 @@ id: 2766
 title: Joner med karrierebeste i Kompani Orheim
 description: "Kristoffer Joner med en av sine beste prestasjoner i Kompani Orheim."
 image: /wp-content/uploads/2012/03/kompani-orheim-620x409.jpg
+thumb: /assets/thumbs/2012-03-07-joner-med-karrierebeste-i-kompani-orheim.jpg
 date: 2012-03-07T17:20:52+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Vebjørn Enger
 rating: 9
 movie: "Kompani Orheim"
+
 ---
 **Kristoffer Joner med en av sine beste prestasjoner i Kompani Orheim.<!--more-->**
 

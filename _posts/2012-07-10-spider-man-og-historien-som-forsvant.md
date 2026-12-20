@@ -3,6 +3,7 @@ id: 5004
 title: Spider-Man og historien som forsvant
 description: "En godkjent nystart for superhelten, på tross av en ubegripelig sammensatt historie."
 image: /wp-content/uploads/2012/07/amazing-spider-man-2-620x358.jpg
+thumb: /assets/thumbs/2012-07-10-spider-man-og-historien-som-forsvant.jpg
 date: 2012-07-10T10:40:11+00:00
 author: Thomas Lien
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Steve Kloves
 rating: 6
 movie: "The Amazing Spider-Man"
+
 ---
 **En godkjent nystart for superhelten, på tross av en ubegripelig sammensatt historie.** <!--more-->
 

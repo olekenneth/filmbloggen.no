@@ -3,12 +3,14 @@ id: 8221
 title: 'TV-serie: Burn Notice'
 description: "Vi har alle våre guilty-pleasures her i livet. Jenter har sjokolade og The Notebook, mens jeg har Burn Notice!"
 image: /wp-content/uploads/2012/11/cast-620x465.jpg
+thumb: /assets/thumbs/2012-11-29-tv-serie-burn-notice.jpg
 date: 2012-11-29T14:53:01+00:00
 author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/11/29/tv-serie-burn-notice/
 categories:
   - TV
+
 ---
 **Vi har alle våre guilty-pleasures her i livet. Jenter har sjokolade og The Notebook, mens jeg har Burn Notice!**<!--more-->
 

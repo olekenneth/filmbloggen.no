@@ -3,6 +3,7 @@ id: 10239
 title: Apokalyptisk romanse
 description: "Warm bodies er en noe annerledes zombiefilm med gjennomført god sans for humor, interne konflikter og klisjéromantikk."
 image: /wp-content/uploads/2013/04/5-11.jpg
+thumb: /assets/thumbs/2013-05-06-apokalyptisk-romanse.jpg
 date: 2013-05-06T22:04:41+00:00
 author: julie
 layout: post
@@ -20,6 +21,7 @@ tags:
   - Rob Corddry
   - Teresa Palmer
 rating: 8
+
 ---
 **Warm bodies er en noe annerledes zombiefilm med gjennomført god sans for humor, interne konflikter og klisjéromantikk.<!--more-->**
 

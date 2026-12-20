@@ -3,6 +3,7 @@ id: 8237
 title: Grensesprengende Les Misérables?
 description: "Les Misérables er en av de mest kjente franske musikalene gjennom tidene. Nå kommer det fram at all syngingen under filmen ble gjort live på sett. Ikke et…"
 image: /wp-content/uploads/2012/11/lginvwj4-620x413.jpg
+thumb: /assets/thumbs/2012-11-29-grensesprengende-les-miserables.jpg
 date: 2012-11-29T16:34:58+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -28,6 +29,7 @@ tags:
   - Sacha Baron Cohen
   - Samatha Barks
   - tom hooper
+
 ---
 **Les Misérables er en av de mest kjente franske musikalene gjennom tidene. Nå kommer det fram at all syngingen under filmen ble gjort live på sett. Ikke et nytt fenomen, men kjempespennende!**<!--more-->
 

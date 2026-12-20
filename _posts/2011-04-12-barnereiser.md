@@ -3,6 +3,8 @@ id: 115
 title: Barnereiser
 description: "Jeg er en stor fan av Jack Black, men dette her var bare trist og noe vi har sett så alt for mange ganger før! (Anmeldelse av Gulliver’s Travels)"
 image: /wp-content/uploads/2011/04/gulliver2-1024x576.jpg
+thumb: /assets/thumbs/2011-04-12-barnereiser.jpg
+hero: /assets/thumbs/2011-04-12-barnereiser-l.jpg
 date: 2011-04-12T11:00:38+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -25,6 +27,7 @@ tags:
   - Romany Malco
   - Stewart Scudamore
   - T.J. Miller
+
 ---
 **Jeg er en stor fan av Jack Black, men dette her var bare trist og noe vi har sett så alt for mange ganger før!
 ** (Anmeldelse av Gulliver’s Travels)**

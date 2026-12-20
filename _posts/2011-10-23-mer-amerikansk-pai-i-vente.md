@@ -3,6 +3,7 @@ id: 1611
 title: Mer amerikansk pai i vente
 description: "Jim, Stifler, og resten av gjengen gjør comeback i American Pie 4, våren 2012."
 image: /wp-content/uploads/2011/10/american-pie-620x417.jpg
+thumb: /assets/thumbs/2011-10-23-mer-amerikansk-pai-i-vente.jpg
 date: 2011-10-23T13:36:40+00:00
 author: Gukmeister
 layout: post
@@ -17,6 +18,7 @@ tags:
   - Seann William Scott
   - Shannon Elizabeth
   - Tara Reid
+
 ---
 **Jim, Stifler, og resten av gjengen gjør comeback i American Pie 4, våren 2012.**
 

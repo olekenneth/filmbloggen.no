@@ -3,6 +3,7 @@ id: 7884
 title: Fantastisk nervepirrende skrekk
 description: "Sinister er en film som virkelig lever opp til navnet sitt! Den er så uhyggelig skremmende at jeg nesten skulle ønske jeg kunne se den med lyset på. Regi…"
 image: /wp-content/uploads/2012/10/sinister-bilde-02-620x413.jpg
+thumb: /assets/thumbs/2012-10-31-fantastisk-nervepirrende-skrekk-2.jpg
 date: 2012-10-31T13:18:18+00:00
 author: Karina
 layout: post
@@ -26,6 +27,7 @@ tags:
   - Thriller
 rating: 10
 movie: "Sinister"
+
 ---
 **Sinister er en film som virkelig lever opp til navnet sitt! Den er så uhyggelig skremmende at jeg nesten skulle ønske jeg kunne se den med lyset på.**
 **Originaltittel:** Sinister

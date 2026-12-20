@@ -3,6 +3,7 @@ id: 1679
 title: Gal, dum, kjærlighet.
 description: "Steve Carrell er tilbake med nok en komedie. Og for de som har den samme sære humoren som meg så er det nok en suksessfull film fra herr Carrell. For meg…"
 image: /wp-content/uploads/2011/10/crazy-stupid-love-620x413.jpg
+thumb: /assets/thumbs/2011-10-27-gal-dum-kjaerlighet.jpg
 date: 2011-10-27T19:27:56+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -21,6 +22,7 @@ tags:
   - Steve Carell
 rating: 8
 movie: "Crazy, Stupid, Love."
+
 ---
 **Steve Carrell er tilbake med nok en komedie. Og for de som har den samme sære humoren som meg så er det nok en suksessfull film fra herr Carrell. For meg en av årets romantiske komedier.**<!--more-->
 

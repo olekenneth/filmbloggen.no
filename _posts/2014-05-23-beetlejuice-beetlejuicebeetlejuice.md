@@ -3,6 +3,7 @@ id: 10487
 title: Beetlejuice, Beetlejuice…BEETLEJUICE!
 description: "Mens vi venter på den potensielle oppfølgeren til Beetlejuice , tar vi en titt på den animerte tv-serien."
 image: /wp-content/uploads/2013/06/vlcsnap-2013-06-18-23h31m47s49.png
+thumb: /assets/thumbs/2014-05-23-beetlejuice-beetlejuicebeetlejuice.jpg
 date: 2014-05-23T11:17:51+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -15,6 +16,7 @@ categories:
   - Ukategorisert
 rating: 8
 movie: "Beetlejuice"
+
 ---
 <p class="MsoNormal">
   <strong><span style="font-size: 10.0pt; line-height: 107%; font-family: 'Arial','sans-serif';">Mens vi venter på den potensielle oppfølgeren til <i style="mso-bidi-font-style: normal;">Beetlejuice</i>, tar vi en titt på den animerte tv-serien. <!--more--></span></strong>

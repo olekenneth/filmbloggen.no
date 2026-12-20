@@ -3,6 +3,8 @@ id: 4388
 title: 'Sterkt familiedrama i Hatfields & McCoys'
 description: "Hatfields & McCoys er en episk mini-serie på tre episoder som skildrer en av Amerikas største og mest gjenkjennelige familiefeider gjennom tidene.Dette er…"
 image: /wp-content/uploads/2012/06/matt-barr-kevin-costner-hatfields-mccoys-4-for-blog-copy.jpeg
+thumb: /assets/thumbs/2012-06-27-sterkt-familiedrama-i-hatfields-mccoys.jpg
+hero: /assets/thumbs/2012-06-27-sterkt-familiedrama-i-hatfields-mccoys-l.jpg
 date: 2012-06-27T19:51:28+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -20,6 +22,7 @@ tags:
   - Kevin Costner
   - Westeren
 rating: 9
+
 ---
 **_Hatfields & McCoys_ er en episk mini-serie på tre episoder som skildrer en av Amerikas største og mest gjenkjennelige familiefeider gjennom tidene.Dette er ekstravagant TV uten sidestykke.<!--more-->**
 

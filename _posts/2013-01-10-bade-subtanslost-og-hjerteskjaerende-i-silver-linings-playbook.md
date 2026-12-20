@@ -3,6 +3,7 @@ id: 9198
 title: Både subtansløst og hjerteskjærende
 description: "Silver Linings Playbook er en nydelig fortelling som dessverre mangler litt substans."
 image: /wp-content/uploads/2013/01/28-620x413.jpg
+thumb: /assets/thumbs/2013-01-10-bade-subtanslost-og-hjerteskjaerende-i-silver-linings-playbook.jpg
 date: 2013-01-10T16:05:51+00:00
 author: Per Morten Mjølkeråen
 layout: post
@@ -19,6 +20,7 @@ tags:
   - Silver Linings Playbook
 rating: 7
 movie: "Silver Linings Playbook"
+
 ---
 **Silver Linings Playbook er en nydelig fortelling som dessverre mangler litt substans.**
 

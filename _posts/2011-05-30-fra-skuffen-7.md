@@ -3,6 +3,8 @@ id: 371
 title: 'Fra skuffen: The Hurricane'
 description: "Jeg kom tilfeldigvis over the Hurricane som har liggi på min eksterne harddisk uten at jeg har sett den. Vanvittig bra!"
 image: /wp-content/uploads/2011/05/the-hurricane-1024x690.jpg
+thumb: /assets/thumbs/2011-05-30-fra-skuffen-7.jpg
+hero: /assets/thumbs/2011-05-30-fra-skuffen-7-l.jpg
 date: 2011-05-30T13:16:39+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -19,6 +21,7 @@ tags:
   - Vicellous Reon Shannon
 rating: 8
 movie: "The Hurricane"
+
 ---
 **Jeg kom tilfeldigvis over the Hurricane som har liggi på min eksterne harddisk uten at jeg har sett den. Vanvittig bra!**<!--more-->
 

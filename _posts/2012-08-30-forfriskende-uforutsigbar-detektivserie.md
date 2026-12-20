@@ -3,6 +3,7 @@ id: 6696
 title: Forfriskende uforutsigbar detektivserie
 description: "Gjør deg klar for et par av de merkeligste krimheltene du noen gang har sett: Sam og Max, verdens eneste frilanspoliti!"
 image: /wp-content/uploads/2012/08/1308587551-620x387.jpg
+thumb: /assets/thumbs/2012-08-30-forfriskende-uforutsigbar-detektivserie.jpg
 date: 2012-08-30T16:51:35+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -35,6 +36,7 @@ tags:
   - undergrunn
 rating: 9
 movie: "Sam & Max: Freelance Police!!!"
+
 ---
 **Gjør deg klar for et par av de merkeligste krimheltene du noen gang har sett: Sam og Max, verdens eneste frilanspoliti!  **
 

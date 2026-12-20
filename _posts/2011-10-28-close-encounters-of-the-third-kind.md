@@ -3,6 +3,7 @@ id: 1484
 title: Nærkontakt av tredje grad (1977)
 description: "Dette er en av Spielbergs tidligste spillefilmer, kvalitetsmessig er denne filmen like god om ikke bedre enn hans nyere produksjoner."
 image: /wp-content/uploads/2011/10/close_encounters_1_1280x1024-620x496.jpg
+thumb: /assets/thumbs/2011-10-28-close-encounters-of-the-third-kind.jpg
 date: 2011-10-28T11:33:05+00:00
 author: brennum
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Teri Garr
 rating: 9
 movie: "Close Encounters Of The Third Kind"
+
 ---
  **Dette er en av Spielbergs tidligste spillefilmer, kvalitetsmessig er denne filmen like god om ikke bedre enn hans nyere produksjoner. <!--more-->**
 

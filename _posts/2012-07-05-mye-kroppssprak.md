@@ -3,6 +3,7 @@ id: 4901
 title: For mye kroppsspråk
 description: "«På veien til Buenos Aires» er en fin og sår historie, men scenene er langtekkelige og det er minimalt med spenning – noe som gjør at filmen blir veldig…"
 image: /wp-content/uploads/2012/07/på-veien-til-1-620x348.jpg
+thumb: /assets/thumbs/2012-07-05-mye-kroppssprak.jpg
 date: 2012-07-05T23:37:58+00:00
 author: synne
 layout: post
@@ -18,6 +19,7 @@ tags:
   - Nayra Calle Mamani
 rating: 6
 movie: "Las acacias"
+
 ---
 **«På veien til Buenos Aires» er en fin og sår historie, men scenene er langtekkelige og det er minimalt med spenning – noe som gjør at filmen blir veldig kjedelig. **<!--more-->
 

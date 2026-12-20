@@ -3,6 +3,7 @@ id: 1342
 title: Lysende fra månens skyggeside
 description: "Man skal lete lenge etter ”verdensrom”-filmer som kan tre inn i ringen og ta opp kampen med Stanley Kubrick sitt episke mesterverk 2001: en romodyssé fra…"
 image: /wp-content/uploads/2011/10/7f4a8613674f0cb053355e01a634a5bd-620x413.jpg
+thumb: /assets/thumbs/2011-10-07-lysende-fra-manens-skyggeside.jpg
 date: 2011-10-07T21:34:53+00:00
 author: Ole-Ottar
 layout: post
@@ -16,6 +17,7 @@ tags:
   - Sam Rockwell
 rating: 10
 movie: "Moon"
+
 ---
 **Man skal lete lenge etter ”verdensrom”-filmer som kan tre inn i ringen og ta opp kampen med Stanley Kubrick sitt episke mesterverk 2001: en romodyssé fra 1968. En karrieredefinerende film som omhandler mennesket i en marerittaktig situasjon, ensom og langt vekke fra enhver sivilisasjon. En film som med ramme alvor kunne snøret på seg hanskene, er den klaustrofobiske fortellingen Moon.  **
 

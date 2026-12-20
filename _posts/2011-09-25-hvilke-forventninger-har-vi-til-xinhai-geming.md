@@ -3,12 +3,14 @@ id: 1050
 title: Hvilke forventninger har vi til Xinhai geming?
 description: "Et historisk drama basert på grunnleggelsen av Republikken Kina da nasjonalistiske styrker styrtet Qing-dynastiet. Se trailer og info om filmen her."
 image: /wp-content/uploads/2011/09/jc.jpg
+thumb: /assets/thumbs/2011-09-25-hvilke-forventninger-har-vi-til-xinhai-geming.jpg
 date: 2011-09-25T20:05:09+00:00
 author: Eileen
 layout: post
 permalink: /2011/09/25/hvilke-forventninger-har-vi-til-xinhai-geming/
 categories:
   - Trailere
+
 ---
 **Et historisk drama basert på grunnleggelsen av Republikken Kina da nasjonalistiske styrker styrtet Qing-dynastiet. Se trailer og info om filmen her.
 <!--more-->

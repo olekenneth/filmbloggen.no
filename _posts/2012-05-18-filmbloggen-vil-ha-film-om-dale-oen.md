@@ -3,6 +3,7 @@ id: 3526
 title: Filmbloggen vil ha film om Dale Oen
 description: "Jeg lagde i forrige uke en topp 10 liste over idrettsfilmer. Hvorfor er det slik at norske filmregissører aldri har prøvd på å lage en skikkelig…"
 image: /wp-content/uploads/2012/05/alex-dale-oen.jpg
+thumb: /assets/thumbs/2012-05-18-filmbloggen-vil-ha-film-om-dale-oen.jpg
 date: 2012-05-18T10:26:35+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -10,6 +11,7 @@ permalink: /2012/05/18/filmbloggen-vil-ha-film-om-dale-oen/
 categories:
   - Artikler
   - Nyheter
+
 ---
 **Jeg lagde i forrige uke en topp 10 liste over idrettsfilmer. Hvorfor er det slik at norske filmregissører aldri har prøvd på å lage en skikkelig idrettsfilm?<!--more-->
 

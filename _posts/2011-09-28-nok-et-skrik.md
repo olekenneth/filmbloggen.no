@@ -3,12 +3,14 @@ id: 1157
 title: Nok et Skrik
 description: "Movieweb tok kontakt med skrekkfilmregissøren Wes Craven, og han har bekreftet at det mest sannynlig blir en femte Skrik film i nærmeste fremtid."
 image: /wp-content/uploads/2011/09/Scream5Logo-620x310.jpg
+thumb: /assets/thumbs/2011-09-28-nok-et-skrik.jpg
 date: 2011-09-28T14:31:20+00:00
 author: Eileen
 layout: post
 permalink: /2011/09/28/nok-et-skrik/
 categories:
   - Artikler
+
 ---
 [Movieweb](//www.movieweb.com/) tok kontakt med skrekkfilmregissøren Wes Craven, og han har bekreftet at det mest sannynlig blir en femte Skrik film i nærmeste fremtid.
 

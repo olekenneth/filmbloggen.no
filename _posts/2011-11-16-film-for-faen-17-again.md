@@ -3,6 +3,7 @@ id: 1747
 title: 'Film For Faen: 17 Again'
 description: "17 igjen er historien om den lovende basketstjernen Mike, som går vekk fra sin livs sjanse til å få et basket stipend til college til fordel for sin…"
 image: /wp-content/uploads/2011/11/17-AGAIN-728465.jpg
+thumb: /assets/thumbs/2011-11-16-film-for-faen-17-again.jpg
 date: 2011-11-16T09:15:58+00:00
 author: Marthe
 layout: post
@@ -10,6 +11,7 @@ permalink: /2011/11/16/film-for-faen-17-again/
 categories:
   - Komedie
 rating: 7
+
 ---
 **17 igjen er historien om den lovende basketstjernen Mike, som går vekk fra sin livs sjanse til å få et basket stipend til college til fordel for sin gravide kjæreste. 20 år senere får han sjansen til å endre fortidens valg. **
 

@@ -3,6 +3,7 @@ id: 4284
 title: Ny Judge Dredd-film
 description: "Karl Urban har hovedrollen som Judge Dredd i den nye actionfilmen Dredd som kommer på norske kinoer 28. september. Ut i fra traileren ser det ikke bra ut."
 image: /wp-content/uploads/2012/06/dredd-620x397.jpg
+thumb: /assets/thumbs/2012-06-23-en-ny-men-gammeldags-actionfilm.jpg
 date: 2012-06-23T14:03:06+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -16,6 +17,7 @@ tags:
   - Karl Urban
   - lannister
   - lena headey
+
 ---
 **Karl Urban har hovedrollen som Judge Dredd i den nye actionfilmen Dredd som kommer på norske kinoer 28. september. Ut i fra traileren ser det ikke bra ut.<!--more-->**
 

@@ -3,6 +3,8 @@ id: 349
 title: 'Fra skuffen #6: A Knight’s Tale'
 description: "Valgt meg ut A Knight’s Tale denne uken!"
 image: /wp-content/uploads/2011/05/a_knights_tale-1024x576.jpg
+thumb: /assets/thumbs/2011-05-25-fra-skuffen-6-a-knights-tale.jpg
+hero: /assets/thumbs/2011-05-25-fra-skuffen-6-a-knights-tale-l.jpg
 date: 2011-05-25T14:37:54+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -18,6 +20,7 @@ tags:
   - Mark Addy
   - Paul Bettany
   - Rufus Sewell
+
 ---
 **Valgt meg ut A Knight’s Tale denne uken!**
 <img class="alignnone size-large wp-image-354" title="a_knights_tale" src="/wp-content/uploads/2011/05/a_knights_tale-1024x576.jpg" alt="" width="620" height="348" />

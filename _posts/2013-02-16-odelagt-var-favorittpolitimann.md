@@ -3,6 +3,7 @@ id: 10010
 title: Ødelagt vår favorittpolitimann
 description: "Kun et ord kan beskrive a Good Day to Die Hard for meg; og det ordet er skuffelse. Det er snakk om en sjette film derpolitimannen John McClane skal…"
 image: /wp-content/uploads/2013/02/wcmjxds3-620x413.jpg
+thumb: /assets/thumbs/2013-02-16-odelagt-var-favorittpolitimann.jpg
 date: 2013-02-16T13:42:02+00:00
 author: Hans-Kristian Rangnes
 layout: post
@@ -22,6 +23,7 @@ tags:
   - Yuliya Snigir
 rating: 4
 movie: "A Good Day to Die Hard"
+
 ---
 **Kun et ord kan beskrive a Good Day to Die Hard for meg; og det ordet er skuffelse. Det er snakk om en sjette film derpolitimannen John McClane skal pensjoneres for godt. Etter å ha sett femmeren så kan jeg ikke akkurat si at jeg gleder meg til det.<!--more-->**
 

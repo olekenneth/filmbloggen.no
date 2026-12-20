@@ -3,6 +3,7 @@ id: 8361
 title: Visuell magi fra Dreamworks
 description: "Et originalt design, gode skuespillerprestasjoner, heftig action og vakker musikk gjør De fem legendene verdt å se. Det er bare den uengasjerende skurken…"
 image: /wp-content/uploads/2012/12/guardians3.jpg
+thumb: /assets/thumbs/2012-12-04-visuell-magi-fra-dreamworks.jpg
 date: 2012-12-04T15:02:04+00:00
 author: Ingvild A. Jansen
 layout: post
@@ -42,6 +43,7 @@ tags:
   - tooth fairy
 rating: 9
 movie: "Rise of the Guardians"
+
 ---
 **Et originalt design, gode skuespillerprestasjoner, heftig action og vakker musikk gjør _De fem legendene_ verdt å se. Det er bare den uengasjerende skurken som trekker litt ned.  <!--more-->**
 
