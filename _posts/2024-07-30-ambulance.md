@@ -1,7 +1,9 @@
 ---
 title: Ambulance
 date: 2024-07-30T21:00:00+02:00
+description: "Michael Bays Ambulance med Jake Gyllenhaal og Yahya Abdul-Mateen II er en adrenalinfylt biljakt gjennom Los Angeles. Les anmeldelsen."
 rating: 7
+movie: "Ambulance"
 streaming:
   - https://www.netflix.com/title/81495232
 ---
@@ -23,7 +25,5 @@ Filmen utforsker temaer som familie, lojalitet og desperasjon. Den stiller spør
 
 Totalt sett er *Ambulance* en spennende action-thriller som vil appellere til fans av Michael Bay og høyoktans actionfilmer. Med sterke skuespillerprestasjoner og imponerende visuelle effekter, er det en film som leverer på sine løfter om spenning og drama. 
 
-**Vurdering:**
-7/10
 
 [Se filmen i kveld på netflix](https://www.netflix.com/title/81495232)
