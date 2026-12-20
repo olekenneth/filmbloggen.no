@@ -10,9 +10,9 @@ footer_quote: >-
 theme: minima
 paginate: 15
 paginate_path: "/page:num/"
-plugins: [jekyll-paginate]
+plugins:
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-feed
 lang: "nb"
 locale: nb_NO
-header_pages:
-  - arkiv.html
-  - personvern.md

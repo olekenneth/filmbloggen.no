@@ -1,71 +1,101 @@
 ---
 layout: default
 ---
-<article class="post h-entry">
-
-  <header class="post-header">
-    <h1 class="post-title p-name">{{ page.title | escape }}</h1>
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}">{% include date.html date=page.date %}</time>
-      {%- if page.author %} · <span class="p-author h-card">{{ page.author | escape }}</span>{% endif -%}
-      {%- if page.categories.size > 0 %} · <span class="post-categories">{{ page.categories | join: ", " }}</span>{% endif -%}
-    </p>
-    {%- if page.rating -%}
-    <p class="post-rating"><span class="label">Vurdering</span> <strong>{{ page.rating }}</strong>/10</p>
-    {%- endif -%}
-  </header>
-
-  {%- capture alt_attr -%}alt="{{ page.title | escape }}"{%- endcapture -%}
-  {%- assign parts = content | replace: 'alt=""', alt_attr | split: '<img ' -%}
-  <div class="post-content e-content">
-    {%- for part in parts -%}
-      {%- if forloop.first -%}{{ part }}
-      {%- elsif forloop.index == 2 -%}<img decoding="async" {{ part | replace: '<iframe ', '<iframe loading="lazy" ' }}
-      {%- else -%}<img loading="lazy" decoding="async" {{ part | replace: '<iframe ', '<iframe loading="lazy" ' }}
+{%- assign words = content | number_of_words -%}
+{%- assign minutes = words | divided_by: 200 | at_least: 1 -%}
+<div class="wrap article-layout">
+  <article class="article h-entry">
+    <header class="article-header">
+      {%- if page.categories.size > 0 -%}
+      <p class="kicker-row">
+        {%- for c in page.categories -%}
+          {%- assign _cat = site.data.kategorier | where: "name", c | first -%}
+          {%- if _cat -%}<a class="kicker" href="{{ '/kategori/' | append: _cat.slug | append: '/' | relative_url }}">{{ c }}</a>
+          {%- elsif c != "Ukategorisert" -%}<span class="kicker">{{ c }}</span>{%- endif -%}
+        {%- endfor -%}
+      </p>
+      {%- elsif page.rating -%}
+      <p class="kicker-row"><a class="kicker" href="{{ '/kategori/anmeldelser/' | relative_url }}">Anmeldelse</a></p>
       {%- endif -%}
-    {%- endfor -%}
-  </div>
+      <h1 class="article-title p-name">{{ page.title | escape }}</h1>
+      <div class="article-meta">
+        {%- if page.rating -%}
+        <span class="rating" aria-label="Vurdering {{ page.rating }} av 10"><strong>{{ page.rating }}</strong><small>/10</small></span>
+        {%- endif -%}
+        <p>
+          {%- if page.author -%}<span class="p-author h-card">{{ page.author | escape }}</span><br>{%- endif -%}
+          <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}">{% include date.html date=page.date %}</time> · {{ minutes }} min lesing
+        </p>
+      </div>
+    </header>
 
-  {%- if page.streaming -%}
-  <p class="post-streaming"><a href="{{ page.streaming | first }}" rel="nofollow noopener" target="_blank">Se filmen på strømmetjeneste →</a></p>
-  {%- endif -%}
-
-  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
-</article>
-
-<nav class="post-nav" aria-label="Flere innlegg">
-  {%- if page.previous -%}
-  <a class="prev" href="{{ page.previous.url | relative_url }}"><span>← Forrige</span>{{ page.previous.title | escape }}</a>
-  {%- endif -%}
-  {%- if page.next -%}
-  <a class="next" href="{{ page.next.url | relative_url }}"><span>Neste →</span>{{ page.next.title | escape }}</a>
-  {%- endif -%}
-</nav>
-
-{%- assign generic = "Anmeldelser,Artikler,Ukategorisert,Annet,Nyheter" | split: "," -%}
-{%- assign related_cat = nil -%}
-{%- for cat in page.categories -%}
-  {%- unless generic contains cat -%}{%- assign related_cat = cat -%}{%- break -%}{%- endunless -%}
-{%- endfor -%}
-{%- if related_cat == nil -%}{%- assign related_cat = page.categories | first -%}{%- endif -%}
-{%- if related_cat -%}
-  {%- assign related = site.categories[related_cat] -%}
-  {%- if related.size > 1 -%}
-  <section class="related">
-    <h2>Mer {{ related_cat | downcase }} på Filmbloggen</h2>
-    <ul>
-      {%- assign shown = 0 -%}
-      {%- for post in related -%}
-        {%- if post.url != page.url and shown < 5 -%}
-        <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="post-meta">{{ post.date | date: "%Y" }}</span></li>
-        {%- assign shown = shown | plus: 1 -%}
+    {%- capture alt_attr -%}alt="{{ page.title | escape }}"{%- endcapture -%}
+    {%- assign parts = content | replace: 'alt=""', alt_attr | split: '<img ' -%}
+    <div class="prose e-content">
+      {%- for part in parts -%}
+        {%- if forloop.first -%}{{ part }}
+        {%- elsif forloop.index == 2 -%}<img decoding="async" {{ part | replace: '<iframe ', '<iframe loading="lazy" ' }}
+        {%- else -%}<img loading="lazy" decoding="async" {{ part | replace: '<iframe ', '<iframe loading="lazy" ' }}
         {%- endif -%}
       {%- endfor -%}
-    </ul>
-    <p><a href="{{ '/arkiv/' | relative_url }}">Se alle innlegg i arkivet →</a></p>
-  </section>
-  {%- endif -%}
-{%- endif -%}
+    </div>
+
+    {%- if page.streaming -%}
+    <p><a class="button" href="{{ page.streaming | first }}" rel="nofollow noopener" target="_blank">Se filmen på strømmetjeneste →</a></p>
+    {%- endif -%}
+
+    {%- if page.tags.size > 0 -%}
+    <div class="tags">
+      <h2>Med i filmen</h2>
+      <ul>{%- for t in page.tags limit: 12 -%}<li>{{ t }}</li>{%- endfor -%}</ul>
+    </div>
+    {%- endif -%}
+
+    <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+
+    <nav class="post-nav" aria-label="Forrige og neste innlegg">
+      {%- if page.previous -%}
+      <a class="prev" href="{{ page.previous.url | relative_url }}"><span>← Eldre</span>{{ page.previous.title | escape }}</a>
+      {%- endif -%}
+      {%- if page.next -%}
+      <a class="next" href="{{ page.next.url | relative_url }}"><span>Nyere →</span>{{ page.next.title | escape }}</a>
+      {%- endif -%}
+    </nav>
+  </article>
+
+  <aside class="article-aside">
+    {%- include kicker.html post=page -%}
+    {%- assign related_cat = kicker -%}
+    {%- if related_cat == "Anmeldelse" -%}{%- assign related_cat = "Anmeldelser" -%}{%- endif -%}
+    {%- assign related = site.categories[related_cat] -%}
+    {%- if related.size > 1 -%}
+    <section class="aside-block">
+      <h2 class="section-title"><span>Mer {{ related_cat | downcase }}</span></h2>
+      <div class="stack">
+        {%- assign shown = 0 -%}
+        {%- for post in related -%}
+          {%- if post.url != page.url and shown < 4 -%}
+            {%- include card.html post=post size="row" -%}
+            {%- assign shown = shown | plus: 1 -%}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      {%- assign _cat = site.data.kategorier | where: "name", related_cat | first -%}
+      {%- if _cat -%}<p><a class="more-link" href="{{ '/kategori/' | append: _cat.slug | append: '/' | relative_url }}">Alt i {{ related_cat | downcase }} →</a></p>{%- endif -%}
+    </section>
+    {%- endif -%}
+
+    <section class="aside-block">
+      <h2 class="section-title"><span>Toppkarakter</span></h2>
+      {%- assign top = site.posts | where: "rating", 10 -%}
+      <ol class="toplist toplist--compact">
+        {%- for post in top limit: 5 -%}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="link-list-meta">{{ post.rating }}/10</span></li>
+        {%- endfor -%}
+      </ol>
+    </section>
+  </aside>
+</div>
 
 {%- if page.rating and page.movie -%}
 <script type="application/ld+json">

@@ -7,16 +7,16 @@ description: Alle filmanmeldelser, trailere og artikler på Filmbloggen, sortert
 <div class="archive">
   <p>{{ site.posts.size }} innlegg fra {{ site.posts.last.date | date: "%Y" }} til {{ site.posts.first.date | date: "%Y" }}.</p>
   {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
-  <p>
+  <nav class="chips" aria-label="År">
     {%- for year in years -%}
-    <a href="#y{{ year.name }}">{{ year.name }}</a>{% unless forloop.last %} · {% endunless %}
+    <a class="chip" href="#y{{ year.name }}">{{ year.name }}</a>
     {%- endfor -%}
-  </p>
+  </nav>
   {%- for year in years -%}
-  <h2 id="y{{ year.name }}">{{ year.name }}</h2>
-  <ul>
+  <h2 id="y{{ year.name }}" class="section-title"><span>{{ year.name }}</span></h2>
+  <ul class="link-list">
     {%- for post in year.items -%}
-    <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% if post.rating %} <span class="post-meta">{{ post.rating }}/10</span>{% endif %}</li>
+    <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><span class="link-list-meta">{% if post.rating %}{{ post.rating }}/10 · {% endif %}{% include date.html date=post.date %}</span></li>
     {%- endfor -%}
   </ul>
   {%- endfor -%}

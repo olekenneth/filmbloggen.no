@@ -1,29 +1,26 @@
-<footer class="site-footer h-card">
-  <data class="u-url" href="{{ "/" | relative_url }}"></data>
-
-  <div class="wrapper">
-
-    <h2 class="footer-heading">{{ site.title | escape }}</h2>
-
-    <div class="footer-col-wrapper">
-      <div class="footer-col footer-col-1">
-        <ul class="contact-list">
-          <li class="p-name">{{ site.title | escape }}</li>
-          <li><a href="{{ '/arkiv/' | relative_url }}">Arkiv</a></li>
-          <li><a href="{{ '/personvern/' | relative_url }}">Personvern</a></li>
-          <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col footer-col-2">
-        <p>{{- site.description | escape -}}</p>
-      </div>
-
-      <div class="footer-col footer-col-3">
-        <p><em>{{- site.footer_quote | escape -}}</em></p>
-      </div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo logo--footer" href="{{ '/' | relative_url }}" aria-label="Filmbloggen – til forsiden">{% include logo-mark.html %}<span class="logo-text">Film<span>bloggen</span></span></a>
+      <p>{{ site.description | escape }}</p>
+      <p class="footer-quote"><em>{{ site.footer_quote | escape }}</em></p>
     </div>
-
+    <nav aria-label="Kategorier i bunnteksten">
+      <h2>Sjangre</h2>
+      <ul class="footer-cats">
+        {%- for c in site.data.kategorier limit: 14 -%}
+        <li><a href="{{ '/kategori/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+    <nav aria-label="Om nettstedet">
+      <h2>Filmbloggen</h2>
+      <ul>
+        <li><a href="{{ '/arkiv/' | relative_url }}">Arkiv</a></li>
+        <li><a href="{{ '/personvern/' | relative_url }}">Personvern</a></li>
+        <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+      </ul>
+    </nav>
   </div>
-
+  <div class="wrap footer-bottom">© 2011–{{ site.time | date: "%Y" }} Filmbloggen</div>
 </footer>

@@ -1,53 +1,148 @@
 ---
 layout: default
 ---
+{%- if paginator.page == 1 -%}
+<h1 class="visually-hidden">Filmbloggen – filmanmeldelser og filmprat på norsk</h1>
 
-<div class="home">
-  {%- if paginator.page == 1 -%}
-  <h1 class="page-heading">Filmanmeldelser og filmprat på norsk</h1>
-  {%- else -%}
-  <h1 class="page-heading">Filmbloggen – side {{ paginator.page }}</h1>
-  {%- endif -%}
+<div class="wrap">
+  <section class="lead" aria-label="Siste innlegg">
+    {%- comment -%}Hero: newest post on this page that has a picture; the rest keep date order.{%- endcomment -%}
+    {%- assign lead_post = paginator.posts | first -%}
+    {%- for post in paginator.posts -%}
+      {%- if post.thumb or post.image -%}{%- assign lead_post = post -%}{%- break -%}{%- endif -%}
+    {%- endfor -%}
+    {%- assign rest = "" | split: "" -%}
+    {%- for post in paginator.posts -%}
+      {%- if post.url != lead_post.url -%}{%- assign rest = rest | push: post -%}{%- endif -%}
+    {%- endfor -%}
+    {%- assign shown_urls = "" -%}
+    {%- for post in paginator.posts -%}{%- assign shown_urls = shown_urls | append: post.url | append: " " -%}{%- endfor -%}
+    <div class="lead-main">
+      {%- include card.html post=lead_post size="hero" h=2 excerpt=true meta=true eager=true -%}
+    </div>
+    <div class="lead-side">
+      <h2 class="section-title"><span>Siste nytt</span></h2>
+      <div class="stack">
+        {%- for post in rest limit: 4 -%}
+          {%- include card.html post=post size="row" -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
 
-  {%- if paginator.posts.size > 0 -%}
-    <ul class="post-list">
-      {%- for post in paginator.posts -%}
+  <section class="block" aria-labelledby="flere">
+    <h2 class="section-title" id="flere"><span>Flere saker</span></h2>
+    <div class="grid grid--3 grid--list-mobile">
+      {%- for post in rest offset: 4 -%}
+        {%- include card.html post=post size="md" excerpt=true -%}
+      {%- endfor -%}
+    </div>
+    {%- if paginator.next_page -%}
+    <p class="center"><a class="button button--ghost" href="{{ paginator.next_page_path | relative_url }}">Eldre innlegg →</a></p>
+    {%- endif -%}
+  </section>
+</div>
+
+<section class="band" aria-labelledby="topp">
+  <div class="wrap">
+    <h2 class="section-title section-title--light" id="topp"><span>Toppkarakter</span></h2>
+    <p class="band-dek">Filmene som fikk full pott – 10 av 10 – fra Filmbloggens anmeldere.</p>
+    {%- assign tens = site.posts | where: "rating", 10 -%}
+    <ol class="toplist">
+      {%- for post in tens limit: 8 -%}
       <li>
-        <h2 class="post-title p-name"><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-        <p class="post-meta">
-          <time class="dt-published" datetime="{{ post.date | date_to_xmlschema }}">{% include date.html date=post.date %}</time>
-          {%- if post.author %} · {{ post.author | escape }}{% endif -%}
-          {%- if post.rating %} · Vurdering {{ post.rating }}/10{% endif -%}
-        </p>
-        <p>
-          {{ post.description | default: post.content | strip_html | truncatewords: 50 }}
-          <a href="{{ post.url | relative_url }}">Les mer<span class="visually-hidden"> om {{ post.title | escape }}</span></a>
-        </p>
+        <a href="{{ post.url | relative_url }}">
+          {%- assign _src = post.thumb | default: post.image -%}
+          {%- if _src -%}<img src="{{ _src | relative_url }}" alt="" width="640" height="360" loading="lazy" decoding="async">{%- endif -%}
+          <span class="toplist-title">{{ post.title | escape }}</span>
+          <span class="toplist-meta">{{ post.movie | default: "" | escape }}{% if post.movie %} · {% endif %}{{ post.date | date: "%Y" }}</span>
+        </a>
       </li>
       {%- endfor -%}
-    </ul>
+    </ol>
+  </div>
+</section>
 
-    <nav class="pagination" aria-label="Sider">
-      {%- if paginator.previous_page -%}
-      <a href="{{ paginator.previous_page_path | relative_url }}" class="previous">← Nyere</a>
-      {%- else -%}
-      <span class="previous disabled">← Nyere</span>
-      {%- endif -%}
-      <span class="page_number">Side {{ paginator.page }} av {{ paginator.total_pages }}</span>
-      {%- if paginator.next_page -%}
-      <a href="{{ paginator.next_page_path | relative_url }}" class="next">Eldre →</a>
-      {%- else -%}
-      <span class="next disabled">Eldre →</span>
-      {%- endif -%}
-    </nav>
-
-    <p><a href="{{ '/arkiv/' | relative_url }}">Alle innlegg i arkivet →</a></p>
-
-    <p class="feed-subscribe">
-      <a href="{{ 'feed.xml' | relative_url }}">
-        <svg class="svg-icon orange"><use xlink:href="{{ 'assets/minima-social-icons.svg#rss' | relative_url }}"></use></svg><span>Abonner via RSS</span>
-      </a>
-    </p>
+<div class="wrap">
+  {%- assign rails = "Action,Komedie,Drama,Skrekk,Animasjon" | split: "," -%}
+  {%- for r in rails -%}
+  {%- assign _cat = site.data.kategorier | where: "name", r | first -%}
+  {%- assign posts = site.categories[r] -%}
+  {%- if posts.size > 0 -%}
+  <section class="block rail" aria-labelledby="rail-{{ _cat.slug }}">
+    <div class="section-head">
+      <h2 class="section-title" id="rail-{{ _cat.slug }}"><span>{{ r }}</span></h2>
+      <a class="more-link" href="{{ '/kategori/' | append: _cat.slug | append: '/' | relative_url }}">Alle {{ posts.size }} →</a>
+    </div>
+    <div class="rail-track">
+      {%- assign n = 0 -%}
+      {%- for post in posts -%}
+        {%- assign _key = post.url | append: " " -%}
+        {%- unless shown_urls contains _key -%}
+          {%- include card.html post=post size="md" -%}
+          {%- assign shown_urls = shown_urls | append: _key -%}
+          {%- assign n = n | plus: 1 -%}
+          {%- if n >= 8 -%}{%- break -%}{%- endif -%}
+        {%- endunless -%}
+      {%- endfor -%}
+    </div>
+  </section>
   {%- endif -%}
+  {%- endfor -%}
 
+  <section class="block columns3" aria-label="Trailere, nyheter og lister">
+    {%- assign cols = "Trailere,Nyheter,Topp 10" | split: "," -%}
+    {%- for col in cols -%}
+    {%- assign _cat = site.data.kategorier | where: "name", col | first -%}
+    <div>
+      <h2 class="section-title"><span>{{ col }}</span></h2>
+      <ul class="link-list link-list--tight">
+        {%- for post in site.categories[col] limit: 6 -%}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><span class="link-list-meta">{{ post.date | date: "%Y" }}</span></li>
+        {%- endfor -%}
+      </ul>
+      <a class="more-link" href="{{ '/kategori/' | append: _cat.slug | append: '/' | relative_url }}">Mer {{ col | downcase }} →</a>
+    </div>
+    {%- endfor -%}
+  </section>
+
+  <section class="block" aria-labelledby="arkiv">
+    <h2 class="section-title" id="arkiv"><span>Fra arkivet</span></h2>
+    {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+    <nav class="chips" aria-label="Arkiv per år">
+      {%- for year in years -%}
+      <a class="chip" href="{{ '/arkiv/' | relative_url }}#y{{ year.name }}">{{ year.name }} <small>{{ year.size }}</small></a>
+      {%- endfor -%}
+    </nav>
+  </section>
+</div>
+
+{%- else -%}
+<div class="wrap">
+  <header class="section-hero">
+    <p class="kicker">Alle innlegg</p>
+    <h1 class="page-title">Side {{ paginator.page }} av {{ paginator.total_pages }}</h1>
+  </header>
+  <div class="grid grid--3 grid--list-mobile">
+    {%- for post in paginator.posts -%}
+      {%- include card.html post=post size="md" h=2 excerpt=true eager=forloop.first -%}
+    {%- endfor -%}
+  </div>
+</div>
+{%- endif -%}
+
+<div class="wrap">
+  <nav class="pagination" aria-label="Sider">
+    {%- if paginator.previous_page -%}
+    <a href="{{ paginator.previous_page_path | relative_url }}">← Nyere</a>
+    {%- else -%}
+    <span class="disabled">← Nyere</span>
+    {%- endif -%}
+    <span>Side {{ paginator.page }} av {{ paginator.total_pages }}</span>
+    {%- if paginator.next_page -%}
+    <a href="{{ paginator.next_page_path | relative_url }}">Eldre →</a>
+    {%- else -%}
+    <span class="disabled">Eldre →</span>
+    {%- endif -%}
+  </nav>
 </div>

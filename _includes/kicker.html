@@ -1,0 +1,11 @@
+{%- comment -%}Sets `kicker`: the most specific category of include.post.{%- endcomment -%}
+{%- assign kicker = "" -%}
+{%- assign _generic = "Anmeldelser,Artikler,Ukategorisert,Annet" | split: "," -%}
+{%- for _c in include.post.categories -%}
+  {%- unless _generic contains _c -%}{%- assign kicker = _c -%}{%- break -%}{%- endunless -%}
+{%- endfor -%}
+{%- if kicker == "" -%}
+  {%- if include.post.rating -%}{%- assign kicker = "Anmeldelse" -%}
+  {%- elsif include.post.categories.size > 0 and include.post.categories[0] != "Ukategorisert" -%}{%- assign kicker = include.post.categories[0] -%}
+  {%- endif -%}
+{%- endif -%}

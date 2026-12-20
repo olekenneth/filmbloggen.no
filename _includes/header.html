@@ -1,0 +1,21 @@
+<a class="skip-link" href="#innhold">Hopp til innhold</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="Filmbloggen – til forsiden">{% include logo-mark.html %}<span class="logo-text">Film<span>bloggen</span></span></a>
+    <p class="masthead-tag">Filmanmeldelser og filmprat på norsk</p>
+  </div>
+  <nav class="catnav" aria-label="Kategorier">
+    <div class="wrap">
+      <ul>
+        <li><a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Forsiden</a></li>
+        {%- for c in site.data.kategorier -%}
+        {%- if c.nav -%}
+        {%- capture _u -%}/kategori/{{ c.slug }}/{%- endcapture -%}
+        <li><a href="{{ _u | relative_url }}"{% if page.url == _u %} aria-current="page"{% endif %}>{{ c.name }}</a></li>
+        {%- endif -%}
+        {%- endfor -%}
+        <li><a href="{{ '/arkiv/' | relative_url }}"{% if page.url == "/arkiv/" %} aria-current="page"{% endif %}>Arkiv</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>

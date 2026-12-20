@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{%- assign posts = site.categories[page.category] -%}
+<div class="wrap">
+  <header class="section-hero">
+    <p class="kicker">Kategori</p>
+    <h1 class="page-title">{{ page.title | escape }}</h1>
+    <p class="section-hero-dek">{{ page.description | escape }}</p>
+    <p class="card-meta">{{ posts.size }} innlegg</p>
+  </header>
+
+  {%- if posts.size > 0 -%}
+  <div class="grid grid--3 grid--list-mobile">
+    {%- for post in posts limit: 12 -%}
+      {%- include card.html post=post size="md" h=2 excerpt=true eager=forloop.first -%}
+    {%- endfor -%}
+  </div>
+
+  {%- if posts.size > 12 -%}
+  <section class="more-list">
+    <h2 class="section-title"><span>Flere innlegg</span></h2>
+    <ul class="link-list">
+      {%- for post in posts offset: 12 -%}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><span class="link-list-meta">{% if post.rating %}{{ post.rating }}/10 · {% endif %}{{ post.date | date: "%Y" }}</span></li>
+      {%- endfor -%}
+    </ul>
+  </section>
+  {%- endif -%}
+  {%- endif -%}
+</div>

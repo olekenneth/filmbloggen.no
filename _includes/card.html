@@ -1,0 +1,39 @@
+{%- comment -%}
+  Story card. Params: post, size (hero | md | sm | row), h (heading level, default 3),
+  excerpt (true/false), meta (true/false), eager (true/false).
+  Image fallback: hero/thumb -> image -> YouTube thumbnail -> text placeholder.
+{%- endcomment -%}
+{%- assign p = include.post -%}
+{%- assign size = include.size | default: "md" -%}
+{%- assign h = include.h | default: 3 -%}
+{%- if size == "hero" -%}
+  {%- assign src = p.hero | default: p.thumb | default: p.image -%}
+{%- else -%}
+  {%- assign src = p.thumb | default: p.image -%}
+{%- endif -%}
+{%- if src == nil and p.content contains 'data-id="' -%}
+  {%- assign _yt = p.content | split: 'data-id="' -%}
+  {%- assign _yid = _yt[1] | split: '"' | first -%}
+  {%- assign src = "https://i.ytimg.com/vi/" | append: _yid | append: "/hqdefault.jpg" -%}
+{%- endif -%}
+{%- include kicker.html post=p -%}
+<article class="card card--{{ size }}">
+  <a class="card-link" href="{{ p.url | relative_url }}">
+    <div class="card-media">
+      {%- if src -%}
+      <img src="{{ src | relative_url }}" alt="" {% if size == "hero" %}width="1280" height="720"{% else %}width="640" height="360"{% endif %} {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+      {%- else -%}
+      <span class="card-placeholder" aria-hidden="true">{% include logo-mark.html %}</span>
+      {%- endif -%}
+      {%- if p.rating -%}<span class="badge" aria-label="Vurdering {{ p.rating }} av 10">{{ p.rating }}</span>{%- endif -%}
+    </div>
+    <div class="card-body">
+      {%- if kicker != "" -%}<p class="kicker">{{ kicker }}</p>{%- endif -%}
+      <h{{ h }} class="card-title">{{ p.title | escape }}</h{{ h }}>
+      {%- if include.excerpt and p.description -%}<p class="card-dek">{{ p.description | escape }}</p>{%- endif -%}
+      {%- if include.meta -%}
+      <p class="card-meta">{% if p.author %}{{ p.author | escape }} · {% endif %}<time datetime="{{ p.date | date_to_xmlschema }}">{% include date.html date=p.date %}</time></p>
+      {%- endif -%}
+    </div>
+  </a>
+</article>
