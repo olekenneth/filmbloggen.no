@@ -1,0 +1,104 @@
+- name: "Anmeldelser"
+  slug: anmeldelser
+  nav: true
+  description: "Alle filmanmeldelser på Filmbloggen, med karakter fra 0 til 10."
+- name: "Action"
+  slug: action
+  nav: true
+  description: "Anmeldelser og nyheter om actionfilmer – biljakter, eksplosjoner og superhelter."
+- name: "Drama"
+  slug: drama
+  nav: true
+  description: "Anmeldelser av dramafilmer, fra store Oscar-kandidater til små perler."
+- name: "Komedie"
+  slug: komedie
+  nav: true
+  description: "Anmeldelser av komedier – hva er verdt latteren, og hva bør du hoppe over?"
+- name: "Thriller"
+  slug: thriller
+  nav: true
+  description: "Anmeldelser av thrillere og spenningsfilmer."
+- name: "Skrekk"
+  slug: skrekk
+  nav: true
+  description: "Anmeldelser av skrekkfilmer og grøssere."
+- name: "Animasjon"
+  slug: animasjon
+  nav: true
+  description: "Anmeldelser av animasjonsfilmer for store og små."
+- name: "Eventyr"
+  slug: eventyr
+  nav: false
+  description: "Anmeldelser av eventyr- og fantasyfilmer."
+- name: "Romantisk"
+  slug: romantisk
+  nav: false
+  description: "Anmeldelser av romantiske filmer og romkomer."
+- name: "Science fiction"
+  slug: science-fiction
+  nav: false
+  description: "Anmeldelser av science fiction-filmer."
+- name: "Fantasy"
+  slug: fantasy
+  nav: false
+  description: "Anmeldelser av fantasyfilmer."
+- name: "Sport"
+  slug: sport
+  nav: false
+  description: "Sportsfilmer, fra boksing til curling."
+- name: "Trailere"
+  slug: trailere
+  nav: true
+  description: "Nye trailere og første blikk på kommende filmer."
+- name: "Nyheter"
+  slug: nyheter
+  nav: true
+  description: "Filmnyheter fra Hollywood og Norge."
+- name: "Topp 10"
+  slug: topp-10
+  nav: true
+  description: "Topp 10-lister: de beste (og verste) filmene, scenene og monologene."
+- name: "Artikler"
+  slug: artikler
+  nav: false
+  description: "Artikler, kommentarer og refleksjoner om film."
+- name: "TV"
+  slug: tv
+  nav: false
+  description: "Om TV-serier og serienyheter."
+- name: "Premierer"
+  slug: premierer
+  nav: false
+  description: "Kommende kinopremierer."
+- name: "Podcast"
+  slug: podcast
+  nav: false
+  description: "Filmbloggens podcast-episoder."
+- name: "Festival"
+  slug: festival
+  nav: false
+  description: "Fra filmfestivaler."
+- name: "Konkurranser"
+  slug: konkurranser
+  nav: false
+  description: "Gamle konkurranser på Filmbloggen."
+- name: "Annet"
+  slug: annet
+  nav: false
+  description: "Diverse innlegg om film."
+- name: "Fra skuffen"
+  slug: fra-skuffen
+  nav: false
+  description: "Fra skuffen: eldre filmer vi har gravd fram."
+- name: "Musikal"
+  slug: musikal
+  nav: false
+  description: "Musikaler på film."
+- name: "Musikk"
+  slug: musikk
+  nav: false
+  description: "Om filmmusikk."
+- name: "Dokumentar"
+  slug: dokumentar
+  nav: false
+  description: "Dokumentarfilmer."
