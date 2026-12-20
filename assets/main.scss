@@ -1,0 +1,148 @@
+---
+# Front matter is required so Jekyll compiles this file.
+---
+
+@import "minima";
+
+// Images imported from WordPress carry fixed width/height attributes.
+.post-content img {
+  max-width: 100%;
+  height: auto !important;
+}
+img.aligncenter, img.alignnone, img.alignleft, img.alignright {
+  display: block;
+  clear: both;
+  margin: 0 auto $spacing-unit / 2;
+}
+.post-content iframe {
+  max-width: 100%;
+  border: 0;
+}
+
+// Click-to-load YouTube embed (keeps 200+ posts from loading iframes up front).
+.yt-embed {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin-bottom: $spacing-unit / 2;
+  background: #000;
+  overflow: hidden;
+  border-radius: 4px;
+
+  iframe, .yt-link, .yt-link img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100% !important;
+  }
+  .yt-link img {
+    object-fit: cover;
+    margin: 0;
+  }
+  .yt-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 68px;
+    height: 48px;
+    margin: -24px 0 0 -34px;
+    border-radius: 12px;
+    background: rgba(204, 0, 0, .9);
+    &::after {
+      content: "";
+      position: absolute;
+      top: 14px;
+      left: 27px;
+      border-style: solid;
+      border-width: 10px 0 10px 18px;
+      border-color: transparent transparent transparent #fff;
+    }
+  }
+  .yt-link:hover .yt-play, .yt-link:focus .yt-play { background: #f00; }
+}
+
+// Old embed wrapper used by a few posts.
+[style*="--aspect-ratio"] { position: relative; }
+[style*="--aspect-ratio"]::before {
+  content: "";
+  display: block;
+  padding-bottom: calc(100% / (var(--aspect-ratio)));
+}
+[style*="--aspect-ratio"] > :first-child {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.post-rating {
+  display: inline-block;
+  margin: $spacing-unit / 3 0 0;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background: #f3f3f3;
+  .label { color: $grey-color; margin-right: 4px; }
+  strong { font-size: 1.25em; }
+}
+
+.post-streaming a {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 4px;
+  background: $brand-color;
+  color: #fff;
+  &:hover { text-decoration: none; opacity: .9; }
+}
+
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: $spacing-unit / 2;
+  margin: $spacing-unit 0;
+  padding-top: $spacing-unit / 2;
+  border-top: 1px solid $grey-color-light;
+  a { flex: 1 1 50%; padding: 8px 0; }
+  .next { text-align: right; margin-left: auto; }
+  span { display: block; font-size: $small-font-size; color: $grey-color; }
+}
+
+.related {
+  h2 { font-size: 1.25em; }
+  li { padding: 4px 0; }
+}
+
+// Front page list
+.post-list {
+  > li { padding-bottom: $spacing-unit / 2; border-bottom: 1px solid $grey-color-light; }
+  h2 { font-size: 1.5em; margin-bottom: 0; }
+  .post-meta { margin-bottom: 6px; }
+}
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: $spacing-unit 0;
+  a, span { padding: 10px 4px; }
+  .disabled { color: $grey-color-light; }
+}
+
+.archive {
+  h2 { margin-top: $spacing-unit; }
+  li { padding: 3px 0; }
+}
+
+@include media-query($on-palm) {
+  .post-title { font-size: 1.75em; }
+  .post-content h2 { font-size: 1.5em; }
+  .post-nav { flex-direction: column; .next { text-align: left; margin-left: 0; } }
+  .site-nav .page-link { padding: 6px 0; }
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

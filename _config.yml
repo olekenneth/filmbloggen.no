@@ -1,12 +1,19 @@
 url: https://filmbloggen.no
+baseurl: ""
 title: Filmbloggen
-description: >
-  I dont trust horses. Their shoes are
-  permanent. Who makes that sort of
+description: >-
+  Filmanmeldelser, trailere og filmprat på norsk – fra kinoaktuelle filmer
+  til klassikere og strømmetips.
+footer_quote: >-
+  I dont trust horses. Their shoes are permanent. Who makes that sort of
   commitment to a shoe?! – Arthur
 theme: minima
 paginate: 15
+paginate_path: "/page:num/"
 plugins: [jekyll-paginate]
 google_analytics: UA-8420880-9
 lang: "nb"
 locale: nb_NO
+header_pages:
+  - arkiv.html
+  - personvern.md

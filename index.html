@@ -3,52 +3,49 @@ layout: default
 ---
 
 <div class="home">
+  {%- if paginator.page == 1 -%}
+  <h1 class="page-heading">Filmanmeldelser og filmprat på norsk</h1>
+  {%- else -%}
+  <h1 class="page-heading">Filmbloggen – side {{ paginator.page }}</h1>
+  {%- endif -%}
+
   {%- if paginator.posts.size > 0 -%}
     <ul class="post-list">
       {%- for post in paginator.posts -%}
       <li>
-        <a href="{{ post.url }}">
-          <h1 class="post-title p-name" itemprop="name headline">{{ post.title | escape }}</h1>
-        </a>
+        <h2 class="post-title p-name"><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
         <p class="post-meta">
-          <time class="dt-published" datetime="{{ post.date | date_to_xmlschema }}" itemprop="datePublished">
-            {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-            {{ post.date | date: date_format }}
-          </time>
-          {%- if post.author -%}
-          • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ post.author | escape }}</span></span>
-          {%- endif -%}</p>
-        <div class="post-content e-content">
-          {{ post.content | strip_html | truncatewords: 50}}
-          <a href="{{ post.url }}">
-            Les mer
-          </a>
-        </div>
+          <time class="dt-published" datetime="{{ post.date | date_to_xmlschema }}">{% include date.html date=post.date %}</time>
+          {%- if post.author %} · {{ post.author | escape }}{% endif -%}
+          {%- if post.rating %} · Vurdering {{ post.rating }}/10{% endif -%}
+        </p>
+        <p>
+          {{ post.description | default: post.content | strip_html | truncatewords: 50 }}
+          <a href="{{ post.url | relative_url }}">Les mer<span class="visually-hidden"> om {{ post.title | escape }}</span></a>
+        </p>
       </li>
       {%- endfor -%}
     </ul>
-    <!-- Pagination links -->
-    <div class="pagination">
-      {% if paginator.previous_page %}
-      <a href="{{ paginator.previous_page_path }}" class="previous">
-        Previous
-      </a>
-      {% else %}
-      <span class="previous">Previous</span>
-      {% endif %}
-      <span class="page_number ">
-        Page: {{ paginator.page }} of {{ paginator.total_pages }}
-      </span>
-      {% if paginator.next_page %}
-      <a href="{{ paginator.next_page_path }}" class="next">Next</a>
-      {% else %}
-      <span class="next ">Next</span>
-      {% endif %}
-    </div>
 
-  <p class="feed-subscribe">
+    <nav class="pagination" aria-label="Sider">
+      {%- if paginator.previous_page -%}
+      <a href="{{ paginator.previous_page_path | relative_url }}" class="previous">← Nyere</a>
+      {%- else -%}
+      <span class="previous disabled">← Nyere</span>
+      {%- endif -%}
+      <span class="page_number">Side {{ paginator.page }} av {{ paginator.total_pages }}</span>
+      {%- if paginator.next_page -%}
+      <a href="{{ paginator.next_page_path | relative_url }}" class="next">Eldre →</a>
+      {%- else -%}
+      <span class="next disabled">Eldre →</span>
+      {%- endif -%}
+    </nav>
+
+    <p><a href="{{ '/arkiv/' | relative_url }}">Alle innlegg i arkivet →</a></p>
+
+    <p class="feed-subscribe">
       <a href="{{ 'feed.xml' | relative_url }}">
-        <svg class="svg-icon orange"><use xlink:href="{{ 'assets/minima-social-icons.svg#rss' | relative_url }}"></use></svg><span>Subscribe</span>
+        <svg class="svg-icon orange"><use xlink:href="{{ 'assets/minima-social-icons.svg#rss' | relative_url }}"></use></svg><span>Abonner via RSS</span>
       </a>
     </p>
   {%- endif -%}

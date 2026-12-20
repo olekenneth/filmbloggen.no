@@ -3,47 +3,31 @@
 
   {%- include head.html -%}
   <body>
-    <style type="text/css">
-      [style*="--aspect-ratio"] > :first-child {
-          width: 100%;
-      }
-      [style*="--aspect-ratio"] > img {
-          height: auto;
-      }
-      @supports (--custom:property) {
-          [style*="--aspect-ratio"] {
-              position: relative;
-          }
-          [style*="--aspect-ratio"]::before {
-              content: "";
-              display: block;
-              padding-bottom: calc(100% / (var(--aspect-ratio)));
-          }
-          [style*="--aspect-ratio"] > :first-child {
-              position: absolute;
-              top: 0;
-              left: 0;
-              height: 100%;
-          }
-      }
-      img.aligncenter, img.alignnone, img.alignleft {
-          width: 100%;
-          clear: both;
-      }
-      img {
-          height: auto !important;
-      }
-    </style>
 
     {%- include header.html -%}
 
-    <main class="page-content" aria-label="Content">
+    <main class="page-content" aria-label="Innhold">
       <div class="wrapper">
         {{ content }}
       </div>
     </main>
 
     {%- include footer.html -%}
+
+    <script>
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest && e.target.closest('.yt-link');
+        if (!link) return;
+        e.preventDefault();
+        var box = link.parentNode, f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + box.getAttribute('data-id') + '?autoplay=1';
+        f.title = 'YouTube-video';
+        f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+        f.allowFullscreen = true;
+        box.innerHTML = '';
+        box.appendChild(f);
+      });
+    </script>
 
   </body>
 

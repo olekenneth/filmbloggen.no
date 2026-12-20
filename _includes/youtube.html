@@ -1,3 +1,6 @@
-<div style="--aspect-ratio: 16/9;">
-  <iframe width="100%" src="https://www.youtube.com/embed/{{ include.id }}" frameborder="0" allowfullscreen></iframe>
+<div class="yt-embed" data-id="{{ include.id }}">
+  <a class="yt-link" href="https://www.youtube.com/watch?v={{ include.id }}" target="_blank" rel="noopener" aria-label="Spill av video på YouTube">
+    <img src="https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg" alt="Videoforhåndsvisning" width="480" height="360" loading="lazy" decoding="async">
+    <span class="yt-play" aria-hidden="true"></span>
+  </a>
 </div>

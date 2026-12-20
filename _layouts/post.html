@@ -1,27 +1,74 @@
 ---
 layout: default
 ---
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+<article class="post h-entry">
 
   <header class="post-header">
-    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <h1 class="post-title p-name">{{ page.title | escape }}</h1>
     <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
-      </time>
-      {%- if page.author -%}
-        • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author | escape }}</span></span>
-      {%- endif -%}</p>
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}">{% include date.html date=page.date %}</time>
+      {%- if page.author %} · <span class="p-author h-card">{{ page.author | escape }}</span>{% endif -%}
+      {%- if page.categories.size > 0 %} · <span class="post-categories">{{ page.categories | join: ", " }}</span>{% endif -%}
+    </p>
+    {%- if page.rating -%}
+    <p class="post-rating"><span class="label">Vurdering</span> <strong>{{ page.rating }}</strong>/10</p>
+    {%- endif -%}
   </header>
 
-  <div class="post-content e-content" itemprop="articleBody">
-    {{ content }}
+  {%- capture alt_attr -%}alt="{{ page.title | escape }}"{%- endcapture -%}
+  {%- assign parts = content | replace: 'alt=""', alt_attr | split: '<img ' -%}
+  <div class="post-content e-content">
+    {%- for part in parts -%}
+      {%- if forloop.first -%}{{ part }}
+      {%- elsif forloop.index == 2 -%}<img decoding="async" {{ part | replace: '<iframe ', '<iframe loading="lazy" ' }}
+      {%- else -%}<img loading="lazy" decoding="async" {{ part | replace: '<iframe ', '<iframe loading="lazy" ' }}
+      {%- endif -%}
+    {%- endfor -%}
   </div>
 
-  {%- if site.disqus.shortname -%}
-    {%- include disqus_comments.html -%}
+  {%- if page.streaming -%}
+  <p class="post-streaming"><a href="{{ page.streaming | first }}" rel="nofollow noopener" target="_blank">Se filmen på strømmetjeneste →</a></p>
   {%- endif -%}
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
+
+<nav class="post-nav" aria-label="Flere innlegg">
+  {%- if page.previous -%}
+  <a class="prev" href="{{ page.previous.url | relative_url }}"><span>← Forrige</span>{{ page.previous.title | escape }}</a>
+  {%- endif -%}
+  {%- if page.next -%}
+  <a class="next" href="{{ page.next.url | relative_url }}"><span>Neste →</span>{{ page.next.title | escape }}</a>
+  {%- endif -%}
+</nav>
+
+{%- assign generic = "Anmeldelser,Artikler,Ukategorisert,Annet,Nyheter" | split: "," -%}
+{%- assign related_cat = nil -%}
+{%- for cat in page.categories -%}
+  {%- unless generic contains cat -%}{%- assign related_cat = cat -%}{%- break -%}{%- endunless -%}
+{%- endfor -%}
+{%- if related_cat == nil -%}{%- assign related_cat = page.categories | first -%}{%- endif -%}
+{%- if related_cat -%}
+  {%- assign related = site.categories[related_cat] -%}
+  {%- if related.size > 1 -%}
+  <section class="related">
+    <h2>Mer {{ related_cat | downcase }} på Filmbloggen</h2>
+    <ul>
+      {%- assign shown = 0 -%}
+      {%- for post in related -%}
+        {%- if post.url != page.url and shown < 5 -%}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="post-meta">{{ post.date | date: "%Y" }}</span></li>
+        {%- assign shown = shown | plus: 1 -%}
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+    <p><a href="{{ '/arkiv/' | relative_url }}">Se alle innlegg i arkivet →</a></p>
+  </section>
+  {%- endif -%}
+{%- endif -%}
+
+{%- if page.rating and page.movie -%}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Review","name":{{ page.title | jsonify }},"url":"{{ page.url | absolute_url }}","datePublished":"{{ page.date | date_to_xmlschema }}","inLanguage":"nb","author":{"@type":"Person","name":{{ page.author | default: site.title | jsonify }}},"publisher":{"@type":"Organization","name":{{ site.title | jsonify }}},"itemReviewed":{"@type":"Movie","name":{{ page.movie | jsonify }}{% if page.image %},"image":"{{ page.image | absolute_url }}"{% endif %}},"reviewRating":{"@type":"Rating","ratingValue":{{ page.rating }},"bestRating":10,"worstRating":0}}
+</script>
+{%- endif -%}
