@@ -1,37 +1,32 @@
 ---
-id: 9057
 title: Dømt til å være middelmådig
 description: "Å lage en remake er ikke alltid like lett. Dredd har actionelementene på plass, men klarer ikke å skape noe nytt, foruten blodsprut og likvidering i sakte…"
 image: /wp-content/uploads/2013/01/DreddReview-620x412.jpg
 thumb: /assets/thumbs/2013-01-03-domt-til-a-vaere-middelmadig.jpg
 date: 2013-01-03T21:00:42+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2013/01/03/domt-til-a-vaere-middelmadig/
 categories:
   - Action
 tags:
-  - action
+  - Action
   - Domhnall Gleeson
   - Joe Vaz
   - Karl Urban
-  - lena headey
+  - Lena Headey
   - Olivia Thirlby
   - Rakie Ayola
-  - science fiction
+  - Science Fiction
 rating: 6
 movie: "Dredd 3D"
-
 ---
-**Å lage en remake er ikke alltid like lett. Dredd har actionelementene på plass, men klarer ikke å skape noe nytt, foruten blodsprut og likvidering i sakte film. **
-****
+**Å lage en remake er ikke alltid like lett. Dredd har actionelementene på plass, men klarer ikke å skape noe nytt, foruten blodsprut og likvidering i sakte film.**
 
-**<!--more-->Originaltittel:** Dredd 3D
-
-
-**Kategori:** Science Fiction/ Action
-**Regi:** Pete Travis
-**Skuespillere:** Karl Urban, Olivia Thirlby, Rakie Ayola, Lena Headey, Joe Vaz, Domhnall Gleeson.
+**Originaltittel:** Dredd 3D  
+**Sjanger:** Science Fiction/ Action  
+**Regi:** Pete Travis  
+**Skuespillere:** Karl Urban, Olivia Thirlby, Rakie Ayola, Lena Headey, Joe Vaz, Domhnall Gleeson.  
 **Spilletid:** 1 time og 35 minutter
 
 <img class="alignnone size-large wp-image-9060" src="/wp-content/uploads/2013/01/DreddReview-620x412.jpg" alt="" width="620" height="412" />
@@ -48,4 +43,4 @@ movie: "Dredd 3D"
 
 **Det er mye bra med filmen, den er en stor forbedring fra den forrige, men det er fremdeles mye å prakke på.** Dredd er en adrenalinpumpende voldsorgie – der drap og rusmisbruk tar mye oppmerksomhet. Tema kunne like gjerne vært annerledes. Looper og Blade Runner var filmer som fant originale ideer om hvordan fremtiden kan fremstå; Dredd er milevis unna å lage et troverdig og eventyrlig univers. Universet er spennende, men kunne vært mye bedre. Handlingen føles restriktiv eller begrenset, og istedenfor at filmen kunne utspilt seg i en kul futuristisk by, velges heller et tamt miljø i en høyblokk. Jeg ble skuffet over filmen. Selv en taus tegneseriehelt trenger replikker som røper litt av hvem personen er – hva han tenker og hva han står for. Dredd lykkes med å skape et brutalt tegneserieunivers (bedre enn sin forgjenger). Det er vel og godt, men det hjelper lite når karakterene er pappfigurer og manuset virker å være skrevet av Robocop.
 
-{% include youtube.html id="CbCfqGsXu3M" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «Dredd 3D» på YouTube](https://www.youtube.com/results?search_query=Dredd+3D+trailer)._

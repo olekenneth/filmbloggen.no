@@ -1,5 +1,4 @@
 ---
-id: 9789
 title: Stem nei under Oscar-seremonien
 description: "En historie som er verdt å ha kjennskap til, fortalt på en ypperlig måte."
 image: /wp-content/uploads/2013/02/8.jpg
@@ -14,23 +13,20 @@ categories:
 tags:
   - Alferdo Castro
   - Antonia Zegers
-  - Gael García Bernal
-  - Néstor Cantillana
+  - 'Gael García Bernal'
+  - 'Néstor Cantillana'
   - 'No'
   - Stem Nei
 rating: 7
 movie: "No"
-
 ---
-**En historie som er verdt å ha kjennskap til, fortalt på en ypperlig måte. **
+**En historie som er verdt å ha kjennskap til, fortalt på en ypperlig måte.**
 
-<!--more-->
-
-**Originaltittel:** No**
-Sjanger:** Drama**
-Regissør:** Pablo Larraín**
-Manus:** Pedro Peirano**
-Skuespillere:** Gael García Bernal, Alferdo Castro, Antonia Zegers, Néstor Cantillana…
+**Originaltittel:** No  
+**Sjanger:** Drama  
+**Regi:** Pablo Larraín  
+**Manus:** Pedro Peirano  
+**Skuespillere:** Gael García Bernal, Alferdo Castro, Antonia Zegers, Néstor Cantillana…
 
 <img class="alignnone size-full wp-image-9793" src="/wp-content/uploads/2013/02/8.jpg" alt="" width="100%" />
 _Foto: Arthaus_

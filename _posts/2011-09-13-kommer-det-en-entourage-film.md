@@ -1,5 +1,4 @@
 ---
-id: 867
 title: Kommer det en entourage-film?
 description: "Etter åtte suksessfulle sesonger er serien Entourage over. Men er det slutten? Siste episode av Entourage ble vist på amerikansk TV søndag kveld. Serien…"
 image: /wp-content/uploads/2011/09/entourage_040607_23-thumb.jpg
@@ -8,8 +7,8 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2011/09/13/kommer-det-en-entourage-film/
 categories:
-  - Artikler
   - Komedie
+  - Artikler
 ---
 **Etter åtte suksessfulle sesonger er serien Entourage over. Men er det slutten?
 <img class="alignnone size-full wp-image-868" src="/wp-content/uploads/2011/09/entourage_040607_23-thumb.jpg" alt="" width="400" height="253" />

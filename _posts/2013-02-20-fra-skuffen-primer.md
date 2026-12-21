@@ -1,5 +1,4 @@
 ---
-id: 9980
 title: 'Fra skuffen: Primer'
 description: "Primer er en liten, men perfekt filmperle med en tidsreisehistorie som er skremmende realistisk."
 image: /wp-content/uploads/2013/02/still-of-david-sullivan-and-shane-carruth-in-primer-large-picture-620x348.jpg
@@ -16,16 +15,14 @@ tags:
   - Primer
   - Shane Carruth
   - Upstream Color
-
 ---
-**Primer er en liten, men perfekt filmperle med en tidsreisehistorie som er skremmende realistisk.<!--more-->**
+**Primer er en liten, men perfekt filmperle med en tidsreisehistorie som er skremmende realistisk.**
 
-**
-Originaltittel:** Primer**
-Sjanger:** Drama, Science Fiction**
-** **Regissør:** Shane Carruth**
-Manus:** Shane Carruth**
-Skuespillere:  **Shane Carruth, David Sullivan, Casey Gooden…
+**Originaltittel:** Primer  
+**Sjanger:** Drama, Science Fiction  
+**Regi:** Shane Carruth  
+**Manus:** Shane Carruth  
+**Skuespillere:** Shane Carruth, David Sullivan, Casey Gooden…
 
 <img class="alignnone size-large wp-image-9983" src="/wp-content/uploads/2013/02/still-of-david-sullivan-and-shane-carruth-in-primer-large-picture-620x348.jpg" alt="" width="620" height="348" />
 

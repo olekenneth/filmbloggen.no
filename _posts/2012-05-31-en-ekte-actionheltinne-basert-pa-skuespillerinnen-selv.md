@@ -1,5 +1,4 @@
 ---
-id: 3858
 title: En ekte actionheltinne, basert på skuespillerinnen selv
 description: "Haywire slippes på Blu-Ray og DVD den 6. juni. Er dette noe du bør skaffe deg til samlingen din?"
 image: /wp-content/uploads/2012/05/haywire-620x412.jpg
@@ -9,27 +8,27 @@ author: Eileen
 layout: post
 permalink: /2012/05/31/en-ekte-actionheltinne-basert-pa-skuespillerinnen-selv/
 categories:
-  - Action
   - Anmeldelser
+  - Action
 tags:
-  - ewan mcgregor
-  - gina carano
-  - haywire
-  - michael douglas
+  - Ewan Mcgregor
+  - Gina Carano
+  - Haywire
+  - Michael Douglas
   - Michael Fassbender
 rating: 7
 movie: "Haywire"
-
 ---
-**Haywire slippes på Blu-Ray og DVD den 6. juni. Er dette noe du bør skaffe deg til samlingen din?<!--more-->**
+**Haywire slippes på Blu-Ray og DVD den 6. juni. Er dette noe du bør skaffe deg til samlingen din?**
 
-**Originaltittel:** Haywire
-**Kategori:** Action/thriller
-**Regi:** Steven Soderbergh
-**Skuespillere:** Gina Carano, Michael Douglas, Ewan McGregor, Michael Fassbender.
+**Originaltittel:** Haywire  
+**Sjanger:** Action/thriller  
+**Regi:** Steven Soderbergh  
+**Skuespillere:** Gina Carano, Michael Douglas, Ewan McGregor, Michael Fassbender.  
 **Spilletid:** 1 time og 55 min.
 
-<img class="size-large wp-image-3860 alignnone" src="/wp-content/uploads/2012/05/haywire-620x412.jpg" alt="" width="620" height="412" /><br /> Da Steven Soderbergh så Gina Carano på TV i forbindelse med Mixed martial arts (en internasjonal kampsport), lagde han filmen Haywire basert på henne. En mer ekte actionheltinne får du vel ikke?
+<img class="size-large wp-image-3860 alignnone" src="/wp-content/uploads/2012/05/haywire-620x412.jpg" alt="" width="620" height="412" />  
+Da Steven Soderbergh så Gina Carano på TV i forbindelse med Mixed martial arts (en internasjonal kampsport), lagde han filmen Haywire basert på henne. En mer ekte actionheltinne får du vel ikke?
 
 Haywire handler om en black-ops supersoldat som søker hevn etter hun blir forrådt av sine egne.
 

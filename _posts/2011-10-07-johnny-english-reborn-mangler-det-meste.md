@@ -1,5 +1,4 @@
 ---
-id: 1322
 title: Johnny English Reborn mangler det meste
 description: "Oppfølgeren til filmen Johnny English(2003) mangler alt det den første filmen hadde, og mye mer."
 image: /wp-content/uploads/2011/10/johnny-620x413.jpg
@@ -18,21 +17,18 @@ tags:
   - Tim McInnerny
 rating: 4
 movie: "Johnny English Reborn"
-
 ---
 **Oppfølgeren til filmen Johnny English(2003) mangler alt det den første filmen hadde, og mye mer.**
 
-<!--more-->
-
-**Originaltittel:** Johnny English Reborn
-**Sjanger:** Komedie
-**Spilletid:** 1 time 41 minutter
+**Originaltittel:** Johnny English Reborn  
+**Sjanger:** Komedie  
+**Regi:** Oliver Parker  
+**Skuespillere:** Rowan Atkinson, Rosamund Pike, Gillian Anderson, Tim McInnerny, Dominic West  
+**Spilletid:** 1 time 41 minutter  
 **Premiere:** 30. september 2011
-**Regissør:** Oliver Parker
-**Med:** Rowan Atkinson, Rosamund Pike, Gillian Anderson, Tim McInnerny, Dominic West
 
 <img class="alignnone size-large wp-image-1327" src="/wp-content/uploads/2011/10/johnny-620x413.jpg" alt="" width="620" height="413" />
-****Universal Studios prioriterte å vente med en oppfølger, etter at Johnny English spilte inn over 160 millioner dollar i 2003. De ville vente til de hadde en ny historie og et nytt manus som kunne være fornøyde med. Rowan Atkinson har uttalt til VG at han trengte disse årene for å virkelig skape en troverdig Johnny English. Respekten for at de prioriterer kvalitet framfor penger faller fort bort etter å ha sett selve filmen. Johnny English Reborn kunne ikke vært mye dårligere selv om de hadde laget den rett etter film nummer en.
+Universal Studios prioriterte å vente med en oppfølger, etter at Johnny English spilte inn over 160 millioner dollar i 2003. De ville vente til de hadde en ny historie og et nytt manus som kunne være fornøyde med. Rowan Atkinson har uttalt til VG at han trengte disse årene for å virkelig skape en troverdig Johnny English. Respekten for at de prioriterer kvalitet framfor penger faller fort bort etter å ha sett selve filmen. Johnny English Reborn kunne ikke vært mye dårligere selv om de hadde laget den rett etter film nummer en.
 
 Rowan Atkinson portretterer en Johnny English som har trukket seg tilbake. Etter et mislykket oppdrag i Mosambik har han flyttet til Tibet for å leve som munk. English prøver å finne seg selv, men blir plutselig kontaktet av MI7 som trenger hans hjelp. Kinas statsoverhode er i fare, og kineserne vil kun prate med English. Dermed er plottet, som for øvrig er like tynt som kvaliteten på klippingen, humoren og soundtracket, satt.
 

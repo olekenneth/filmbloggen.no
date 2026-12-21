@@ -1,5 +1,4 @@
 ---
-id: 4404
 title: Krig om ei kjerring
 description: "«Bros before hoes» er noe gutta i «This Means War» burde ha lært seg. Man ler et par ganger, men når actionsekvensene er så kjipe og plottet så åpenbart…"
 image: /wp-content/uploads/2012/06/oadbdpq8-620x412.jpg
@@ -10,9 +9,9 @@ layout: post
 permalink: /2012/06/27/krig-om-ei-kjerring/
 categories:
   - Anmeldelser
-  - Annet
   - Komedie
   - Romantisk
+  - Annet
 tags:
   - Abigail Spencer
   - Angela Bassett
@@ -28,16 +27,16 @@ tags:
   - Warren Christie
 rating: 4
 movie: "This Means War"
-
 ---
-**«Bros before hoes» er noe gutta i «This Means War» burde ha lært seg. Man ler et par ganger, men når actionsekvensene er så kjipe og plottet så åpenbart – da er det ikke nok.**<!--more-->
+**«Bros before hoes» er noe gutta i «This Means War» burde ha lært seg. Man ler et par ganger, men når actionsekvensene er så kjipe og plottet så åpenbart – da er det ikke nok.**
 
-**Originaltittel:** This Means War
-**Kategori:** Action / Komedie / Romantikk
-**Regi:** McG
-**Skuespillere:** Angela Bassett, Reese Witherspoon, Til Schweiger, Tom Hardy, David Koechner, Abigail Spencer, Chris Pine, Warren Christie, Laura Vandervoort, Emilie Ullerup, Jenny Slate, Valin Shinyei
-**Spilletid:** 1 time og 27 minutter <img class="alignnone size-large wp-image-4432" src="/wp-content/uploads/2012/06/oadbdpq8-620x412.jpg" alt="" width="620" height="412" />
-**_Alle foto: Twentieth Century Fox Norway_**
+**Originaltittel:** This Means War  
+**Sjanger:** Action / Komedie / Romantikk  
+**Regi:** McG  
+**Skuespillere:** Angela Bassett, Reese Witherspoon, Til Schweiger, Tom Hardy, David Koechner, Abigail Spencer, Chris Pine, Warren Christie, Laura Vandervoort, Emilie Ullerup, Jenny Slate, Valin Shinyei  
+**Spilletid:** 1 time og 27 minutter
+
+**_Alle foto: Twentieth Century Fox Norway_**
 
 FDR (Chris Pine) og Tuck (Tom Hardy) er to CIA-agenter som blir satt som kontorrotter etter at et oppdrag gikk skeis. For at kompisen skal komme seg over eks-kona foreslår FDR at Tuck må komme seg ut i datingverdenen igjen. Så begynner gutta å date Lauren (Reese Witherspoon). Etter at de finner ut av dette så bestemmer de seg for at Lauren skal få lov til å velge og det blir en skitten kamp om å vinne hennes hjerte.
 
@@ -47,4 +46,4 @@ Klisjèfylte replikker og forutsigbar historie er noe vi er vant til i romantisk
 
 _Filmen er nå tilgjengelig på DVD og Blu-Ray._
 
-{% include youtube.html id="NMi_SWlFEMk" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «This Means War» på YouTube](https://www.youtube.com/results?search_query=This+Means+War+trailer)._

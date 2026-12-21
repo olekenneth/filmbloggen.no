@@ -1,5 +1,4 @@
 ---
-id: 1095
 title: 'Fra skuffen: About a boy'
 description: "Denne ukas «Fra skuffen» er den britiske komedien «About a boy» fra 2002 med Hugh Grant i hovedrollen."
 image: /wp-content/uploads/2011/09/about_a_boy_2002_hugh_grant-620x496.jpg
@@ -18,18 +17,16 @@ tags:
   - Toni Collette
 rating: 6
 movie: "About a boy"
-
 ---
-**Denne ukas «Fra skuffen» er den britiske komedien «About a boy» fra 2002 med Hugh Grant i hovedrollen.<!--more-->**
+**Denne ukas «Fra skuffen» er den britiske komedien «About a boy» fra 2002 med Hugh Grant i hovedrollen.**
 
-****
+**Originaltittel:** About a boy  
+**Sjanger:** Komedie  
+**Regi:** Chris og Paul Weitz  
+**Manus:** Nick Hornby (novelle) og Peter Hedges  
+**Skuespillere:** Hugh Grant, Toni Collette, Rachel Weisz,Nicolas Hoult, Isabel Brook  
+**Spilletid:** 1 time 41 minutter
 
-**Originaltittel:** About a boy
-**Sjanger:** Komedie
-**Spilletid:** 1 time 41 minutter
-**Regissør:** Chris og Paul Weitz
-**Manus:** Nick Hornby (novelle) og Peter Hedges
-**Med: **Hugh Grant, Toni Collette, Rachel Weisz,Nicolas Hoult, Isabel Brook
 <img class="alignnone size-large wp-image-1096" src="/wp-content/uploads/2011/09/about_a_boy_2002_hugh_grant-620x496.jpg" alt="" width="620" height="496" />
 Vet ikke hvorfor men det er et eller annet som sjarmerer meg veldig med denne filmen. Jeg synes den er artig på mer enn en måte og Hugh Grant er overbevisende i hovedrollen synes jeg. Dette er den tredje filmatiseringen av Nick Hornby sine bøker og det er tydelig at alle hans bøker passer det store lerrettet. De to første var «Tribunefeber» og den andre var «High Fidelity».
 
@@ -37,4 +34,4 @@ Vi befinner oss i et samtidig Tony Blair-England. Hugh Grant er den stilfulle og
 
 Dette er jo en gullgruve. Tilfeldighetene slår seg sammen og Will kommer i kontakt med 12-åringen Marcus som spilles av Nicholas Hoult. Marcus blir mobbet på skolen, er generellt sosialt tilbakestående og har en hippie vegetarmor som er deprimert hele døgnet. Dette var Hoult sin første film og det var her hans skuespillerkarriere startet. Han har senere spilt i en rekke tv-serier, små biroller i filmer før vi så han i The Weather Man i 2008 og X-Men: First Class i år.
 
-Det er rundt Will og Marcus handlingen baserer seg selvfølgelig. De hjelper hverandre med dameproblemer og Will prøver å lære Marcus å kle seg sånn at han ikke blir mobbet. Begge er rappkjeftede, har smarte replikker og de er like modne. Vitsene er godt timet og hovedpersonene er velspilt. Rachel Weisz har også en ålreit liten rolle som er koselig. Alt i alt en skikkelig feelgood-film!
+Det er rundt Will og Marcus handlingen baserer seg selvfølgelig. De hjelper hverandre med dameproblemer og Will prøver å lære Marcus å kle seg sånn at han ikke blir mobbet. Begge er rappkjeftede, har smarte replikker og de er like modne. Vitsene er godt timet og hovedpersonene er velspilt. Rachel Weisz har også en ålreit liten rolle som er koselig. Alt i alt en skikkelig feelgood-film!

@@ -1,5 +1,4 @@
 ---
-id: 4689
 title: Vakkert animert sjangerfilm i Paris
 description: "En forutsigbar fortelling vi har sett mange ganger før, men som klarer å holde interessen og spenningskurven oppe med nydelig 2D-animasjon og proffe…"
 image: /wp-content/uploads/2012/07/6-1-620x348.jpg
@@ -10,35 +9,34 @@ layout: post
 permalink: /2012/07/04/vakkert-animert-sjangerfilm-i-paris/
 categories:
   - Action
-  - Animasjon
   - Drama
   - Komedie
-tags:
-  - action
   - Animasjon
-  - drama
-  - en katt i paris
-  - film
-  - fransk
-  - komedia
-  - oscar
-  - un vie de chat
+tags:
+  - Action
+  - Animasjon
+  - Drama
+  - En Katt i Paris
+  - Film
+  - Fransk
+  - Komedia
+  - Oscar
+  - Un Vie de Chat
 rating: 7
 movie: "Une vie de chat"
-
 ---
-**En forutsigbar fortelling vi har sett mange ganger før, men som klarer å holde interessen og spenningskurven oppe med nydelig 2D-animasjon og proffe ****actionscener.<!--more-->**
+**En forutsigbar fortelling vi har sett mange ganger før, men som klarer å holde interessen og spenningskurven oppe med nydelig 2D-animasjon og proffe actionscener.**
 
-**Originaltittel:** Une vie de chat
-**Kategori:** Drama/Komedie, Animasjonsfilm
-**Regi:** Alain Gagnol, Jean-Loup Feliciol
-**Skuespillere:** Line Verndal, Per Christian Ellefsen og Kåre Conradi (norsk) ****eller Dominique Blanc, Bruno Salomone og Jean Benguigui (fransk)
-**Spilletid:** 1 time, 5 min.
+**Originaltittel:** Une vie de chat  
+**Sjanger:** Drama/Komedie, Animasjonsfilm  
+**Regi:** Alain Gagnol, Jean-Loup Feliciol  
+**Skuespillere:** Line Verndal, Per Christian Ellefsen og Kåre Conradi (norsk) eller Dominique Blanc, Bruno Salomone og Jean Benguigui (fransk)  
+**Spilletid:** 1 time, 5 min.
 
 <img class="alignnone size-large wp-image-4690" src="/wp-content/uploads/2012/07/6-1-620x348.jpg" alt="" width="620" height="348" />__
 _Bilde: Arthaus_
 
-**Zöe er en liten jente som ble stum etter at faren hennes ble drept av gangsteren Victor Costa.** Moren til Zöe er Jeanne, politisjefen i Paris, som stadig jakter på Costa— som for sin del er ute etter en verdifull statue. En natt stikker Zöe av fra barnevakten, følger etter katten sin Dino ut vinduet og oppdager at den tilbringer nettene som følgesvennen til mestertyven Nico. På denne utflukten snubler Zöe også over et hemmelig møte mellom Costa, gangsterne hans og hennes egen barnevakt, og må reddes av Nico, som i likhet med Costa har Jeanne og politiet i helene. Dette blir starten på en vill «skurk og politi»-jakt gjennom Paris.****
+**Zöe er en liten jente som ble stum etter at faren hennes ble drept av gangsteren Victor Costa.** Moren til Zöe er Jeanne, politisjefen i Paris, som stadig jakter på Costa— som for sin del er ute etter en verdifull statue. En natt stikker Zöe av fra barnevakten, følger etter katten sin Dino ut vinduet og oppdager at den tilbringer nettene som følgesvennen til mestertyven Nico. På denne utflukten snubler Zöe også over et hemmelig møte mellom Costa, gangsterne hans og hennes egen barnevakt, og må reddes av Nico, som i likhet med Costa har Jeanne og politiet i helene. Dette blir starten på en vill «skurk og politi»-jakt gjennom Paris.
 
 **I likhet med flere andre filmkritikere, ser jeg at filmen skiller seg utseendemessig veldig ut blant alle de dataanimerte 3D-filmene vi har sett de siste årene.** Selv liker jeg dataanimasjon veldig godt, men foretrekker tradisjonell animasjon. Visuelt er _En katt i Paris_ virkelig noe for seg selv, spesielt Nicos akrobatiske krumspring eller den stille snøscenen på slutten. Det er som om figurene beveger seg inne i et drømmeaktig maleri; man skjønner hvorfor den ble nominert til Oscar for beste animasjonsfilm. Samtidig kan de sterkt stiliserte, Marc Chagall-aktige tegningene, med sine små øyne, harde profiler og tildels uttrykksløse ansikter, skape litt følelsesmessig avstand for noen. Jeg så filmen to ganger, først på fransk og så på norsk. Den andre gangen, da jeg var mer vant til tegnestilen, var det lettere å bli dratt skikkelig inn i handlingen. Det tok en stund før andre førstegangsseere i salen ble engasjerte også.
 

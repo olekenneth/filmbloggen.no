@@ -1,5 +1,4 @@
 ---
-id: 1246
 title: 'Fra skuffen: Charlie St. Cloud'
 description: "Det ser ut som om Zac Efron prøver å komme seg forbi stempelet som posterboy i Walt Disney-filmer. Han har fortsatt en lang vei å gå, men denne filmen er…"
 image: /wp-content/uploads/2011/10/sibrhem2-620x411.jpg
@@ -22,16 +21,15 @@ tags:
   - Zac Efron
 rating: 6
 movie: "Charlie St. Cloud"
-
 ---
-****Det ser ut som om Zac Efron prøver å komme seg forbi stempelet som posterboy i Walt Disney-filmer. Han har fortsatt en lang vei å gå, men denne filmen er ikke så dårlig som den fort kunne vært.![](//filmbloggen.net/wp-includes/js/tinymce/plugins/wordpress/img/trans.gif)<!--more-->****
+Det ser ut som om Zac Efron prøver å komme seg forbi stempelet som posterboy i Walt Disney-filmer. Han har fortsatt en lang vei å gå, men denne filmen er ikke så dårlig som den fort kunne vært.!
 
-**
-Originaltittel:** Charlie St. Cloud
-**Kategori:** Romantisk/Drama
-**Spilletid:** 1 time og 35 minutter
-**Regissør: **Burr Steers
-**Med: **Zac Efron, Amanda Crew, Kim Basinger,Chris Massoglia, Dave Franco, Charlie Tahan,Donal Logue, Tegan Moss
+**Originaltittel:** Charlie St. Cloud  
+**Sjanger:** Romantisk/Drama  
+**Regi:** Burr Steers  
+**Skuespillere:** Zac Efron, Amanda Crew, Kim Basinger,Chris Massoglia, Dave Franco, Charlie Tahan,Donal Logue, Tegan Moss  
+**Spilletid:** 1 time og 35 minutter
+
 <img src="/wp-content/uploads/2011/10/sibrhem2-620x411.jpg" alt="" width="620" height="411" />
 Basert på en roman er Charlie St. Cloud et romantisk drama med Zac Efron i hovedrollen. Charlie er en småby-helt med en stor fremtid foran seg. Han får et fullt stipend til en av de beste universitetene i landet og regnes som en av de beste seilerne i landet. En kveld er han ute å kjører bil med sin lillebror og han blir påkjørt bakfra av en beruset bilkjører og det ender opp med at hans lillebror dør og at han så vidt overlever. I denne følelsesladede filmen begir han seg ut på en romantisk ferd hvor han omfavner fortiden samtidig som han utforsker meningen med livet.
 

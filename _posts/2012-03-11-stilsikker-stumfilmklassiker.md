@@ -1,11 +1,10 @@
 ---
-id: 2764
 title: Stilsikker Stumfilmklassiker
 description: "The Artist vant Oscar for beste film i år og det forundrer meg ikke. Den er genuint underholdende, stilistisk gjennomført og banebrytende på mange plan."
 image: /wp-content/uploads/2012/03/the_artist_3-620x360.jpg
 thumb: /assets/thumbs/2012-03-11-stilsikker-stumfilmklassiker.jpg
 date: 2012-03-11T15:43:56+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/03/11/stilsikker-stumfilmklassiker/
 categories:
@@ -14,7 +13,7 @@ categories:
   - Komedie
   - Romantisk
 tags:
-  - Bérénice Bejo
+  - 'Bérénice Bejo'
   - James Cromwell
   - Jean Dujardin
   - John Goodman
@@ -23,17 +22,14 @@ tags:
   - Penelope Ann Miller
 rating: 10
 movie: "The Artist"
-
 ---
 **The Artist vant Oscar for beste film i år og det forundrer meg ikke. Den er genuint underholdende, stilistisk gjennomført og banebrytende på mange plan.**
-****
 
-**<!--more-->Tittel:** The Artist
+**Tittel:** The Artist
 
-
-**Kategori:** Romantisk dramakomedie
-**Regi:** Michel Hazanavicius
-**Skuespillere:** Jean Dujardin, Bérénice Bejo, John Goodman, James Cromwell, Malcolm McDowell, Missi Pyle, Penelope Ann Miller.
+**Sjanger:** Romantisk dramakomedie  
+**Regi:** Michel Hazanavicius  
+**Skuespillere:** Jean Dujardin, Bérénice Bejo, John Goodman, James Cromwell, Malcolm McDowell, Missi Pyle, Penelope Ann Miller.  
 **Spilletid:** 1 time og 40 minutter
 
 <img class="alignnone size-large wp-image-2784" src="/wp-content/uploads/2012/03/the_artist_3-620x360.jpg" alt="" width="620" height="360" />

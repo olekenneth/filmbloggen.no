@@ -1,5 +1,4 @@
 ---
-id: 9617
 title: Både Tarantinos beste og verste
 description: "«Django Unchained» byr på det beste arbeidet til Tarantino, DiCaprio og Waltz så langt i deres respektive karrierer, men filmen blir dessverre skadet av…"
 image: /wp-content/uploads/2013/01/13.jpg
@@ -22,17 +21,14 @@ tags:
   - Revervoir Dogs
 rating: 8
 movie: "Django Unchained"
-
 ---
 **«Django Unchained» byr på det beste arbeidet til Tarantino, DiCaprio og Waltz så langt i deres respektive karrierer, men filmen blir dessverre skadet av arbeidet til andre navn i rulleteksten.**
 
-<!--more-->
-
-**Originaltittel:** Django Unchained**
-Sjanger:** Spaghetti Western / Sjangerhyllest**
-** **Regissør:** Quentin Tarantino**
-** **Manus:** Quentin Tarantino**
-Skuespillere:** Jamie Foxx, Christoph Waltz, Leonardo DiCaprio, Samuel L. Jackson..
+**Originaltittel:** Django Unchained  
+**Sjanger:** Spaghetti Western / Sjangerhyllest  
+**Regi:** Quentin Tarantino  
+**Manus:** Quentin Tarantino  
+**Skuespillere:** Jamie Foxx, Christoph Waltz, Leonardo DiCaprio, Samuel L. Jackson..
 
 <img class="alignnone size-full wp-image-9619" src="/wp-content/uploads/2013/01/13.jpg" alt="" width="620" />
 

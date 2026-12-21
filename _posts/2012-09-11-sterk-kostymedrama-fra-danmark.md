@@ -1,5 +1,4 @@
 ---
-id: 6869
 title: Sterkt kostymedrama fra Danmark
 description: "Våre naboer i Danmark er etter min mening Skandinavias ukronte filmkonger, og med En kongelig affære viser Nicolai Arcel at han bør bli invitert på fest…"
 image: /wp-content/uploads/2012/09/glntwpf10-620x348.jpg
@@ -17,18 +16,17 @@ tags:
   - Mikkel Boe Følsgaard
   - Nicolaj Arcel
   - Rasmus Heisterberg
-  - Thomas W. Gabrielson.
+  - Thomas W. Gabrielson
   - Trine Dyrholm
 rating: 8
 movie: "En kongelig affære"
-
 ---
-**Våre naboer i Danmark er etter min mening Skandinavias ukronte filmkonger, og med En kongelig affære viser Nicolai Arcel at han bør bli invitert på fest med Von Trier og Refn.<!--more-->**
+**Våre naboer i Danmark er etter min mening Skandinavias ukronte filmkonger, og med En kongelig affære viser Nicolai Arcel at han bør bli invitert på fest med Von Trier og Refn.**
 
-**Originaltittel:** En kongelig affære
-**Sjanger:** Kostymedrama / Romantikk
-**Regi:** Nicolaj Arcel
-**Manus:** Nicolaj Arcel og Rasmus Heisterberg
+**Originaltittel:** En kongelig affære  
+**Sjanger:** Kostymedrama / Romantikk  
+**Regi:** Nicolaj Arcel  
+**Manus:** Nicolaj Arcel og Rasmus Heisterberg  
 **Skuespillere:** Mads Mikkelsen, Alicia Vikander, Mikkel Boe Følsgaard, Trine Dyrholm, Thomas W. Gabrielson.
 
 <img class="alignnone size-large wp-image-6870" src="/wp-content/uploads/2012/09/glntwpf10-620x348.jpg" alt="" width="620" height="348" />

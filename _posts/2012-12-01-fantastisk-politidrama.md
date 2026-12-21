@@ -1,5 +1,4 @@
 ---
-id: 8300
 title: Fantastisk politidrama
 description: "Manusforfatteren bak Training Day er tilbake med End of Watch. En fantastisk skildring av forholdet mellom to politibetjenter i South Central!"
 image: /wp-content/uploads/2012/12/ichfaay3-620x413.jpg
@@ -20,28 +19,26 @@ tags:
   - Cody Horn
   - Corina Calderon
   - Cynthia Harmon
-  - david ayer
+  - David Ayer
   - David Harbour
   - Frank Grillo
   - Jake Gyllenhaal
   - Kristy Wu
   - Maurice Compte
-  - Michael Peña
+  - 'Michael Peña'
   - Natalie Martinez
   - Ramon Camacho
   - Shondrella Avery
 rating: 8
 movie: "End of Watch"
-
 ---
-**Manusforfatteren bak Training Day er tilbake med End of Watch. En fantastisk skildring av forholdet mellom to politibetjenter i South Central!<!--more-->**
+**Manusforfatteren bak Training Day er tilbake med End of Watch. En fantastisk skildring av forholdet mellom to politibetjenter i South Central!**
 
-**
-Originaltittel:** End of Watch
-****Kategori:** **Drama / Thriller**
-**Regi:** **David Ayer
-****Spilletid:** **1 time og 49 minutter**
-**Skuespillere: ****Jake Gyllenhaal, Anna Kendrick, America Ferrera, Michael Peña, Frank Grillo, Natalie Martinez, Cody Horn, David Harbour, Shondrella Avery, Maurice Compte, Kristy Wu, Cynthia Harmon, Candace Smith, Corina Calderon, Cle Shaheed Sloan, Ramon Camacho
+**Originaltittel:** End of Watch  
+**Sjanger:** Drama / Thriller  
+**Regi:** David Ayer  
+**Skuespillere:** Jake Gyllenhaal, Anna Kendrick, America Ferrera, Michael Peña, Frank Grillo, Natalie Martinez, Cody Horn, David Harbour, Shondrella Avery, Maurice Compte, Kristy Wu, Cynthia Harmon, Candace Smith, Corina Calderon, Cle Shaheed Sloan, Ramon Camacho  
+**Spilletid:** 1 time og 49 minutter
 
 <img class="alignnone size-large wp-image-8301" src="/wp-content/uploads/2012/12/ichfaay3-620x413.jpg" alt="" width="620" height="413" />
 **Foto: Nordisk Film**
@@ -52,8 +49,8 @@ Originaltittel:** End of Watch
 
 **David Ayer er regissør og manusforfatter for End of Watch.** Han er selv oppvokst i South Central og har skrevet manuset til Training Day, The Fast and the Furious, S.W.A.T. og Street Kings som alle handler om politilivet i dette tøffe strøket. Der End of Watch skiller seg ut fra røkla er at denne filmen handler ikke om noe annet enn to fantastiske menn som er villige til å legge ned livet for hverandre. Noe mer prøver ikke Ayer å vise oss. Men hvorfor i all verden trenger han det? Denne filmen har realisme som nummer prioritet nummer én og det klarer den så absolutt! Jeg storkoste meg i 102 minutter og skulle gjerne ha sett mye, mye mer. Men selv om jeg gjerne skulle ha sett mer så betyr det ikke at du ikke blir skikkelig godt kjent med disse gutta. Du ler og du gråter sammen med de gjennom giftemål, fødsler og død blant kollegaer.
 
-**Som nevnt så gjør Gyllenhaal og Peña gode roller, men jeg må også nevne Anna Kendrick og Natalie Martinez som spiller politiguttas bedre halvdeler.** Begge har liten tid på skjermen, men det vi ser av de er sinnsykt bra. Begge karakterene er morsomme og bidrar til å skape et helhetlig bilde av livet til våre to helter. Kendrick hadde også en rolle i en av mine favorittfilmer i 2011, nemlig [50/50](//filmbloggen.net/2012/01/24/galgenhumor-og-kreft/). Med End of Watch så er hun søren meg med i en av mine favoritter i 2012.
+**Som nevnt så gjør Gyllenhaal og Peña gode roller, men jeg må også nevne Anna Kendrick og Natalie Martinez som spiller politiguttas bedre halvdeler.** Begge har liten tid på skjermen, men det vi ser av de er sinnsykt bra. Begge karakterene er morsomme og bidrar til å skape et helhetlig bilde av livet til våre to helter. Kendrick hadde også en rolle i en av mine favorittfilmer i 2011, nemlig [50/50](//filmbloggen.net/2012/01/24/galgenhumor-og-kreft/). Med End of Watch så er hun søren meg med i en av mine favoritter i 2012.
 
 **Jeg vet ikke om dette er realistisk for hvordan det egentlig er i South Central, fordi jeg har aldri vært der selv.** Men det føles i hvert fall sånn. Dette er en av de filmene som du absolutt må få med deg fra 2012!
 
-{% include youtube.html id="mf2K9GzgiF0" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «End of Watch» på YouTube](https://www.youtube.com/results?search_query=End+of+Watch+trailer)._

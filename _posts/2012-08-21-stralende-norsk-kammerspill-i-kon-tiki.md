@@ -1,5 +1,4 @@
 ---
-id: 6491
 title: Strålende norsk kammerspill i Kon-Tiki
 description: "Den norske filmtilstanden har vært et hett tema de siste ukene og Kon-Tiki kaster seg inn i diskusjonene på en ypperlig måte."
 image: /wp-content/uploads/2012/08/ahmxosc44-620x348.jpg
@@ -9,8 +8,8 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/08/21/stralende-norsk-kammerspill-i-kon-tiki/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Drama
   - Eventyr
 tags:
@@ -18,8 +17,8 @@ tags:
   - Espen Sandberg
   - Gustaf Skarsgård
   - Jakob Oftebro
-  - joachim rønning
-  - kon-tiki
+  - Joachim Rønning
+  - Kon-tiki
   - Max Manus
   - Odd Magnus Williamson
   - Pål Sverre Valheim Hagen
@@ -27,14 +26,13 @@ tags:
   - Tobias Sentelmann
 rating: 9
 movie: "Kon-Tiki"
-
 ---
-**Den norske filmtilstanden har vært et hett tema de siste ukene og Kon-Tiki kaster seg inn i diskusjonene på en ypperlig måte.<!--more-->**
+**Den norske filmtilstanden har vært et hett tema de siste ukene og Kon-Tiki kaster seg inn i diskusjonene på en ypperlig måte.**
 
-**Originaltittel:** Kon-Tiki
-**Sjanger:** Action / Eventyr / Drama / Biografisk
-**Regi:** Joachim Rønning og Espen Sandberg
-**Manus:** Petter Skavlan
+**Originaltittel:** Kon-Tiki  
+**Sjanger:** Action / Eventyr / Drama / Biografisk  
+**Regi:** Joachim Rønning og Espen Sandberg  
+**Manus:** Petter Skavlan  
 **Skuespillere:** Pål Sverre Valheim Hagen, Anders Baasmo Christiansen, Gustaf Skarsgård, Odd Magnus Williamson, Tobias Sentelmann, Jakob Oftebro
 
 <img class="alignnone size-large wp-image-6492" src="/wp-content/uploads/2012/08/ahmxosc44-620x348.jpg" alt="" width="620" height="348" />

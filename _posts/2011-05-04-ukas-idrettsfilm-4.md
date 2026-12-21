@@ -1,5 +1,4 @@
 ---
-id: 273
 title: 'Ukas Idrettsfilm #3: Miracle'
 description: "Den sanne historien om en av de største idrettsprestasjonene i Amerikansk sportshistorie. Når USA slår Sovjetunionen i hockey for første gang siden 1960…"
 image: /wp-content/uploads/2011/05/miracle3.jpg
@@ -11,22 +10,23 @@ categories:
   - Drama
   - Sport
 tags:
-  - jim craig
+  - Jim Craig
   - Kurt Russell
   - McClanahan
-  - mike eruzione
-  - miracle on ice
+  - Mike Eruzione
+  - Miracle on Ice
   - Nathan West
-  - "O'Callahan"
+  - 'O''Callahan'
   - Patricia Clarkson
 ---
 **Magiske Miracle er Ukas Idrettsfilm!**
 [<img class="alignnone size-medium wp-image-274" src="/wp-content/uploads/2011/05/miracle3.jpg?w=300" alt="" width="522" height="354" />](/wp-content/uploads/2011/05/miracle3.jpg)
-**Originaltittel:** Miracle**
-Kategori:** Sport/Drama/Historie
+
+**Originaltittel:** Miracle  
+**Sjanger:** Sport/Drama/Historie  
+**Regi:** Gavin O’Connor  
+**Skuespillere:** Kurt Russell, Patricia Clarkson and Nathan West  
 **Spilletid:** 2 timer og 15 minutter
-**Regissør:** Gavin O’Connor
-**Med: **Kurt Russell, Patricia Clarkson and Nathan West
 
 Den sanne historien om en av de største idrettsprestasjonene i Amerikansk sportshistorie. Når USA slår Sovjetunionen i hockey for første gang siden 1960. Det Sovjetiske laget hadde tapt èn gang på 20 år, vant OL-gull i 64, 68, 72 og 76 og var store forhåndsfavoritter før OL i Lake Placid. De ble regnet som uslåelige, men trener Herb Brooks hadde et mål om å slå de.
 

@@ -1,5 +1,4 @@
 ---
-id: 5004
 title: Spider-Man og historien som forsvant
 description: "En godkjent nystart for superhelten, på tross av en ubegripelig sammensatt historie."
 image: /wp-content/uploads/2012/07/amazing-spider-man-2-620x358.jpg
@@ -9,8 +8,8 @@ author: Thomas Lien
 layout: post
 permalink: /2012/07/10/spider-man-og-historien-som-forsvant/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Thriller
 tags:
   - Alvin Sargent
@@ -27,18 +26,17 @@ tags:
   - Steve Kloves
 rating: 6
 movie: "The Amazing Spider-Man"
-
 ---
-**En godkjent nystart for superhelten, på tross av en ubegripelig sammensatt historie.** <!--more-->
+**En godkjent nystart for superhelten, på tross av en ubegripelig sammensatt historie.**
 
-**
-Originaltittel:** The Amazing Spider-Man
-**Kategori:** Action / Thriller
-**Nasjonalitet:** Amerikansk**
-Regi:** Marc Webb
-**Manus:** James Vanderbilt, Alvin Sargent, Steve Kloves
-**Spilletid:** 2 timer og 12 minutter
-**Skuespillere:** Andrew Garfield, Emma Stone, Rhys Ifans,Martin Sheen, Irrfan Khan, Denis Leary, Embeth Davidtz, Sally Field**
+**Originaltittel:** The Amazing Spider-Man  
+**Sjanger:** Action / Thriller  
+**Regi:** Marc Webb  
+**Manus:** James Vanderbilt, Alvin Sargent, Steve Kloves  
+**Skuespillere:** Andrew Garfield, Emma Stone, Rhys Ifans,Martin Sheen, Irrfan Khan, Denis Leary, Embeth Davidtz, Sally Field  
+**Spilletid:** 2 timer og 12 minutter  
+**Land:** Amerikansk
+
 ** <img class="alignnone size-large wp-image-5006" src="/wp-content/uploads/2012/07/amazing-spider-man-2-620x358.jpg" alt="" width="620" height="358" />
 _Skrevet av: Thomas Lien
 Foto: The Walt Disney Company_
@@ -57,4 +55,4 @@ De tøffeste sekvensene i filmen kommer når Spiderman sloss mot alt fra ranere 
 
 Jeg håper manuset får et løft til neste film, og at Spiderman kommer på et par ekstra vitser mens han svinger seg rundt i New York. Imens kan vi alle le litt ekstra lenge av en sluttscene i filmen som inneholder heisekraner, noe av det dummeste jeg noensinne har sett i en superhelt-film.
 
-{% include youtube.html id="_XayxMPrUP4" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «The Amazing Spider-Man» på YouTube](https://www.youtube.com/results?search_query=The+Amazing+Spider-Man+trailer)._

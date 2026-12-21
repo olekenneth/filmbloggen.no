@@ -1,11 +1,10 @@
 ---
-id: 4640
 title: Unødvendig gjensyn i American Reunion
 description: "Sammenkomsten byr på mange fine mimringsstunder og skøyerstreker – det er filmens sterke side. Dens svake side er at den «re-hasher» alt fra de tidligere…"
 image: /wp-content/uploads/2012/07/american-reunion-pic-620x413.jpg
 thumb: /assets/thumbs/2012-07-04-unodvendig-gjensyn-i-american-reunion.jpg
 date: 2012-07-04T17:47:10+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/07/04/unodvendig-gjensyn-i-american-reunion/
 categories:
@@ -26,16 +25,13 @@ tags:
   - Thomas Ian Nicholas
 rating: 5
 movie: "American Pie: Reunion"
-
 ---
 **Sammenkomsten byr på mange fine mimringsstunder og skøyerstreker – det er filmens sterke side. Dens svake side er at den «re-hasher» alt fra de tidligere filmene. De burde heller samarbeidet om å skape noe publikum ikke ville forventet.**
 
-**<!--more-->Originaltittel:** American Reunion
-
-
-**Kategori:** Komedie
-**Regi:** Hayden Schlossberg, Jon Hurwitz
-**Skuespillere:** Jason Biggs, Alyson Hannigan, Chris Klein, Thomas Ian Nicholas, Tara Reid, Seann William Scott, Mena Suvari, Eddie Kaye Thomas, Eugene Levy, Jennifer Coolidge, Dania Ramirez, John Cho.
+**Originaltittel:** American Reunion  
+**Sjanger:** Komedie  
+**Regi:** Hayden Schlossberg, Jon Hurwitz  
+**Skuespillere:** Jason Biggs, Alyson Hannigan, Chris Klein, Thomas Ian Nicholas, Tara Reid, Seann William Scott, Mena Suvari, Eddie Kaye Thomas, Eugene Levy, Jennifer Coolidge, Dania Ramirez, John Cho.  
 **Spilletid:** 1 time og 43 minutter
 
 <img class="alignnone size-large wp-image-4683" src="/wp-content/uploads/2012/07/american-reunion-pic-620x413.jpg" alt="" width="620" height="413" />

@@ -1,5 +1,4 @@
 ---
-id: 265
 title: 'Ukas Idrettsfilm #4: Glory Road'
 description: "Denne uka har jeg valgt ut Glory Road som Ukas Idrettsfilm."
 image: /wp-content/uploads/2011/05/glory-road-poster.jpg
@@ -30,16 +29,15 @@ tags:
   - Red West
   - Sam Jones III
   - Schin A.S. Kerr
-
 ---
 **Denne uka har jeg valgt ut Glory Road som Ukas Idrettsfilm.
 [<img class="alignnone size-medium wp-image-267" src="/wp-content/uploads/2011/05/glory-road-poster.jpg?w=300" alt="" width="563" height="315" />](/wp-content/uploads/2011/05/glory-road-poster.jpg)**
 
-**Originaltittel:** Glory Road**
-Kategori:** Drama/Sport
+**Originaltittel:** Glory Road  
+**Sjanger:** Drama/Sport  
+**Regi:** James Gartner  
+**Skuespillere:** Josh Lucas, Derek Luke og Austin Nichols  
 **Spilletid:** 1 time og 50 minutter
-**Regissør:** James Gartner
-**Med:** Josh Lucas, Derek Luke og Austin Nichols
 
 Rase og idrett er ikke ukjent for film, som ukes idrettsfilm Remember the Titans som jeg skrev om for to uker siden. Glory Road handler også om akkurat hvor rasistiske USA og resten av verden var på 60-tallet. Denne filmen er også basert på en sann historie, fra Texas i 1965-1966. Basketball på toppnivå er en totalt hvit sport og «negerne» har ikke smartheten, viljen eller ferdighetsnivået for å klare seg.
 

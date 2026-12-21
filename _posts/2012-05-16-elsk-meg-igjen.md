@@ -1,5 +1,4 @@
 ---
-id: 3492
 title: Elsk meg igjen
 description: "The Vow er en ålreit jentefilm. Den prøvde å være noe mer, men mislykkes."
 image: /wp-content/uploads/2012/05/the-vow-620x413.jpg
@@ -21,15 +20,15 @@ tags:
   - Scott Speedman
 rating: 5
 movie: "The Vow"
-
 ---
-**The Vow er en ålreit jentefilm. Den prøvde å være noe mer, men mislykkes.<!--more-->**
+**The Vow er en ålreit jentefilm. Den prøvde å være noe mer, men mislykkes.**
 
-**Originaltittel:** The Vow**
-**Kategori:** **Drama / Romantisk****
-Spilletid:** **1 time og 44 minutter****
-Regissør:** **Michael Sucsi****
-Med:** **Rachel McAdams, Channing Tatum, Sam Neill, Jessica Lange, Scott Speedman, Kristina Pesic
+**Originaltittel:** The Vow  
+**Sjanger:** Drama / Romantisk  
+**Regi:** Michael Sucsi  
+**Skuespillere:** Rachel McAdams, Channing Tatum, Sam Neill, Jessica Lange, Scott Speedman, Kristina Pesic  
+**Spilletid:** 1 time og 44 minutter
+
 <img class="alignnone size-large wp-image-3502" src="/wp-content/uploads/2012/05/the-vow-620x413.jpg" alt="" width="620" height="413" />
 Man skal ikke sende en gutt til å gjøre en manns arbeid, heter det så fint. Man bør heller ikke sende en gutt til en jentefilm. Channing Tatum og Rachel McAdams har hovedrollene i denne romantiske komedien som er basert på en sann historie. Filmen starter når paret er i en bilkræsj. McAdam sin karakter Paige mister sin hokummelse av de siste fem årene. Hun husker ikke at hu rømte fra sin tidligere forlovede Jeremy og heller ikke å ha møtt sin nåværende ektemann Leo (Channing Tatum). The Vow handler om Leo sin jakt på å vinne tilbake sin kone.
 

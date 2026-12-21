@@ -1,38 +1,34 @@
 ---
-id: 7368
 title: Kidnappet igjen
 description: "Filmens premiss er ikke like bra som sin forgjenger, den har sine logiske brister og kampscenene mangler glød og intensitet. Taken 2 har sine mangler, men…"
 image: /wp-content/uploads/2012/10/Taken-2-bilde-4-620x348.jpg
 thumb: /assets/thumbs/2012-10-07-kidnappet-igjen.jpg
 date: 2012-10-07T15:22:14+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/10/07/kidnappet-igjen/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Thriller
 tags:
   - D.B. Sweeney
   - Famke Janssen
   - Jon Gries
   - Leland Orser
-  - liam neeson
+  - Liam Neeson
   - Luke Grimes
   - Maggie Grace
   - Rade Serbedzija
 rating: 6
 movie: "Taken 2"
-
 ---
-**Filmens premiss er ikke like bra som sin forgjenger, den har sine logiske brister og kampscenene mangler glød og intensitet. Taken 2 har sine mangler, men klarer allikevel å underholde, og det er viktigst.  **
+**Filmens premiss er ikke like bra som sin forgjenger, den har sine logiske brister og kampscenene mangler glød og intensitet. Taken 2 har sine mangler, men klarer allikevel å underholde, og det er viktigst.**  
 
-**<!--more-->Originaltittel:** Taken 2
-
-
-**Kategori:** Action/thriller
-**Regi:** Olivier Megaton
-**Skuespillere:** Liam Neeson, Famke Janssen, Maggie Grace, Leland Orser, Jon Gries, D.B. Sweeney, Luke Grimes, Rade Serbedzija.
+**Originaltittel:** Taken 2  
+**Sjanger:** Action/thriller  
+**Regi:** Olivier Megaton  
+**Skuespillere:** Liam Neeson, Famke Janssen, Maggie Grace, Leland Orser, Jon Gries, D.B. Sweeney, Luke Grimes, Rade Serbedzija.  
 **Spilletid:** 1 time og 31 minutter
 
 <img class="alignnone size-large wp-image-7447" src="/wp-content/uploads/2012/10/Taken-2-bilde-4-620x348.jpg" alt="" width="620" height="348" />
@@ -51,4 +47,4 @@ movie: "Taken 2"
 
 **Luc Besson og Olivier Megaton har finpusset denne filmen for å få 13-årsaldersgrense.** Det er tydelig i de fleste scenene at brutaliteten spares på til fordel for de yngre seerne. Eneren var en brutal menneskejakt, der det ikke ble spart på de grufulle detaljene. Taken 2 er en langt mer ukonsekvent, stemningsløs, barnevennlig actionfilm om slemme kriminelle som møter deres skjebne i form av en neve fra Bryan Mills. Men, lavbudsjettsfilm eller ikke, den klarer i minste fall å underholde.
 
-{% include youtube.html id="VpaT8NzkLgE" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «Taken 2» på YouTube](https://www.youtube.com/results?search_query=Taken+2+trailer)._

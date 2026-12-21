@@ -1,5 +1,4 @@
 ---
-id: 349
 title: 'Fra skuffen #6: A Knight’s Tale'
 description: "Valgt meg ut A Knight’s Tale denne uken!"
 image: /wp-content/uploads/2011/05/a_knights_tale-1024x576.jpg
@@ -20,15 +19,15 @@ tags:
   - Mark Addy
   - Paul Bettany
   - Rufus Sewell
-
 ---
 **Valgt meg ut A Knight’s Tale denne uken!**
 <img class="alignnone size-large wp-image-354" title="a_knights_tale" src="/wp-content/uploads/2011/05/a_knights_tale-1024x576.jpg" alt="" width="620" height="348" />
-**Originaltittel:** A Knight’s Tale**
-Kategori:** Action/Komedie
+
+**Originaltittel:** A Knight’s Tale  
+**Sjanger:** Action/Komedie  
+**Regi:** Brian Helgeland  
+**Skuespillere:** Heath Ledger, Mark Addy, Alan Tudyk, Paul Bettany, Rufus Sewell og Laura Fraser  
 **Spilletid:** 2 timer og 12 minutter
-**Regissør:** Brian Helgeland
-**Med:** Heath Ledger, Mark Addy, Alan Tudyk, Paul Bettany, Rufus Sewell og Laura Fraser
 
 A Knight’s Tale er regissert, produsert og skrevet av Brian Helgeland som gir oss en langt fra historisk korrekt actionkomedie med mye humor. Den er velspilt, men til tider merkes det at dette ikke er en skikkelig blockbuster. Ikke det at det gjør meg noe, men du merker flere ganger at lyssettingen kunne vært bedre.
 

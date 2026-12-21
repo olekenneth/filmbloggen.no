@@ -1,5 +1,4 @@
 ---
-id: 1312
 title: 'Film For Faen: Life as we know it'
 description: "Life as we know it er en søt, morsom og koselig film som handler om Holly og Eric, som etter en katastrofal første date sitter de igjen med to ting…"
 image: /wp-content/uploads/2011/10/LIFE-articleLarge.jpg
@@ -22,40 +21,19 @@ tags:
   - Kristin Rusk Robinson
 rating: 8
 movie: "Life as we know it"
-
 ---
-**Life as we know it er en søt, morsom og koselig film som handler om Holly og Eric, som etter en katastrofal første date sitter de igjen med to ting felles: at de misliker hverandre og kjærligheten til fadderbarnet Sophie.<!--more-->**
+**Life as we know it er en søt, morsom og koselig film som handler om Holly og Eric, som etter en katastrofal første date sitter de igjen med to ting felles: at de misliker hverandre og kjærligheten til fadderbarnet Sophie.**
 
-**Originaltittel:** Life as we know it
-**Sjanger:** Komedie/Romantisk
-**Lengde:** 1t 55 min
-**Regi:** Greg Berlanti
-**Manus:** Ian Deitchman, Kristin Rusk Robinson
-**Med:** Katherine Heigl, Josh Duhamel, Josh Lucas, Christina Hendricks, Hayes MacArthur, Jean Smart
+**Originaltittel:** Life as we know it  
+**Sjanger:** Komedie/Romantisk
 
+**Lengde:** 1t 55 min
 
+**Regi:** Greg Berlanti  
+**Manus:** Ian Deitchman, Kristin Rusk Robinson  
+**Skuespillere:** Katherine Heigl, Josh Duhamel, Josh Lucas, Christina Hendricks, Hayes MacArthur, Jean Smart
 
 <img class="alignleft size-full wp-image-1314" src="/wp-content/uploads/2011/10/LIFE-articleLarge.jpg" alt="" width="600" height="315" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Life as we know it begynner med at Holly og Eric skal på en date, som deres bestevenner, Peter og Allison har arrangert. Daten er en katastrofe, Eric er en time forsinket, og når han endelig dukker opp har han planer om å kjøre med Holly på en motorsykkel, noe Holly ikke er særlig begeistret for, så hun foreslår å kjøre sin smart bil. Men den gang ei. De rekker knapt å sette seg inn i bilen før de kaster inn håndkleet. Opp gjennom tiden tilbringer de allikevel mye tid sammen, siden Allison, Hollys beste venninne, og Peter, Erics bestevenn gifter seg og får datteren Sofie.
 

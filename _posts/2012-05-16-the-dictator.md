@@ -1,11 +1,10 @@
 ---
-id: 3409
 title: Lattermild Diktator
 description: "Sacha Baron Cohen er tilbake på lerretet, denne gangen uten skjulte kameraer og improviserte aktiviteter. Spillefilmen er fornøyelig og særdeles…"
 image: /wp-content/uploads/2012/05/The-Dictator_07-620x413.jpg
 thumb: /assets/thumbs/2012-05-16-the-dictator.jpg
 date: 2012-05-16T13:11:06+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/05/16/the-dictator/
 categories:
@@ -21,17 +20,13 @@ tags:
   - Sacha Baron Cohen
 rating: 7
 movie: "The Dictator"
-
 ---
-**Sacha Baron Cohen er tilbake på lerretet, denne gangen uten skjulte kameraer og improviserte aktiviteter. Spillefilmen er fornøyelig og særdeles lattermild, men historien i seg selv er ganske enkel og det er kanskje filmens svake punkt. **
-****
+**Sacha Baron Cohen er tilbake på lerretet, denne gangen uten skjulte kameraer og improviserte aktiviteter. Spillefilmen er fornøyelig og særdeles lattermild, men historien i seg selv er ganske enkel og det er kanskje filmens svake punkt.**
 
-**<!--more-->Originaltittel:** The Dictator
-
-
-**Kategori:** Komedie
-**Regi:** Larry Charles
-**Skuespillere:** Sacha Baron Cohen, Megan Fox, Anna Faris, Ben Kingsley, John C. Reilly, Aasif Mandvi, Olivia Dudley.
+**Originaltittel:** The Dictator  
+**Sjanger:** Komedie  
+**Regi:** Larry Charles  
+**Skuespillere:** Sacha Baron Cohen, Megan Fox, Anna Faris, Ben Kingsley, John C. Reilly, Aasif Mandvi, Olivia Dudley.  
 **Spilletid:** 1 time og 23 minutter
 
 <img class="alignnone size-large wp-image-3475" src="/wp-content/uploads/2012/05/The-Dictator_07-620x413.jpg" alt="" width="620" height="413" />
@@ -51,5 +46,3 @@ Med utgangspunkt fra klassiske hip-hop sanger har de laget remakes som fenger sk
 Dette er hittil den beste komedien fra 2012 og det skal ikke bli lett å overgå den. Den stråler med sin oppfinnsomhet og kontroversielle humor. Den taper imidlertid poeng på å ha en story som følger Hollywood-modellen slavisk. Den kunne ha trengt litt av den uforutsigbarheten som Borat hadde. Bruno var bra, men The DIctator er bedre, men den topper dessverre ikke Borat.
 
 Siden denne filmen satser alt på tørre vitser og sterke karakterer ville jeg påstå at den lykkes godt med det, dog det ikke nødvendigvis betyr at filmen fortjener full pott av den grunn. Den er morsom, men det hjelper ikke når fortellingen er såpass standard og forutsigbar. Man kommer langt med vitser, men i dette tilfellet: ikke langt nok.
-
-

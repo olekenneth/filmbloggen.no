@@ -1,11 +1,10 @@
 ---
-id: 2324
 title: Hendelsen som ingen forsto
 description: "USAs østkyst rystes av en rekke hendelser som ingen har noen god forklaring på. Kan det være terrorister? Eller er det Guds vrede?"
 image: /wp-content/uploads/2012/02/zooey_deschanel_the_happening_movie_image.jpg
 thumb: /assets/thumbs/2012-02-08-hendelsen-som-ingen-forstod.jpg
 date: 2012-02-08T19:14:45+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/02/08/hendelsen-som-ingen-forstod/
 categories:
@@ -19,18 +18,15 @@ tags:
   - Mark Wahlberg
   - Zooey Deschanel
 rating: 3
-
 ---
 **USAs østkyst rystes av en rekke hendelser som ingen har noen god forklaring på. Kan det være terrorister? Eller er det Guds vrede?
-**
 
-**<!--more-->Originaltittel:** The Happening
-
-
-**Kategori:** Science Fiction Thriller
-**Regi:** M. Night Shyamalan
-**Skuespillere:** Mark Wahlberg, Zooey Deschanel, John Leguizamo, Betty Buckley, Ashlyn Sanchez, Alan Ruck, Frank Collison.
+**Originaltittel:** The Happening  
+**Sjanger:** Science Fiction Thriller  
+**Regi:** M. Night Shyamalan  
+**Skuespillere:** Mark Wahlberg, Zooey Deschanel, John Leguizamo, Betty Buckley, Ashlyn Sanchez, Alan Ruck, Frank Collison.  
 **Spilletid:** 1 time og 31 minutter
+
 <img class="alignnone size-full wp-image-2440" src="/wp-content/uploads/2012/02/zooey_deschanel_the_happening_movie_image.jpg" alt="" width="600" height="400" />
 Den Sjette Sansen er M. Night Shyamalans desidert beste film: Den overrasket og imponerte filmpublikummet. «Unbreakable» var også en god thriller. Den hadde spenning, drama og overnaturlige hendelser. Jeg skriver dette for å understreke at M. Night Shyamalan en gang var en suksessfull regissør, men det er han ikke nå lenger. «The Village» var uutholdelig, «Signs» var momentant hodepine og «Lady in the Water» har jeg ikke sett så den kan jeg ikke si noe negativt om, men den er sannsynligvis forferdelig. Er denne filmen god nok til å fortjene dine øynes oppmerksomhet i en og en halv time?
 

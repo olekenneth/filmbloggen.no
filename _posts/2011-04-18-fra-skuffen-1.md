@@ -1,5 +1,4 @@
 ---
-id: 184
 title: 'Fra skuffen: The Pursuit of Happyness'
 description: "En av Hollywoods største navn i denne perioden Will Smith leverte en av sine beste prestasjoner når han spiller i den sanne historien om Chris Gardner."
 image: /wp-content/uploads/2011/04/pursuit-1024x682.jpg
@@ -19,15 +18,15 @@ tags:
   - Will Smith
 rating: 8
 movie: "The Pursuit of Happyness"
-
 ---
-**En av Hollywoods største navn i denne perioden Will Smith leverte en av sine beste prestasjoner når han spiller i den sanne historien om Chris Gardner.<!--more-->**
+**En av Hollywoods største navn i denne perioden Will Smith leverte en av sine beste prestasjoner når han spiller i den sanne historien om Chris Gardner.**
 
-**Originaltittel:** The Pursuit of Happyness**
-**Kategori:**** Drama**
-**Spilletid:**** 1 time og 57 minutter**
-**Regissør:**** Gabriele Muccino**
-**Med:**** Will Smith, Jaden Smith og Thandie Newton**
+**Originaltittel:** The Pursuit of Happyness  
+**Sjanger:** Drama  
+**Regi:** Gabriele Muccino  
+**Skuespillere:** Will Smith, Jaden Smith og Thandie Newton  
+**Spilletid:** 1 time og 57 minutter
+
 [<img class="alignnone size-large wp-image-185" src="/wp-content/uploads/2011/04/pursuit-1024x682.jpg" alt="" width="620" height="412" />](/wp-content/uploads/2011/04/pursuit.jpg)
 ** The Pursuit of Happyness er en skikkelig gladfilm med vanvittige skuespillerprestasjoner. Will Smith leverer i nok en storfilm og han var på dette tidspunktet noe av det heteste i hollywood. Han er for meg en av de mest komplette skuespillerne i verden og det beviser han (i hvert fall for meg) i denne.
 

@@ -1,5 +1,4 @@
 ---
-id: 135
 title: Vet hva man får
 description: "Traileren til den nye filmen til Russel Brand er blitt lansert. Jeg har troa fordi jeg elsker humoren til den mannen!"
 date: 2011-04-11T18:00:57+00:00

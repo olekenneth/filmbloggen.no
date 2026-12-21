@@ -1,18 +1,17 @@
 ---
-id: 7605
 title: Rivaliserende valgkamp på godt og vondt
 description: "Will Ferrell og Zach Galifianakis er en fremragende duo, de skaper mye lattermild stemning og bærer filmen gjennom dens svake partier."
 image: /wp-content/uploads/2012/10/Film-Review-The-Campaign.JP_-620x416.jpg
 thumb: /assets/thumbs/2012-10-28-rivaliserende-valgkamp-pa-godt-og-vondt.jpg
 date: 2012-10-28T16:36:39+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/10/28/rivaliserende-valgkamp-pa-godt-og-vondt/
 categories:
   - Anmeldelser
   - Komedie
 tags:
-  - Brian Cox.
+  - Brian Cox
   - Dan Aykroyd
   - Dylan McDermott
   - Jason Sudeikis
@@ -23,17 +22,13 @@ tags:
   - Zach Galifianakis
 rating: 6
 movie: "The Campaign"
-
 ---
-**Will Ferrell og Zach Galifianakis er en fremragende duo, de skaper mye lattermild stemning og bærer filmen gjennom dens svake partier. **
-****
+**Will Ferrell og Zach Galifianakis er en fremragende duo, de skaper mye lattermild stemning og bærer filmen gjennom dens svake partier.**
 
-**<!--more-->Originaltittel:** The Campaign
-
-
-**Kategori:** Komedie
-**Regi:** Jay Roach
-**Skuespillere:** Will Ferrell,  Zach Galifianakis, Jason Sudeikis, Dylan McDermott, Katherine LaNasa, Sarah Baker, John Lithgow, Dan Aykroyd, Brian Cox.
+**Originaltittel:** The Campaign  
+**Sjanger:** Komedie  
+**Regi:** Jay Roach  
+**Skuespillere:** Will Ferrell, Zach Galifianakis, Jason Sudeikis, Dylan McDermott, Katherine LaNasa, Sarah Baker, John Lithgow, Dan Aykroyd, Brian Cox.  
 **Spilletid:** 1 time og 25 minutter
 
 <img class="alignnone size-large wp-image-7635" src="/wp-content/uploads/2012/10/Film-Review-The-Campaign.JP_-620x416.jpg" alt="" width="620" height="416" />

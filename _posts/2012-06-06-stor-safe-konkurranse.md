@@ -1,5 +1,4 @@
 ---
-id: 3972
 title: Stor SAFE-konkurranse!
 description: "Jason Statham er klar med ny film. I kjent Statham-stil banker han opp alt og alle. Vinn billetter til SAFE og en haug med gamle Statham-filmer."
 image: /wp-content/uploads/2012/06/jason-statham-safe.jpg
@@ -10,10 +9,8 @@ layout: post
 permalink: /2012/06/06/stor-safe-konkurranse/
 categories:
   - Konkurranser
-
 ---
-**Jason Statham er klar med ny film. I kjent Statham-stil banker han opp alt og alle. Vinn billetter til SAFE og en haug med gamle Statham-filmer.<!--more-->**
-
+**Jason Statham er klar med ny film. I kjent Statham-stil banker han opp alt og alle. Vinn billetter til SAFE og en haug med gamle Statham-filmer.**
 
 <img class="alignnone size-full wp-image-3973" src="/wp-content/uploads/2012/06/jason-statham-safe.jpg" alt="" width="600" height="473" />
 Enten så hater du han eller så koser du deg like mye med filmene hans hver eneste gang. Du vet hva du får med Jason Statham. Det kommer ingen overraskelser, men du blir ikke skuffet heller. Med mindre du er jente. Da kan du fort komme til å ha en av de kjedeligste halvannen timene i livet ditt.

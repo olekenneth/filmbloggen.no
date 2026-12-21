@@ -1,5 +1,4 @@
 ---
-id: 7223
 title: Animasjon for nerder
 description: "Personlig kan jeg ikke få nok av superhelter. Det er noe som har sitti igjen fra jeg var liten. Hvem har ikke lyst til å kunne fly? Denne uken vil jeg…"
 image: /wp-content/uploads/2012/09/110927-JLD_10-620x348.jpg
@@ -9,9 +8,9 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/09/27/animasjon-for-nerder/
 categories:
+  - Anmeldelser
   - Action
   - Animasjon
-  - Anmeldelser
   - Eventyr
 tags:
   - Bumper Robinson
@@ -25,16 +24,16 @@ tags:
   - Nathan Fillion
   - Susan Eisenberg
   - Tim Daly
-
 ---
-**Personlig kan jeg ikke få nok av superhelter. Det er noe som har sitti igjen fra jeg var liten. Hvem har ikke lyst til å kunne fly? Denne uken vil jeg anbefale animasjonsfilmen Justice League Doom som kom ut i februar.**<!--more-->
+**Personlig kan jeg ikke få nok av superhelter. Det er noe som har sitti igjen fra jeg var liten. Hvem har ikke lyst til å kunne fly? Denne uken vil jeg anbefale animasjonsfilmen Justice League Doom som kom ut i februar.**
 
-**Originaltittel:** Justice League Doom
-**Spilletid: **1 time og 15 minutter
-**Sjanger:** Animasjon / Action / Fantasy
-**Regi:** Lauren Montgomery
-**Manus:** Dwayne McDuffie, Mark Waid (tegneserien)**
-** **Skuespillere:** Kevin Conroy, Susan Eisenberg, Tim Daly, Nathan Fillion, Carl Lumbly, Michael Rosenbaum, Bumper Robinson, Carlos Alazraqui**
+**Originaltittel:** Justice League Doom  
+**Sjanger:** Animasjon / Action / Fantasy  
+**Regi:** Lauren Montgomery  
+**Manus:** Dwayne McDuffie, Mark Waid (tegneserien)  
+**Skuespillere:** Kevin Conroy, Susan Eisenberg, Tim Daly, Nathan Fillion, Carl Lumbly, Michael Rosenbaum, Bumper Robinson, Carlos Alazraqui  
+**Spilletid:** 1 time og 15 minutter
+
 ** <img class="alignnone size-large wp-image-7224" src="/wp-content/uploads/2012/09/110927-JLD_10-620x348.jpg" alt="" width="620" height="348" />
 **Vår film starter med at den episke gjengen i Justice League banker og fanger the Royal Flush Gang.** Det viser seg at dette kun er starten på noe mye større og verre som er på vei mot våre helter. Mirror Man stjeler nemlig noen av Batman sine filer. Disse filene inneholder alle svakhetene til medlemmene i Justice League og en måte å nøytralisere de på. Grunnen til dette er at Batman vil ha mulighet til å stoppe et medlem av Justice League i tilfelle noen i Justice League bytter side, eller noen doper de. Mannen bak planen er Vandal Savage og han vil som mange andre superskurker bli verdenshersker. Han skal gjøre det ved å sende verden tilbake til dampmaskiner og ved å drepe halve befolkningen i verden.
 

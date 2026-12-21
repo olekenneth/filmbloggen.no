@@ -1,11 +1,10 @@
 ---
-id: 1484
 title: Nærkontakt av tredje grad (1977)
 description: "Dette er en av Spielbergs tidligste spillefilmer, kvalitetsmessig er denne filmen like god om ikke bedre enn hans nyere produksjoner."
 image: /wp-content/uploads/2011/10/close_encounters_1_1280x1024-620x496.jpg
 thumb: /assets/thumbs/2011-10-28-close-encounters-of-the-third-kind.jpg
 date: 2011-10-28T11:33:05+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2011/10/28/close-encounters-of-the-third-kind/
 categories:
@@ -19,15 +18,15 @@ tags:
   - Teri Garr
 rating: 9
 movie: "Close Encounters Of The Third Kind"
-
 ---
- **Dette er en av Spielbergs tidligste spillefilmer, kvalitetsmessig er denne filmen like god om ikke bedre enn hans nyere produksjoner. <!--more-->**
+ **Dette er en av Spielbergs tidligste spillefilmer, kvalitetsmessig er denne filmen like god om ikke bedre enn hans nyere produksjoner.**
 
-**Originaltittel:** Close Encounters of the Third Kind
-**Kategori:** Action / Eventyr**
-Spilletid:** 2 timer og 15 minutter
- **Regissør:** Steven Spielberg
- **Skuespillere:** Richard Dreyfuss, Francois Truffaut, Teri Garr, Melinda Dillon.
+**Originaltittel:** Close Encounters of the Third Kind  
+**Sjanger:** Action / Eventyr  
+**Regi:** Steven Spielberg  
+**Skuespillere:** Richard Dreyfuss, Francois Truffaut, Teri Garr, Melinda Dillon.  
+**Spilletid:** 2 timer og 15 minutter
+
 <img class="alignnone size-large wp-image-1699" src="/wp-content/uploads/2011/10/close_encounters_1_1280x1024-620x496.jpg" alt="" width="620" height="350" />
 Steven Spielberg har laget mange fantastiske filmer: «Jurassic Park»,» A.I.-Kunstig Intelligens», «Saving Private Ryan» og mange flere. Men Close Encounters Of The Third Kind er en av de beste filmene han har laget. Filmen handler om en familiefar (Richard Dreyfuss) som lever det normale og konvensjonelle familielivet i et rolig nabolag i USA. En dag blir han sendt ut på et ærend for å fikse det elektriske nettverket i den lille byen, da han opplever et såkalt «close encounter» med en UFO.
 

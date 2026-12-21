@@ -1,38 +1,33 @@
 ---
-id: 3389
 title: 'Topp 10: Mafiafilmer'
 description: "Mafiafilmer er noe vi i filmbloggen har særdeles god sans for og vi har etter nøye gjennomgang satt opp en liste av de beste mafiafilmene. Her er topp 10…"
 image: /wp-content/uploads/2012/05/420586-the_untouchables_original-620x348.jpg
 thumb: /assets/thumbs/2012-05-13-topp-10-mafiafilmer.jpg
 date: 2012-05-13T13:40:38+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/05/13/topp-10-mafiafilmer/
 categories:
-  - Artikler
   - Topp 10
-
+  - Artikler
 ---
 **Mafiafilmer er noe vi i filmbloggen har særdeles god sans for og vi har etter nøye gjennomgang satt opp en liste av de beste mafiafilmene. Her er topp 10 listen:**
 
-**<!--more-->10. The Untouchables**
+**10. The Untouchables**
 
 <img class="alignnone size-large wp-image-3412" src="/wp-content/uploads/2012/05/420586-the_untouchables_original-620x348.jpg" alt="" width="620" height="348" />
 
 Chicago styres med jernhånd av mafialederen Al Capone (Robert De Niro) og det er Eliot Ness’ (Kevin Costner) oppgave å stanse hans alkoholvirksomhet. Sammen med Jim Malone (Sean Connery), George Stone (Andy Garcia) og Oscar Wallace (Charles Martin Smith) skal de en gang for alle stanse Al Capones ulovlige alkoholproduksjon. Filmen byr på mye spenning både i form av ville skytescener og ampre sekvenser fra rettsaken mot selveste Al Capone. Dette er en klassiker og derfor fortjener den å være med på listen.
-****
 
 **9. Casino**
 
 Casino er basert på en bok av Nicholas Pileggi og boken er tildels basert på virkelige hendelser. Ace Rothstein (Robert De Niro) styrer kasinoet Tangiers og vennen hans Nicky Santoro (Joe Pesci) overbeviser alle motstrebere til å tilpasse seg kasinoets ulovlige drift. Filmen viser både hvor brutale og usympatiske disse mafiafolkene er og den skildrer også en kjærlighetsfortelling som går fra godt til vondt. Martin Scorcese instruerer de dyktige skuespillerne på en forrykende måte og selve resultatet er fremragende._
-_ ****
 
 **8. Scarface**
 
 <img class="alignnone size-large wp-image-3417" src="/wp-content/uploads/2012/05/scarface-wallpaper_52027_2470-620x409.jpg" alt="" width="620" height="409" />
 
 Den fattige immigranten Tony Montana går fra å være en nobody til å bli en styrtrik dopkonge. Fortellingen om han utspiller seg i eksotiske Miami – der de kriminelle viser ingen nåde og de forskjellige kulturelle gruppene danner seg gjenger for å overleve. Tony Montana er kanskje en av Hollywoods best utviklede karakterer noensinne. Han er selvsikker, selvsentrert og har et forferdelig temperament. Denne havnet på listen fordi den skildrer godt hvordan veien til rikdom utspiller seg, og den gjør det på en såpass god måte at det fortjener en del applaus. Brian De Palma viser gang etter gang at han er en av de dyktigste regissørene der ute. Denne filmen er hans perle.
-****
 
 **7. Goodfellas**
 
@@ -43,7 +38,6 @@ Goodfellas er basert på Nicholas Pileggis bok _Wiseguys_. Den handler om Henry 
 <img class="alignnone size-large wp-image-3435" src="/wp-content/uploads/2012/05/kids-shooting-620x413.jpg" alt="" width="620" height="413" />
 
 Vi får et innblikk i Italias moderne kriminelle mafiafamilier og filmen sensurerer ikke de grove detaljene. Den er ærlig i fremstillingen av hverdagen for en gangster og det gjør den særdeles upassende for det yngre publikum. Vi følger blant annet to unge karer som har store forhåpninger om å bli mafiabosser når de blir eldre. Det viser seg å være en risikofylt drøm å oppfylle. Filmen viser også at barn i 12-årsalderen blir rekruttert til forskjellige kriminelle familier. Noen ganger trosser det vennskap man en gang hadde og det skaper ubalanse i forholdet mellom mafiafamiliene. Denne filmen skiller seg ut fra de andre på listen. Den er ikke like kjent eller populær og den er heller ikke fra samme tiår, men allikevel føler jeg at den fortjener plassen.
-****
 
 **5. Millers crossing**
 
@@ -83,5 +77,3 @@ The Godfather Part 3
 Last Man Standing
 
 **Si gjerne ifra i kommentarfeltet under hvis jeg har utelatt noen filmer.**
-
-

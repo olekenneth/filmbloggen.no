@@ -1,5 +1,4 @@
 ---
-id: 6002
 title: Verdens morsomste bjørn
 description: "Enkelte filmer får deg til å le høyt og lenge av ting du egentlig ikke skal le av. Ted er en slik film."
 image: /wp-content/uploads/2012/08/ted2-620x348.jpg
@@ -26,17 +25,17 @@ tags:
   - Seth Macfarlane
 rating: 9
 movie: "Ted"
-
 ---
-**Enkelte filmer får deg til å le høyt og lenge av ting du egentlig ikke skal le av. Ted er en slik film.**<!--more-->
+**Enkelte filmer får deg til å le høyt og lenge av ting du egentlig ikke skal le av. Ted er en slik film.**
 
-**Originaltittel:** Ted
-**Nasjonalitet:** Amerikansk
-**Sjanger:** Komedie
-**Spilletid:** 1 time og 58 minutter
-**Regi:** Seth MacFarlane
-**Manus:** Seth MacFarlane, Alec Sulkin, Wellesley Wild
-**Skuespillere:** Seth MacFarlane, Mila Kunis, Mark Wahlberg, Joel McHale, Patrick Warburton,  Ronald Boone<img class="alignnone size-large wp-image-6020" src="/wp-content/uploads/2012/08/ted2-620x348.jpg" alt="" width="620" height="348" />
+**Originaltittel:** Ted  
+**Sjanger:** Komedie  
+**Regi:** Seth MacFarlane  
+**Manus:** Seth MacFarlane, Alec Sulkin, Wellesley Wild  
+**Skuespillere:** Seth MacFarlane, Mila Kunis, Mark Wahlberg, Joel McHale, Patrick Warburton, Ronald Boone  
+**Spilletid:** 1 time og 58 minutter  
+**Land:** Amerikansk
+
 _Foto: UIP_
 
 John, _(Mark Wahlberg)_ og teddybjørnen Ted _(Seth Macfarlane)_ har vært venner fra barndommen av, etter at et magisk ønske gikk i oppfyllelse. Nå er de begge voksne og har ikke gjort så mye med livene sine siden. De røyker pot, ser på nerdete filmer og lever av bilutleiejobben til John og dama hans, spilt av Mila Kunis. Hun på sin side er lei av at John ikke tar ansvar for livet sitt og vil ha Ted ut av leiligheten.

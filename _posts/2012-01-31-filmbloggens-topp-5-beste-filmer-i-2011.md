@@ -1,5 +1,4 @@
 ---
-id: 2137
 title: Filmbloggens topp 5 beste filmer i 2011
 description: "Filmbloggens skribenter har satt opp sine tre beste filmer fra 2011. Hva er din toppliste?"
 image: /wp-content/uploads/2012/01/topp3-test11-620x377.jpg
@@ -11,15 +10,13 @@ permalink: /2012/01/31/filmbloggens-topp-5-beste-filmer-i-2011/
 categories:
   - Action
   - Drama
-  - Eventyr
   - Komedie
+  - Thriller
+  - Eventyr
   - Romantisk
   - Sport
-  - Thriller
-
 ---
-**Filmbloggens skribenter har satt opp sine tre beste filmer fra 2011. Hva er din toppliste?**<!--more-->
-
+**Filmbloggens skribenter har satt opp sine tre beste filmer fra 2011. Hva er din toppliste?**
 
 <img class="alignnone size-large wp-image-2144" src="/wp-content/uploads/2012/01/topp3-test11-620x377.jpg" alt="" width="620" height="377" />
 **Hans-Kristian’s topp 5 (trykk link for anmeldelse):**

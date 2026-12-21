@@ -1,5 +1,4 @@
 ---
-id: 9162
 title: Enda en klisjéfylt skrekkfilm
 description: "The House at the End of the Street er en typisk og generisk skrekkfilm som ikke er verdt å se."
 image: /wp-content/uploads/2013/01/house-at-the-end-of-the-street-620x257.jpg
@@ -15,19 +14,18 @@ tags:
   - The House at the End of the Street
 rating: 2
 movie: "The House at the End of the Street"
-
 ---
-**The House at the End of the Street er en typisk og generisk skrekkfilm som ikke er verdt å se. **
+**The House at the End of the Street er en typisk og generisk skrekkfilm som ikke er verdt å se.**
 
-**Originaltittel: **The House at the End of the Street**
-Sjanger:** Skrekk**
-Regi:** Mark Tonderai**
-Manus:** David Loucka**
-Skuespillere:** Jennifer Lawrence, Max Thieriot, Elisabeth Shue, Gil Bellows…
+**Originaltittel:** The House at the End of the Street  
+**Sjanger:** Skrekk  
+**Regi:** Mark Tonderai  
+**Manus:** David Loucka  
+**Skuespillere:** Jennifer Lawrence, Max Thieriot, Elisabeth Shue, Gil Bellows…
 
 <img class="alignnone size-large wp-image-9164" src="/wp-content/uploads/2013/01/house-at-the-end-of-the-street-620x257.jpg" alt="" width="620" height="257" />
 
-Jeg liker å holde ingressene litt vag og mystisk i de fleste anmeldelsene mine, men i dette tilfellet ville jeg bare konstantere hva jeg synes om filmen.  Vi blir med på en generisk, konvensjonell og rett ut dårlig film som ser ut til å ville ta sjanser, men ender bare opp med å falle i fra hverandre.
+Jeg liker å holde ingressene litt vag og mystisk i de fleste anmeldelsene mine, men i dette tilfellet ville jeg bare konstantere hva jeg synes om filmen.  Vi blir med på en generisk, konvensjonell og rett ut dårlig film som ser ut til å ville ta sjanser, men ender bare opp med å falle i fra hverandre.
 
 **Historien er nesten ikke verdt å nevne.** Ei ung jente dreper sine foreldre på brutalt vis, og fire år senere møter vi Jennifer Lawrence og moren som flytter inn i nabohuset til morder-jenta. De kommer med noen klisjéfylte kommentarer om husets historie på så monotont vis at jeg nesten mistet litt av sansen jeg har fått for Jennifer Lawrence i det siste.
 
@@ -39,6 +37,4 @@ Filmen fokuserer heller på å (prøve) å skremme oss med forskjellige sjokkeff
 
 **Filmen er langtekkelig, uinteressant og verst av alt for en skrekkfilm, ikke skummel i det hele tatt. Det eneste som kan sies er at Jennifer Lawrence har én eller to gode scener i filmen, men ellers sliter hun med et veldig dårlig manus som ikke spiller på de få styrkene hun faktisk har som skuespillerinne. Styr unna!**
 
-{% include youtube.html id="3Xd2ceHDd-g" %}
-
-
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «The House at the End of the Street» på YouTube](https://www.youtube.com/results?search_query=The+House+at+the+End+of+the+Street+trailer)._

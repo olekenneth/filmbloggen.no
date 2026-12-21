@@ -1,11 +1,10 @@
 ---
-id: 3139
 title: Tåpelig og typisk fremstilling av nyttårsfeiring
 description: "Det er ikke mangel på gode skuespillere – Robert De Niro, Michelle Pfeiffer og Halle Berry er med – men det er mangel på alt annet. Spar dine øyne denne…"
 image: /wp-content/uploads/2012/04/New-Years-Eve-bilde-2-620x348.jpg
 thumb: /assets/thumbs/2012-05-01-tapelig-og-typisk-fremstilt-nyttarsfeiring.jpg
 date: 2012-05-01T18:10:23+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/05/01/tapelig-og-typisk-fremstilt-nyttarsfeiring/
 categories:
@@ -24,19 +23,17 @@ tags:
   - Michelle Pfeiffer
   - Robert De Niro
   - Sarah Jessica Parker
-  - Sofía Vergara
+  - 'Sofía Vergara'
   - Zac Efron
 rating: 3
-
 ---
 **Det er ikke mangel på gode skuespillere – Robert De Niro, Michelle Pfeiffer og Halle Berry er med – men det er mangel på alt annet. Spar dine øyne denne fornærmelsen av en film.**
-**<!--more-->**
 
-**Originaltittel:** New Year’s Eve
-**Kategori:** Romantisk komedie
-**Regi:** Garry Marshall
-**Skuespillere:** Michelle Pfeiffer, Zac Efron, Robert De Niro, Halle Berry, Alyssa Milano, Jessica Biel, Katherine Heigl, Jon Bon Jovi, Sofía Vergara, Ashton Kutcher, Lea Michele, Sarah Jessica Parker, Hilary Swank.
-**Spilletid**: 1 time og 58 minutter
+**Originaltittel:** New Year’s Eve  
+**Sjanger:** Romantisk komedie  
+**Regi:** Garry Marshall  
+**Skuespillere:** Michelle Pfeiffer, Zac Efron, Robert De Niro, Halle Berry, Alyssa Milano, Jessica Biel, Katherine Heigl, Jon Bon Jovi, Sofía Vergara, Ashton Kutcher, Lea Michele, Sarah Jessica Parker, Hilary Swank.  
+**Spilletid:** 1 time og 58 minutter
 
 <img class="alignnone size-large wp-image-3209" src="/wp-content/uploads/2012/04/New-Years-Eve-bilde-2-620x348.jpg" alt="" width="620" height="348" />
 

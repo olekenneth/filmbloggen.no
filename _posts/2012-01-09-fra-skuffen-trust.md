@@ -1,5 +1,4 @@
 ---
-id: 1765
 title: 'Fra skuffen: Trust'
 description: "Etter en lang periode med eksamener og juleferie skal vi nå starte opp her på Filmbloggen igjen og vi skal igjen klare å publisere 1-2 artikler om dagen…"
 image: /wp-content/uploads/2012/01/Trust-620x413.jpg
@@ -25,15 +24,15 @@ tags:
   - Viola Davis
 rating: 8
 movie: "Trust"
-
 ---
-Etter en lang periode med eksamener og juleferie skal vi nå starte opp her på Filmbloggen igjen og vi skal igjen klare å publisere 1-2 artikler om dagen. Så nå er det bare å kikke innom hver dag! Den første «Fra skuffen» i 2012 er Trust med Clive Owen, Cathrine Keener og Liane Liberato.<!--more-->
+Etter en lang periode med eksamener og juleferie skal vi nå starte opp her på Filmbloggen igjen og vi skal igjen klare å publisere 1-2 artikler om dagen. Så nå er det bare å kikke innom hver dag! Den første «Fra skuffen» i 2012 er Trust med Clive Owen, Cathrine Keener og Liane Liberato.
 
-**Originaltittel:** Trust**
-**Kategori:** **Drama / Thriller**
-**Spilletid:** **1 time og 47 minutter**
-**Regissør: ****David Schwimmer**
-**Med:** **Clive Owen, Catherine Keener, Noah Emmerich, Viola Davis, Liana Liberato, Jason Clarke, Gordon Michaels, Brandon Molale, Chris Henry Coffey, Noah Crawford og Nicole Forester
+**Originaltittel:** Trust  
+**Sjanger:** Drama / Thriller  
+**Regi:** David Schwimmer  
+**Skuespillere:** Clive Owen, Catherine Keener, Noah Emmerich, Viola Davis, Liana Liberato, Jason Clarke, Gordon Michaels, Brandon Molale, Chris Henry Coffey, Noah Crawford og Nicole Forester  
+**Spilletid:** 1 time og 47 minutter
+
 <img class="alignnone size-large wp-image-1767" src="/wp-content/uploads/2012/01/Trust-620x413.jpg" alt="" width="620" height="413" />
 David Schwimmers første store test som regissør fikk han i 2010 med Trust. Og for en fantastisk jobb han har gjort. Trust handler om en vanlig mellomklassefamilie som får livet snudd opp ned etter at deres fjortenårige datter Annie starter kontakt med en gutt ved navn «Charlie» på nettet. Gutten viser seg å være en mann i 40-årene som lurer seg til seksuell omgang med Annie. Eller for å si det på en annen måte: mer eller mindre voldtar.
 

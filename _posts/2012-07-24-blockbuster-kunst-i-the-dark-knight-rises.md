@@ -1,5 +1,4 @@
 ---
-id: 5337
 title: Blockbuster-kunst i The Dark Knight Rises
 description: "The Dark Knight Rises er den tredje og siste Batman-filmen fra Christopher Nolan. Det kan også diskuteres om det er den beste i mannens filmografi, men om…"
 image: /wp-content/uploads/2012/07/16-620x310.jpg
@@ -9,14 +8,14 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/07/24/blockbuster-kunst-i-the-dark-knight-rises/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Drama
   - Eventyr
 tags:
   - Anne Hathaway
   - Bane
-  - batman
+  - Batman
   - Catwoman
   - Christian Bale
   - Christopher Nolan
@@ -29,15 +28,13 @@ tags:
   - Tom Hardy
 rating: 10
 movie: "The Dark Knight Rises"
-
 ---
 **The Dark Knight Rises er den tredje og siste Batman-filmen fra Christopher Nolan. Det kan også diskuteres om det er den beste i mannens filmografi, men om den er det eller ei, er dette ordentlig Blockbuster-kunst.**
-<!--more-->
 
-**Originaltittel:** The Dark Knight Rises
-**Sjanger:** Action / Drama / Eventyr
-**Regi:** Christopher Nolan
-**Manus:** Christopher Nolan / Jonathan Nolan
+**Originaltittel:** The Dark Knight Rises  
+**Sjanger:** Action / Drama / Eventyr  
+**Regi:** Christopher Nolan  
+**Manus:** Christopher Nolan / Jonathan Nolan  
 **Skuespillere:** Christian Bale, Michael Caine, Gary Oldman, Tom Hardy, Anne Hathaway, Joseph Gordon-Levitt, Marion Cotillard, Morgan Freeman
 
 <img class="alignnone size-large wp-image-5339" src="/wp-content/uploads/2012/07/16-620x310.jpg" alt="" width="620" height="310" />
@@ -54,6 +51,5 @@ Den uttalelsen betyr kanskje enda mer når jeg sier at Inceptions siste akt ble 
 The Dark Knight Rises er også den Nolan-filmen hvor karakterene utpreger seg mest. Noe som er en stor uttalelse når vi ser tilbake på The Dark Knight og Memento. Det var kanskje en av de mest diskuterte aspektene jeg hørte når de første trailerene for The Dark Knight Rises kom; Kan virkelig Tom Hardy overgå Heath Ledger i skurke-rollen? Det er vanskelig å si rent skuespillerteknisk, siden Tom Hardys ansikt er tildekt og stemmen manipulert, men dramaturgisk fungerte Bane enda bedre enn The Joker. Han var ikke bare et verbalt trusselbilde, som The Joker i stor grad var, for det Bane truet med, det ble gjort.
 
 **Dette er definitivt årets sommerfilm, og det kommer fra en som absolutt ikke trodde det på forhånd (Alien-fan). Den er intens på det audiovisuelle, hvor lydsporet til Hans Zimmer virkelig skinner, og det dramaturgiske er mesterlig utført og sementerer Nolan som en av nåtidens sterkeste blockbuster-regissører.**
-
 
 {% include youtube.html id="GokKUqLcvD8" %}

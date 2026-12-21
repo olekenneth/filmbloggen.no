@@ -1,22 +1,19 @@
 ---
-id: 4283
 title: 'Topp 10: Dårlig skuespill'
 description: "Her er nok en topp ti liste, denne omhandler dårlige skuespillerprestasjoner – hva som gikk galt i produksjonen og hvordan skuespillet endte opp med å bli…"
 image: /wp-content/uploads/2012/06/2011_ghost_rider_spirit_of_vengeance_001-620x409.jpg
 thumb: /assets/thumbs/2012-07-02-topp-10-darlig-skuespill.jpg
 date: 2012-07-02T19:04:11+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/07/02/topp-10-darlig-skuespill/
 categories:
-  - Artikler
   - Topp 10
-
+  - Artikler
 ---
-**Her er nok en topp ti liste, denne omhandler dårlige skuespillerprestasjoner – hva som gikk galt i produksjonen og hvordan skuespillet endte opp med å bli legendarisk dårlig. <!--more-->**
+**Her er nok en topp ti liste, denne omhandler dårlige skuespillerprestasjoner – hva som gikk galt i produksjonen og hvordan skuespillet endte opp med å bli legendarisk dårlig.**
 
 **10. Nicholas Cage i Ghost rider: Spirit of Vengeance
-**
 
 <img class="alignnone size-large wp-image-4562" src="/wp-content/uploads/2012/06/2011_ghost_rider_spirit_of_vengeance_001-620x409.jpg" alt="" width="620" height="409" />
 Mannen er jo kjent for vanvittig rævva skuespill. I Ghost Rider: Spirit of Vengeance setter han ny rekord. Det er så usannsynlig rævva tvers igjennom at det er smertefullt å se på. Filmen er oppfølgeren til Ghost Rider og handler om en mann som gjorde en avtale med djevelen om å fjerne kreften til faren. Eneren kan man til en viss grad klare å se uten å spy, men toeren er det ikke mulig. Det er dårlig skuespill, roller og manus.
@@ -50,7 +47,6 @@ Rob Schneider i Deuce Bigalow: Male gigolo var bare rett og slett elendig. Alle 
 **5. Rosie Huntington-Whiteley i Transformers: Dark of the moon**
 
 **<img class="alignnone size-large wp-image-4459" src="/wp-content/uploads/2012/06/tf3_6-620x387.jpg" alt="" width="620" height="387" />
-**
 
 Transformers-filmene har jeg delte meninger om; det er bra underholdning i form av strålende effekter, men at det alene skal være solid nok grunn til å gi den ros – det klarer jeg ikke å forstå. Utvikling av en sammenhengende historie burde være topp-prioritet – det er det ikke i Transformers 1, 2 og 3. De hiver så mange «twists» inn i filmen – akkurat som om det gjør den noe bedre – til slutt bryr man seg ikke om historien, man fokuserer heller på de imponerende effektene.
 
@@ -82,9 +78,10 @@ Den har dannet et stor fanskare i USA kun fordi den er så ubeskrivelig dårlig.
 
 **1. Taylor Lautner i Abduction**
 
-<img class="alignnone size-large wp-image-4327" src="/wp-content/uploads/2012/06/2011_abduction_001-620x412.jpg" alt="" width="620" height="412" /><br /> Abduction har bare ikke et horribelt manus, skuespillere og en dialog man får vondt i hodet av. Det er ikke en gang gode effekter i actionscenene. Taylor Lautner har gjort seg et navn via Twilight-filmene og har blitt en populær mann blant jentene etter sin rolle der. Men jeg bryr meg ikke om du har verdens største forelskelse på denne gutten. Du kan ikke synes at verken han eller hans motskuespillerinne Lily Collins spiller bra i denne forferdelige actionfilmen.
+<img class="alignnone size-large wp-image-4327" src="/wp-content/uploads/2012/06/2011_abduction_001-620x412.jpg" alt="" width="620" height="412" />  
+Abduction har bare ikke et horribelt manus, skuespillere og en dialog man får vondt i hodet av. Det er ikke en gang gode effekter i actionscenene. Taylor Lautner har gjort seg et navn via Twilight-filmene og har blitt en populær mann blant jentene etter sin rolle der. Men jeg bryr meg ikke om du har verdens største forelskelse på denne gutten. Du kan ikke synes at verken han eller hans motskuespillerinne Lily Collins spiller bra i denne forferdelige actionfilmen.
 
-I Abduction spiller Taylor Lautner en ung mann som ved et uhell snubler over ett bilde av seg selv på en nettside over savnede personer. Etter å ha oppdaget at hans foreldre ikke er hans biologiske og med viten om at livet hans er en løgn og i tillegg er nøye planlagt for å skjule mystiske hemmeligheter. Hans falske foreldre blir drept, og så starter jakten på å finne sannheten. Døden over foreldrene som har vært der for han hele livet kommer han over rimelig raskt og han har tre følelser i filmen: sinna, lei seg og glad.
+I Abduction spiller Taylor Lautner en ung mann som ved et uhell snubler over ett bilde av seg selv på en nettside over savnede personer. Etter å ha oppdaget at hans foreldre ikke er hans biologiske og med viten om at livet hans er en løgn og i tillegg er nøye planlagt for å skjule mystiske hemmeligheter. Hans falske foreldre blir drept, og så starter jakten på å finne sannheten. Døden over foreldrene som har vært der for han hele livet kommer han over rimelig raskt og han har tre følelser i filmen: sinna, lei seg og glad.
 
 Dama hans Karen (Lily Collings) er om mulig enda mer utroverdig. Hun syter og klager gjennom hele turen, og ser ikke ut til å bry seg nevneverdig om at foreldrene til Nathan ble drept foran øynene hans, for hun har jo store problemer selv, for hun er kald, våt og bustete på håret.
 

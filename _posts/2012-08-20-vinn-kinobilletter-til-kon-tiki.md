@@ -1,5 +1,4 @@
 ---
-id: 6434
 title: Vinn kinobilletter til Kon-Tiki
 description: "Har du lyst til å se Norsk films nye storsatsing? Vinn billetter her."
 image: /wp-content/uploads/2012/08/kontiki-620x413.jpg
@@ -11,13 +10,11 @@ permalink: /2012/08/20/vinn-kinobilletter-til-kon-tiki/
 categories:
   - Konkurranser
 tags:
-  - joachim rønning
-  - kon-tiki
-  - konkurranse
-
+  - Joachim Rønning
+  - Kon-tiki
+  - Konkurranse
 ---
-**Har du lyst til å se Norsk films nye storsatsing? Vinn billetter her.**<!--more-->
-
+**Har du lyst til å se Norsk films nye storsatsing? Vinn billetter her.**
 
 <img class="alignnone size-large wp-image-6435" src="/wp-content/uploads/2012/08/kontiki-620x413.jpg" alt="" width="620" height="413" />
 **_Foto: Nordisk Film_**
@@ -41,4 +38,4 @@ Kon-Tiki har premiere i norske kinosaler 24. august. Vi her i Filmbloggen har fi
 
 Husk å inkludere navn, adresse og postnummer. Lykke til!
 
-Følg oss på [Facebook](//www.facebook.com/Filmbloggen) og [twitter](//www.twitter.com/Filmbloggen).
+Følg oss på [Facebook](//www.facebook.com/Filmbloggen) og [twitter](//www.twitter.com/Filmbloggen).

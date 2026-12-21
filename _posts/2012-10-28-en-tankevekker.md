@@ -1,5 +1,4 @@
 ---
-id: 7795
 title: En tankevekker
 description: "Filmen baserer seg på tiltaket den norske regjeringen gjorde i 2009: å gi enslige asylsøkende barn midlertidig oppholdstillatelse. Men de må returneres…"
 image: /wp-content/uploads/2012/10/goli-de-andre-e1350986811532-620x348.jpg
@@ -12,13 +11,12 @@ categories:
   - Anmeldelser
   - Annet
 rating: 9
-
 ---
-**Filmen baserer seg på tiltaket den norske regjeringen gjorde i 2009: å gi enslige asylsøkende barn midlertidig oppholdstillatelse. Men de må returneres til hjemlandet når de fyller 18 år. <!--more-->**
+**Filmen baserer seg på tiltaket den norske regjeringen gjorde i 2009: å gi enslige asylsøkende barn midlertidig oppholdstillatelse. Men de må returneres til hjemlandet når de fyller 18 år.**
 
-<img class="aligncenter size-large wp-image-7797" src="/wp-content/uploads/2012/10/goli-de-andre-e1350986811532-620x348.jpg" alt="" width="620" height="348" /></a><a href="//filmbloggen.net/2012/10/28/en-tankevekker/goli-de-andre-e1350986811532/" rel="attachment wp-att-7797"><br /> 
+<img class="aligncenter size-large wp-image-7797" src="/wp-content/uploads/2012/10/goli-de-andre-e1350986811532-620x348.jpg" alt="" width="620" height="348" /></a><a href="//filmbloggen.net/2012/10/28/en-tankevekker/goli-de-andre-e1350986811532/" rel="attachment wp-att-7797">  
 
-**Vi møter Goli, Hassan, Husein og Kahlid og får kjenne på deres opplevelser når de nærmer seg 18 år, og må sendes hjem til et land der det fortsatt er krig og uro. **Følelsen man sitter igjen med etter å ha sett denne filmen, er blandet. Og alle har nok en ulik oppfatning av filmen. Men det den i hovedsak gjør er å ta oss inn i en verden , som egentlig er vår egen, men som samtidig er ganske annerledes fra de fleste sin hverdag. For å bruke regissøren egne ord, så skal denne filmen gjøre at man får ansikt på personene som ellers blir omtalt som grupper. At man kjenner til enkelthistorier, slik at når man hører om innvandrere som bor på mottak og som blir sendt tilbake til sitt hjemland, så vil man tenke på Goli, Hassan, Husein og Kahlid.
+**Vi møter Goli, Hassan, Husein og Kahlid og får kjenne på deres opplevelser når de nærmer seg 18 år, og må sendes hjem til et land der det fortsatt er krig og uro.** Følelsen man sitter igjen med etter å ha sett denne filmen, er blandet. Og alle har nok en ulik oppfatning av filmen. Men det den i hovedsak gjør er å ta oss inn i en verden , som egentlig er vår egen, men som samtidig er ganske annerledes fra de fleste sin hverdag. For å bruke regissøren egne ord, så skal denne filmen gjøre at man får ansikt på personene som ellers blir omtalt som grupper. At man kjenner til enkelthistorier, slik at når man hører om innvandrere som bor på mottak og som blir sendt tilbake til sitt hjemland, så vil man tenke på Goli, Hassan, Husein og Kahlid.
 
 **Denne filmen hjalp meg med å få et annet bilde av denne saken enn hva jeg kjenner til fra mediene.** Den er en øyeåpner og setter en relevant og viktig sak på dagsorden. Margreth Olin forteller at dette ikke er en film for å åpne landegrensene, men en film som skal gjøre folk bevisste på saken og se den fra et annet perspektiv enn vårt eget.
 

@@ -1,5 +1,4 @@
 ---
-id: 5139
 title: Gangster Squad kan bli utsatt etter skyteepisoden i Colorado
 description: "Det er umulig å overse den grusomme skyteepisoden som tok plass under midnattspremieren av The Dark Knight Rises tidligere denne uken. Til tross for det…"
 image: /wp-content/uploads/2012/07/Gangster-Squad-1-620x390.jpg
@@ -9,14 +8,13 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/07/22/gangster-squad-kan-bli-utsatt-etter-skyteepisoden-i-colorado/
 categories:
-  - Artikler
   - Nyheter
+  - Artikler
 tags:
   - Gangster Squad
   - The Dark Knight Rises
-
 ---
-**Det er umulig å overse den grusomme skyteepisoden som tok plass under midnattspremieren av The Dark Knight Rises tidligere denne uken. Til tross for det ville jeg ikke kommentere saken her på Filmbloggen før vi visste noe mer om den, og hva motivet til mannen egentlig var.<!--more-->**
+**Det er umulig å overse den grusomme skyteepisoden som tok plass under midnattspremieren av The Dark Knight Rises tidligere denne uken. Til tross for det ville jeg ikke kommentere saken her på Filmbloggen før vi visste noe mer om den, og hva motivet til mannen egentlig var.**
 
 <img class="alignnone size-large wp-image-5143" src="/wp-content/uploads/2012/07/Gangster-Squad-1-620x390.jpg" alt="" width="620" height="390" />
 

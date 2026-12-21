@@ -1,5 +1,4 @@
 ---
-id: 10459
 title: Refleksjonsonani i Only God Forgives
 description: "Nicolas Winding Refn og Ryan Gosling er tilbake ilag for å ta oss med på en reise til Bangkoks neonbelyste gater. Fungerer det, eller onanerer Refn til…"
 image: /wp-content/uploads/2013/06/Only-God-Forgives1.jpg
@@ -24,15 +23,12 @@ tags:
   - Vithaya Pansringarm
 rating: 7
 movie: "Only God Forgives"
-
 ---
 **Nicolas Winding Refn og Ryan Gosling er tilbake ilag for å ta oss med på en reise til Bangkoks neonbelyste gater. Fungerer det, eller onanerer Refn til sin egen regissørrefleksjon?**
 
-<!--more-->
-
-**Originaltittel:** Only God Forgives
-**Sjanger:** Drama, Thriller
-**Regissør:** Nicolas Winding Refn
+**Originaltittel:** Only God Forgives  
+**Sjanger:** Drama, Thriller  
+**Regi:** Nicolas Winding Refn  
 **Skuespillere:** Ryan Gosling, Kristin Scott Thomas, Tom Burke, Vithaya Pansringarm
 
 [<img class="alignnone size-full wp-image-10461" alt="Only God Forgives" src="/wp-content/uploads/2013/06/Only-God-Forgives1.jpg" width="1080" height="720" />](/wp-content/uploads/2013/06/Only-God-Forgives1.jpg)

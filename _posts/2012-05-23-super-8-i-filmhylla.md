@@ -1,5 +1,4 @@
 ---
-id: 3295
 title: Super 8 i filmhylla
 description: "«Filmhylla mi» hjemme er ei hylle hvor bare gode filmer får plass og Super 8 sjarmerte seg lett inn blant helgefilmene som jeg gjerne ser om og om igjen…"
 image: /wp-content/uploads/2012/05/super-8-620x413.jpg
@@ -10,8 +9,8 @@ layout: post
 permalink: /2012/05/23/super-8-i-filmhylla/
 categories:
   - Anmeldelser
-  - Artikler
   - Eventyr
+  - Artikler
 tags:
   - David Gallagher
   - Elle Fanning
@@ -19,7 +18,7 @@ tags:
   - J. J. Abrams
   - Joel Courtney
   - Kyle Chandler
-  - monster
+  - Monster
   - Riley Griffiths
   - Ron Eldard
   - Ryan Lee
@@ -28,14 +27,13 @@ tags:
   - Zach Mills
 rating: 10
 movie: "Super 8"
-
 ---
-**«Filmhylla mi» hjemme er ei hylle hvor bare gode filmer får plass og Super 8 sjarmerte seg lett inn blant helgefilmene som jeg gjerne ser om og om igjen, fordi det er en god blanding av et godt stykke arbeid av unge skuespillere og et monstermysterium.<!--more-->**
+**«Filmhylla mi» hjemme er ei hylle hvor bare gode filmer får plass og Super 8 sjarmerte seg lett inn blant helgefilmene som jeg gjerne ser om og om igjen, fordi det er en god blanding av et godt stykke arbeid av unge skuespillere og et monstermysterium.**
 
-**Originaltittel:** Super 8
-**Kategori:** Sci-Fi, mysterie
-**Regi:** J. J. Abrams
-**Skuespillere:** Joel Courtney, Kyle Chandler, Elle Fanning, Ron Eldard, Ryan Lee, Zach Mills, Riley Griffiths, Gabriel Basso, David Gallagher.
+**Originaltittel:** Super 8  
+**Sjanger:** Sci-Fi, mysterie  
+**Regi:** J. J. Abrams  
+**Skuespillere:** Joel Courtney, Kyle Chandler, Elle Fanning, Ron Eldard, Ryan Lee, Zach Mills, Riley Griffiths, Gabriel Basso, David Gallagher.  
 **Spilletid:** 1 time og 52 minutter
 
 <img class="alignnone size-large wp-image-3684" src="/wp-content/uploads/2012/05/super-8-620x413.jpg" alt="" width="620" height="413" />

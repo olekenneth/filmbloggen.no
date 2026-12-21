@@ -1,5 +1,4 @@
 ---
-id: 240
 title: Mekanikern
 description: "Jason Statham som en harding som skal drepe alle (nok en gang). The Mechanic har premiere fredag!"
 image: /wp-content/uploads/2011/04/the-mechanic-1024x682.jpg
@@ -18,15 +17,15 @@ tags:
   - Jeff Chase
   - Mini Anden
   - Tony Goldwyn
-
 ---
 **Jason Statham som en harding som skal drepe alle (nok en gang). The Mechanic har premiere fredag!**
 [<img class="alignnone size-large wp-image-244" title="the mechanic" src="/wp-content/uploads/2011/04/the-mechanic-1024x682.jpg" alt="" width="620" height="412" />](/wp-content/uploads/2011/04/the-mechanic.jpg)
-**Originaltittel:** The Mechanic****
-Kategori:**** Action**
-**Spilletid:**** 1 time og 33 minutter**
-**Regissør:**** Simon West**
-Med:** Jason Statham, Ben Foster, Tony Goldwyn, Donald Sutherland, Jeff Chase, Mini Anden****
+
+**Originaltittel:** The Mechanic  
+**Sjanger:** Action  
+**Regi:** Simon West  
+**Skuespillere:** Jason Statham, Ben Foster, Tony Goldwyn, Donald Sutherland, Jeff Chase, Mini Anden  
+**Spilletid:** 1 time og 33 minutter
 
 Jason Statham spiller Arthur Bishop, en leiemorder uten samvittighet, uten venner og uten kjæreste. Det nærmeste han har er en avtale han har med ei jente som han betaler for å ha sex med han (blir ikke gjort 100% klart at hun er prostituert). Dette er en typisk Statham actionfilm som du kommer til å like om du likte Transporter-filmene og Crank-filmene.
 

@@ -1,5 +1,4 @@
 ---
-id: 1941
 title: Galgenhumor og kreft
 description: "En fantastisk kompiskomedie med god karakterutvikling og du ler til du detter ut av skolen."
 image: /wp-content/uploads/2012/01/50.50-620x412.jpg
@@ -29,15 +28,15 @@ tags:
   - Will Reiser
 rating: 9
 movie: "50 / 50"
-
 ---
-****En fantastisk kompiskomedie med god karakterutvikling og du ler til du detter ut av skolen.<!--more-->****
+En fantastisk kompiskomedie med god karakterutvikling og du ler til du detter ut av skolen.
 
-**Originaltittel:** 50 / 50****
-Kategori:**** Drama / Komedie**
-**Spilletid:**** 1 time og 40 minutter**
-**Regissør:**** Jonathan Levine
-**Med:** Joseph Gordon-Levitt, Seth Rogen, Anna Kendrick, Bryce Dallas Howard, Anjelica Huston, Julia Benson, Marie Avgeropoulos.
+**Originaltittel:** 50 / 50  
+**Sjanger:** Drama / Komedie  
+**Regi:** Jonathan Levine  
+**Skuespillere:** Joseph Gordon-Levitt, Seth Rogen, Anna Kendrick, Bryce Dallas Howard, Anjelica Huston, Julia Benson, Marie Avgeropoulos.  
+**Spilletid:** 1 time og 40 minutter
+
 <img class="alignnone size-large wp-image-1942" src="/wp-content/uploads/2012/01/50.50-620x412.jpg" alt="" width="620" height="412" />
 27 år gamle Adam Schwartz (Joseph Gordon-Levitt) har et fint og enkelt liv. Han er ung og frisk, har en nydelig kjæreste, Rachel (Bryce Dallas Howard) og jobber sammen med sin sin håpløse og flåsete venn Kyle (Seth Rogen). Når Adam får konstatert at han har en sjelden type kreft, har han absolutt ingen peiling på hvordan han skal takle det. 50 / 50 er inspirert av filmens manusforfatter, Will Reisers egne livserfaringer gir den et nært og triverdig innblikk i hvordan en lever med, og takler det å bli diagnosert med kreft som en ung mann.
 

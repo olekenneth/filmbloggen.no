@@ -1,5 +1,4 @@
 ---
-id: 1168
 title: Paranormal Activity 3
 description: "Advarsel: Dette er ikke en film for lettskremte sjeler. Se trailer her."
 image: /wp-content/uploads/2011/09/xigatlb2-620x348.jpg
@@ -10,10 +9,8 @@ layout: post
 permalink: /2011/09/29/paranormal-activity-3/
 categories:
   - Trailere
-
 ---
-**Advarsel: Dette er ikke en film for lettskremte sjeler. Se trailer her.<!--more-->
-
+**Advarsel: Dette er ikke en film for lettskremte sjeler. Se trailer her.
 
 <img class="alignnone size-large wp-image-1203" src="/wp-content/uploads/2011/09/xigatlb2-620x348.jpg" alt="" width="620" height="348" />
 ** Personlig er jeg ikke glad i å se på skrekkfilmer, fordi vanligvis er de kjedelige og forutsigbare, eller så er de latterlig dårlige. “Skvettefilmer” er jeg derimot mer fan av. Og den typen filming som blei kjent etter “cloverfield”. Det pirrer nysgjerrigheten og gjør at jeg får lyst til å se den.

@@ -1,5 +1,4 @@
 ---
-id: 1135
 title: 'Film for Faen: Bridesmaids'
 description: "Bridesmaids er årets morsomste jentefilm! Historien baserer seg på Annie, som er forlover, og gjør alt feil. Hun er en typisk singel jente som har møtt…"
 image: /wp-content/uploads/2011/09/cbygimx11-620x411.jpg
@@ -22,20 +21,20 @@ tags:
   - Wendi McLendon-Covey
 rating: 8
 movie: "Bridesmaids"
-
 ---
-**Bridesmaids**** er årets morsomste jentefilm! Historien baserer seg på Annie, som er forlover, og gjør alt feil. Hun er en typisk singel jente som har møtt alt for mange feil menn, slik at hun ikke kjenner igjen en bra mann når hun ser han. Se hvordan tyll og blonder forvandles til en rivalisering for å vinne brudens hjerte.**
+**Bridesmaids er årets morsomste jentefilm! Historien baserer seg på Annie, som er forlover, og gjør alt feil. Hun er en typisk singel jente som har møtt alt for mange feil menn, slik at hun ikke kjenner igjen en bra mann når hun ser han. Se hvordan tyll og blonder forvandles til en rivalisering for å vinne brudens hjerte.**
 
-<!--more-->
-
-**Originaltittel:** Bridesmaids
+**Originaltittel:** Bridesmaids  
 **Sjanger:** Komedie
-**Lengde:** 2t 5 min
-**Regi:** Paul Feig
-**Manus:** Annie Mumolo og Kristen Wiig
-**Med:** Kristen Wiig, Rose Byrne, Jon Hamm, Maya Rudolph, Ellie Kemper, Melissa McCarthy, Wendi McLendon-Covey, Michael Hitchcock og Annie Mumolo. ­­­
 
-<img class="alignnone size-large wp-image-1143" src="/wp-content/uploads/2011/09/cbygimx11-620x411.jpg" alt="" width="620" height="411" /><br /> Denne filmen er den morsomste jentefilmen jeg noen gang har sett! Historien handler om Annie som blir utnevnt til forloveren til sin bestevenninne, Lillian, som hun har kjent siden hun var barn. På forlovelsesfesten møter Annie Lillians brudepiker, og det er spesielt én Annie legger merke til, nemlig Helen. Helen er alt hun ikke er; flink til å organisere, har originale ideer, er rik, pen og populær. De blir fort erkefiender og rivaler.
+**Lengde:** 2t 5 min
+
+**Regi:** Paul Feig  
+**Manus:** Annie Mumolo og Kristen Wiig  
+**Skuespillere:** Kristen Wiig, Rose Byrne, Jon Hamm, Maya Rudolph, Ellie Kemper, Melissa McCarthy, Wendi McLendon-Covey, Michael Hitchcock og Annie Mumolo. ­­­
+
+<img class="alignnone size-large wp-image-1143" src="/wp-content/uploads/2011/09/cbygimx11-620x411.jpg" alt="" width="620" height="411" />  
+Denne filmen er den morsomste jentefilmen jeg noen gang har sett! Historien handler om Annie som blir utnevnt til forloveren til sin bestevenninne, Lillian, som hun har kjent siden hun var barn. På forlovelsesfesten møter Annie Lillians brudepiker, og det er spesielt én Annie legger merke til, nemlig Helen. Helen er alt hun ikke er; flink til å organisere, har originale ideer, er rik, pen og populær. De blir fort erkefiender og rivaler.
 
 Annie tar med seg den rødmende bruden og hennes brudepiker til en billig bortgjemt restaurant, for så å ta de med på jakt etter kjoler til brudepikene og seg selv. Da de ankommer brudebutikken slår konkurransen til mellom Annie og Helen, i en kamp om å finne en kjole som alle skal ha – for Annie sin del, en billig og fin. Dessverre opplever alle jentene, bortsett fra Helen som ikke spiste kjøtt på restauranten, en forferdelig matforgiftning, noe som ender i katastrofe blant brudekjoler og silke.
 

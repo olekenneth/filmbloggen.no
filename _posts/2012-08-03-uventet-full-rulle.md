@@ -1,5 +1,4 @@
 ---
-id: 5659
 title: Uventet morsom rulle
 description: "Hvem kunne trodd at «Madagaskar 3: Full rulle i Europa» skulle være morsom, kreativ og veldig underholdende?"
 image: /wp-content/uploads/2012/08/madagaskar-620x340.jpg
@@ -10,30 +9,27 @@ layout: post
 permalink: /2012/08/03/uventet-full-rulle/
 categories:
   - Anmeldelser
-  - Eventyr
   - Komedie
+  - Eventyr
 tags:
   - Ben Stiller
   - Chris Rock
-  - david schwimmer
+  - David Schwimmer
   - Frances McDormand
   - Jada Pinkett Smith
-  - madagaskar
+  - Madagaskar
 rating: 8
 movie: "Madagascar 3: Europe’s Most Wanted"
-
 ---
 **Hvem kunne trodd at «Madagaskar 3: Full rulle i Europa» skulle være morsom, kreativ og veldig underholdende?**
 
-<!--more-->
-
-**Originaltittel:** Madagaskar 3: Europe’s Most Wanted**
-**Sjanger:** **Animasjon / Eventyr / Komedie**
-**Nasjonalitet:** **Amerikansk**
-**Regi:** **Eric Darnell**
-**Manus:** **Eric Darnell og Noah Baumbach**
-**Spilletid:** **1 time og 35 minutter**
-**Skuespillere: ****Ben Stiller, David Schwimmer, Jada Pinkett Smith, Chris Rock, Frances McDormand, Bryan Cranston.
+**Originaltittel:** Madagaskar 3: Europe’s Most Wanted  
+**Sjanger:** Animasjon / Eventyr / Komedie  
+**Regi:** Eric Darnell  
+**Manus:** Eric Darnell og Noah Baumbach  
+**Skuespillere:** Ben Stiller, David Schwimmer, Jada Pinkett Smith, Chris Rock, Frances McDormand, Bryan Cranston.  
+**Spilletid:** 1 time og 35 minutter  
+**Land:** Amerikansk
 
 **<img class="alignnone size-large wp-image-5660" src="/wp-content/uploads/2012/08/madagaskar-620x340.jpg" alt="" width="620" height="340" />
 Foto: UIP**

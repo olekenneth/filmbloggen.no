@@ -1,5 +1,4 @@
 ---
-id: 8929
 title: Bli sjarmert av kilt og whisky
 description: "Med en god dose kilt, whisky og The Proclaimers er denne filmen så skotsk som en kan tenke seg. Vakker natur er også en del av denne jordnære filmen om…"
 image: /wp-content/uploads/2012/12/bojrdpa2-620x413.jpg
@@ -22,16 +21,16 @@ tags:
   - William Ruane
 rating: 9
 movie: "The Angels' Share"
-
 ---
-**Med en god dose kilt, whisky og The Proclaimers er denne filmen så skotsk som en kan tenke seg. Vakker natur er også en del av denne jordnære filmen om livet til ikke akkurat mors beste barn som gjør det beste ut av sin situasjon.<!--more-->**
+**Med en god dose kilt, whisky og The Proclaimers er denne filmen så skotsk som en kan tenke seg. Vakker natur er også en del av denne jordnære filmen om livet til ikke akkurat mors beste barn som gjør det beste ut av sin situasjon.**
 
-**Originaltittel:** The Angels’ Share (2012)
-**Sjanger:** Komedie, drama
-**Regissør:** Ken Loach
-**Manus:** Paul Laverty
-**Skuespillere:** Paul Brannigan, John Henshaw, Gary Maitland, Jasmin Riggins, William Ruane, Roger Allam, Siobhan Reilly
+**Originaltittel:** The Angels’ Share (2012)  
+**Sjanger:** Komedie, drama  
+**Regi:** Ken Loach  
+**Manus:** Paul Laverty  
+**Skuespillere:** Paul Brannigan, John Henshaw, Gary Maitland, Jasmin Riggins, William Ruane, Roger Allam, Siobhan Reilly  
 **Spilletid:** 101 min
+
 <img class="alignnone size-large wp-image-8930" src="/wp-content/uploads/2012/12/bojrdpa2-620x413.jpg" alt="" width="620" height="413" />
 **Foto:** Storytelling Media
 **Skrevet av:** Ragnhildur Ásmundsdóttir
@@ -44,8 +43,6 @@ movie: "The Angels' Share"
 
 **Selv om filmen begynner veldig seriøst har den stort sett en lett tone og jeg føler at det er en gladfilm.** Den er morsom, vakker og har karakterer som en føler sympati for. Landskapet i filmen er helt fantastiske. Jeg kan ikke annet en å ønske å dra til de ulike stedene der filmen tok sted. Det nydelige skotske landskapet kombinert med 500 miles av The Proclaimers var et godt virkemiddel for å sette publikum i en god stemning. Det går ikke an å bli annet enn glad av musikken i The Angels’ Share.
 
-**Alt i alt ble dette en god filmopplevelse. Gode skuespillerprestasjoner og en solid historie. Musikken satte seg på hjernen med en gang og nå kommer jeg nok til å tenke på The Angels’ Share hver gang jeg hører 500 miles. Hvis du vil se en hjertevarmende og koselig film i jula så ta turen på denne skotske perlen.</p>
+**Alt i alt ble dette en god filmopplevelse. Gode skuespillerprestasjoner og en solid historie. Musikken satte seg på hjernen med en gang og nå kommer jeg nok til å tenke på The Angels’ Share hver gang jeg hører 500 miles. Hvis du vil se en hjertevarmende og koselig film i jula så ta turen på denne skotske perlen.
 
 {% include youtube.html id="NcQIvmR21VU" %}
-
- </strong>

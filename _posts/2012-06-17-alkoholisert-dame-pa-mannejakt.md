@@ -1,11 +1,10 @@
 ---
-id: 4034
 title: Alkoholisert dame på mannejakt
 description: "Charlize Theron spiller en voksen dame som oppfører seg som en hormonell fjortis – det alene er underholdende. Men historien er relativt uinteressant, og…"
 image: /wp-content/uploads/2012/06/Young-Adult-bilde-3-620x348.jpg
 thumb: /assets/thumbs/2012-06-17-alkoholisert-dame-pa-mannejakt.jpg
 date: 2012-06-17T13:56:50+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/06/17/alkoholisert-dame-pa-mannejakt/
 categories:
@@ -22,17 +21,13 @@ tags:
   - Richard Bekins
 rating: 7
 movie: "Young Adult"
-
 ---
 **Charlize Theron spiller en voksen dame som oppfører seg som en hormonell fjortis – det alene er underholdende. Men historien er relativt uinteressant, og man kan spå handlingens utfall lenge før det skjer.
-**
 
-**<!--more-->Originaltittel:** Young Adult
-
-
-**Kategori:** Dramakomedie
-**Regi:** Jason Reitman
-**Skuespillere:** Charlize Theron, Patton Oswalt, Patrick Wilson, Elisabeth Reaser, Collette Wolfe, Jill Eikenberry, Richard Bekins.
+**Originaltittel:** Young Adult  
+**Sjanger:** Dramakomedie  
+**Regi:** Jason Reitman  
+**Skuespillere:** Charlize Theron, Patton Oswalt, Patrick Wilson, Elisabeth Reaser, Collette Wolfe, Jill Eikenberry, Richard Bekins.  
 **Spilletid:** 1 time og 34 minutter
 
 <img class="alignnone size-large wp-image-4129" src="/wp-content/uploads/2012/06/Young-Adult-bilde-3-620x348.jpg" alt="" width="620" height="348" />

@@ -1,11 +1,10 @@
 ---
-id: 6780
 title: Forplantningsavtaler og hverdagsproblematikk
 description: "Filmen tar for seg et noe underlig scenario: To venner som vil ha barn sammen. Ærlig fortalt, men den virker til tider meget overfladisk. Skuepillet hever…"
 image: /wp-content/uploads/2012/08/Friends-With-Kids-4-620x349.jpg
 thumb: /assets/thumbs/2012-09-13-forplantningsavtaler-og-hverdagsproblematikk.jpg
 date: 2012-09-13T16:35:25+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/09/13/forplantningsavtaler-og-hverdagsproblematikk/
 categories:
@@ -13,7 +12,7 @@ categories:
   - Romantisk
 tags:
   - Adam Scott
-  - "Chris O'Dowd"
+  - 'Chris O''Dowd'
   - Cotter Smith
   - Edward Burns
   - Jennifer Westfeldt
@@ -25,17 +24,13 @@ tags:
   - Megan Fox
 rating: 5
 movie: "Friends With Kids"
-
 ---
 **Filmen tar for seg et noe underlig scenario: To venner som vil ha barn sammen. Ærlig fortalt, men den virker til tider meget overfladisk. Skuepillet hever filmen til å bli en akseptabel, dog noe forutsigbar film.**
-****
 
-**<!--more-->Originaltittel:** Friends With Kids
-
-
-**Kategori:** Romantisk komedie
-**Regi:** Jennifer Westfeldt
-**Skuespillere:** Adam Scott, Jennifer Westfeldt, Jon Hamm, Kristen Wiig, Maya Rudolph, Chris O’Dowd, Megan Fox, Edward Burns, Lee Bryant, Kelly Bishop, Cotter Smith.
+**Originaltittel:** Friends With Kids  
+**Sjanger:** Romantisk komedie  
+**Regi:** Jennifer Westfeldt  
+**Skuespillere:** Adam Scott, Jennifer Westfeldt, Jon Hamm, Kristen Wiig, Maya Rudolph, Chris O’Dowd, Megan Fox, Edward Burns, Lee Bryant, Kelly Bishop, Cotter Smith.  
 **Spilletid:** 1 time og 47 minutter
 
 <img class="alignnone size-large wp-image-6785" src="/wp-content/uploads/2012/08/Friends-With-Kids-4-620x349.jpg" alt="" width="620" height="349" />
@@ -51,6 +46,5 @@ Filmen portretterer hverdagslivet til velstående mennesker i New York – mye l
 Adam Scott spiller som regel en munnrapp ironiker med smarte replikker, men han viser også at han takler romantiske komedier og den sårbarheten som rollen hans har. Jennifer Westfeldt sjonglerer flere baller i luften ettersom hun både er hovedrolleinnhaver og regissør. Det går fint, dog filmen i seg selv er forholdsvis forutsigbar. Andre skuespillere som er verdt å nevne er: Jon Hamm (Mad Men) og Kristen Wiig (Bridesmaids). De spiller et par, som i begynnelsen var opptatt av ingenting annet en romantikk, senere ser vi dem bare krangle over småting – pga barnet de fikk.
 
 **Dette blir for overfladisk. Skildringen av hverdagen får ikke den dybden filmen sårt trenger. Budskapet er vel også litt forvirrende, er det meningen at alle burde få seg barn med en venn man ikke finner attraktiv? Slutten er fryktelig anti-klimatisk, man vet allerede at de kommer til å bli sammen og når de først forenes slutter filmen brått. Den siste replikken gikk som følgende: Let me f\*\\*\* the s\*\** out of you! Det er vel og greit med romantikk og kjærlighet, men når det kommer på bekostning av historien, da mister seerne interessen. Filmen skiller seg ikke ut fra mengden, den er én eneste stor klisjé.
-**
 
-{% include youtube.html id="y0Ic7l6cpsQ" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «Friends With Kids» på YouTube](https://www.youtube.com/results?search_query=Friends+With+Kids+trailer)._

@@ -1,5 +1,4 @@
 ---
-id: 1440
 title: 'Film For Faen: Et Døgn i New York'
 description: "«Et døgn i New York» med Olsen tvillingene er et typisk eksempel på et forhold mellom tvillingsøstre som er den rake motsetning av hverandre, og hvor…"
 image: /wp-content/uploads/2011/10/337837-6-1270194458258.jpg
@@ -18,23 +17,21 @@ tags:
   - Mary-Kate Olsen
 rating: 2
 movie: "New York Minute"
-
 ---
-**«Et døgn i New York» med Olsen tvillingene er et typisk eksempel på et forhold mellom tvillingsøstre som er den rake motsetning av hverandre, og hvor historien alltid ender godt. <!--more-->**
+**«Et døgn i New York» med Olsen tvillingene er et typisk eksempel på et forhold mellom tvillingsøstre som er den rake motsetning av hverandre, og hvor historien alltid ender godt.**
 
-**
-Originaltittel:** New York Minute
-**Sjanger:** Komedie
-**Lengde:** 87 min
-**Regi:** Dennie Gordon
-**Manus:** Emily Fox, Adam Cooper og Bill Collage
-**Med:** Mary-Kate Olsen, Ashley Olsen, Eugene Levy, Andy Richter, Jared Padalecki og Riley Smith
+**Originaltittel:** New York Minute  
+**Sjanger:** Komedie
 
+**Lengde:** 87 min
 
+**Regi:** Dennie Gordon  
+**Manus:** Emily Fox, Adam Cooper og Bill Collage  
+**Skuespillere:** Mary-Kate Olsen, Ashley Olsen, Eugene Levy, Andy Richter, Jared Padalecki og Riley Smith
 
-<img class="size-full wp-image-1441 alignnone" style="border-style: initial;border-color: initial" src="/wp-content/uploads/2011/10/337837-6-1270194458258.jpg" alt="" width="500" height="333" />
+<img class="size-full wp-image-1441 alignnone" src="/wp-content/uploads/2011/10/337837-6-1270194458258.jpg" alt="" width="500" height="333" />
 
-<span class="Apple-style-span" style="font-size: 26px;font-weight: bold">Olsen tvillingene gjør det igjen!</span>
+Olsen tvillingene gjør det igjen!
 
 Skoleflinke Jane Ryan reiser til New York for å konkurrere om et universitetsstipend. Hennes opprørske tvillingsøster Roxy Ryan er også på vei til byen, for å snike seg inn på et musikkvideo-opptak. Forskjellene på jentene er veldig godt utviklet, men jeg mener at de ikke er helt fult utviklede skuespillere enda.
 I grunn, er denne filmen bare en ny versjon av deres tidligere filmer, «Tvilling Trøbbel»-serien.

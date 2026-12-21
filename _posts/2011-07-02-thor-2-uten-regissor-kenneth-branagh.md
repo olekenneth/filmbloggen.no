@@ -1,5 +1,4 @@
 ---
-id: 468
 title: Thor 2 uten regissør Kenneth Branagh
 description: "Lanseringsdatoen for Thor 2 er satt til sommeren i 2013, men den kommer ikke til å bli regissert med Kenneth Branagh? Kommer det til å ha mye å si for…"
 image: /wp-content/uploads/2011/07/thor1-620x413.jpg
@@ -11,11 +10,8 @@ permalink: /2011/07/02/thor-2-uten-regissor-kenneth-branagh/
 categories:
   - Action
   - Artikler
-
 ---
 **Lanseringsdatoen for Thor 2 er satt til sommeren i 2013, men den kommer ikke til å bli regissert med Kenneth Branagh? Kommer det til å ha mye å si for oppfølgeren?**
-
-
 
 [<img class="alignnone size-large wp-image-665" title="Thor 1" src="/wp-content/uploads/2011/07/thor1-620x413.jpg" alt="" width="620" height="413" />](/wp-content/uploads/2011/07/thor1.jpg)
 

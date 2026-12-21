@@ -1,5 +1,4 @@
 ---
-id: 1
 title: 'Ukas Idrettsfilm #8: The Fighter'
 description: "En motiverende og sterk historie om bokseren Micky Ward."
 image: /wp-content/uploads/2011/03/the-fighter2.jpg
@@ -22,16 +21,15 @@ tags:
   - Mark Wahlberg
   - Melissa Leo
   - Salvatore Santone
-
 ---
 **En motiverende og sterk historie om bokseren Micky Ward.**
 
 [<img class="alignnone size-medium wp-image-6" src="/wp-content/uploads/2011/03/the-fighter2.jpg?w=300" alt="" width="589" height="390" />](/wp-content/uploads/2011/03/the-fighter2.jpg)
 
-Kategori: Drama
+**Sjanger:** Drama  
+**Regi:** David O. Russell  
+**Skuespillere:** Mark Wahlberg, Christian Bale, Amy Adams, Melissa Leo, Jack McGee, Dendrie Taylor, Jenna Lamina, Bianca Hunter, Salvatore Santone, Erica McDermott.  
 **Spilletid:** 1 time og 55 minutter
-**Regissør:** David O. Russell
-**Med:** Mark Wahlberg, Christian Bale, Amy Adams, Melissa Leo, Jack McGee, Dendrie Taylor, Jenna Lamina, Bianca Hunter, Salvatore Santone, Erica McDermott.
 
 Navnet på filmen kan alene skremme bort de aller fleste jenter og de fleste tenker nok at dette er den ultimate guttefilmen. Tvert imot. Filmen er basert på den sanne historien om Micky Ward (Mark Wahlberg) og hans bror Dicky Eklund (Christian Bale). Det er en film om familie på godt og vondt, om kjærlighet og om alle utfordringene som kommer med å komme fra gata for å prøve å bli noe.
 

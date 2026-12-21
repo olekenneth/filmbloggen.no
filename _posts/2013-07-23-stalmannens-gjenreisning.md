@@ -1,20 +1,19 @@
 ---
-id: 10667
 title: Stålmannens gjenreisning
 description: "Zack Snyder & co gir oss en god dose superhelt-action med visuelt blendende effekter og gode skuespillerprestasjoner. Dessverre er filmen relativt…"
 image: /wp-content/uploads/2013/06/Man-of-Steel-Russell-Crowe-image-2.jpg
 thumb: /assets/thumbs/2013-07-23-stalmannens-gjenreisning.jpg
 hero: /assets/thumbs/2013-07-23-stalmannens-gjenreisning-l.jpg
 date: 2013-07-23T21:26:28+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2013/07/23/stalmannens-gjenreisning/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Science fiction
 tags:
-  - action
+  - Action
   - Amy Adams
   - Antje Traue
   - Christopher Meloni
@@ -29,12 +28,8 @@ tags:
   - Zack Snyder
 rating: 7
 movie: "Man of Steel"
-
 ---
 **Zack Snyder & co gir oss en god dose superhelt-action med visuelt blendende effekter og gode skuespillerprestasjoner. Dessverre er filmen relativt humørløs i dialog. Og det raske tempoet gjør dette til en kjapt glemt actionfilm.
-**
-
-**<!--more-->**
 
 [<img class="alignnone  wp-image-10691" src="/wp-content/uploads/2013/06/Man-of-Steel-Russell-Crowe-image-2.jpg" alt="Man of Steel" width="600" height="300" />](/wp-content/uploads/2013/06/Man-of-Steel-Russell-Crowe-image-2.jpg)
 **Zack Snyder, kjent for Dawn of the Dead (2004), 300, Watchmen og Sucker Punch, er nå tilbake med nok en CGI-preget actionfiesta.** Skrevet av David S. Goyer og produsert av ingen ringere enn Christopher Nolan. Supermann-franchisen trengte en gjenopplivning og det ønsket ble oppfylt. Man of Steel er en energisk og ekslosiv restart, men føles litt som et hasteprosjekt. Med så mange dyktige filmskapere bak prosjektet hadde jeg forventet mer.
@@ -49,10 +44,10 @@ movie: "Man of Steel"
 
 **Supermannhistorien er kjent, så da er det bra at «Man Of Steel» bringer litt nyanse til fortellingen.** CGI-bruken i filmens første scener på Krypton er noe av det beste jeg har sett på en stund. Zack Snyders gode øye for visuelle effekter, superzooming og lens flares preger store deler av filmen. Det føles livlig og spennende ut til å begynne med, men etterhvert blir man lei, og ønsket om en scene med statisk filming blir forsterket. Supermann-universet er her langt dystrere enn sine forgjengere. Og de har lagt fokus på aktuelle miljøproblemer, ved å sammenligne jordas miljøproblematikk med Kryptons utbrente kjerne. De har fått plass til mange interessante momenter og detaljer, men jeg tror at de mistet grepet i et forsøk på å lage en film prøver å være veldig mye på en gang. Med alle skuespillerne blir det en hard kamp om oppmerksomheten, og den raske klipperytmen gjør at du glemmer hendelsene i de foregående scenene. Man Of Steel føles som en lettbeint underholdningsfilm på veien til den veldig etterlengtede Justice Leauge.
 
-**Originaltittel:** Man of Steel
-**Kategori:** Action
-**Regi:** Zack Snyder
-**Skuespillere:** Henry Cavill, Amy Adams, Michael Shannon, Diane Lane, Russell Crowe, Antje Traue, Harry Lennix, Richard Schiff, Christopher Meloni, Kevin Costner, Laurence Fishburne.
+**Originaltittel:** Man of Steel  
+**Sjanger:** Action  
+**Regi:** Zack Snyder  
+**Skuespillere:** Henry Cavill, Amy Adams, Michael Shannon, Diane Lane, Russell Crowe, Antje Traue, Harry Lennix, Richard Schiff, Christopher Meloni, Kevin Costner, Laurence Fishburne.  
 **Spilletid:** 2 timer og 23 minutter
 
 {% include youtube.html id="KVu3gS7iJu4" %}

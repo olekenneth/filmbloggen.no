@@ -1,5 +1,4 @@
 ---
-id: 1795
 title: Brad Pitt leverer i Moneyball
 description: "Brad Pitt leverer en av sine beste skuespillerprestasjoner det siste tiåret i Moneyball. En sann historie om Billy Beane. Mannen som endret hele måten…"
 image: /wp-content/uploads/2012/01/cxkbmvw3-620x404.jpg
@@ -30,17 +29,17 @@ tags:
   - Tammy Blanchard
 rating: 8
 movie: "Moneyball"
-
 ---
-**Brad Pitt leverer en av sine beste skuespillerprestasjoner det siste tiåret i Moneyball. En sann historie om Billy Beane. Mannen som endret hele måten baseballklubber drives på.**<!--more-->
+**Brad Pitt leverer en av sine beste skuespillerprestasjoner det siste tiåret i Moneyball. En sann historie om Billy Beane. Mannen som endret hele måten baseballklubber drives på.**
 
-**Originaltittel:** Moneyball****
-**Kategori:** ****Drama****
-**Spilletid:** ****2 timer og 13 minutter****
-**Regissør: ******Bennett Miller****
-**Med:****** Brad Pitt, Jonah Hill, Robin Wright, Philip Seymour Hoffman, Chris Pratt, Kathryn Morris og Tammy Blanchard.
+**Originaltittel:** Moneyball  
+**Sjanger:** Drama  
+**Regi:** Bennett Miller  
+**Skuespillere:** Brad Pitt, Jonah Hill, Robin Wright, Philip Seymour Hoffman, Chris Pratt, Kathryn Morris og Tammy Blanchard.  
+**Spilletid:** 2 timer og 13 minutter
+
 <img class="alignnone size-large wp-image-1798" src="/wp-content/uploads/2012/01/cxkbmvw3-620x404.jpg" alt="" width="620" height="404" />
-Billy Beane (Brad Pitt) er en tidligere baseballproff som mislyktes på banen, men som likevel brukte sine talenter til å revolusjonere sporten. Som daglig leder i Oakland Athletic førte han et lag med spillere offisielt erklært som avdankede til nye høyder. Ved å bruke statistikk og spilleranalyse endret han etablerte sannheter om hvordan sette sammen et lag som vinner. Og det trengte ikke koste skjorta. Som han selv har sagt; «Alt handler om å vurdere ferdigheter og sette en pris på dem.» En film om baseball og statistikk høres kanskje ikke akkurat sinnsykt fett ut, men Moneyball var fantastisk.
+Billy Beane (Brad Pitt) er en tidligere baseballproff som mislyktes på banen, men som likevel brukte sine talenter til å revolusjonere sporten. Som daglig leder i Oakland Athletic førte han et lag med spillere offisielt erklært som avdankede til nye høyder. Ved å bruke statistikk og spilleranalyse endret han etablerte sannheter om hvordan sette sammen et lag som vinner. Og det trengte ikke koste skjorta. Som han selv har sagt; «Alt handler om å vurdere ferdigheter og sette en pris på dem.» En film om baseball og statistikk høres kanskje ikke akkurat sinnsykt fett ut, men Moneyball var fantastisk.
 
 Så må jeg også nevne Jonah Hill som økonomen og nerden Peter Brand også. En skuespiller som jeg personlig kun har sett i en rekke komedier som Superbad, Get him to the Greek og Knocked Up. Ikke bare er dette en dramafilm men det er også en ekte person han portretterer. Og etter hva jeg har lest meg fram til er han helt perfekt. Han bringer humor med seg i scenene og jeg tror at filmen hadde gått ned mange hakk uten de morsomme øyeblikkene til Hill. Jeg mener at han er reel kandidat som «best supporting actor» på neste Oscar-utdeling. Vi får se, og det blir spennende å følge hans karriere videre. Jeg er sikker på at Moneyball bør hjelpe han med å bli tatt seriøst som skuespiller.
 

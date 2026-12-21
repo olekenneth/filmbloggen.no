@@ -1,5 +1,4 @@
 ---
-id: 6519
 title: Vinn DVD av The Avengers
 description: "Svar på tre enkle spørsmål og vinn en DVD fra den episke superheltfilmen The Avengers."
 image: /wp-content/uploads/2012/04/the-avengers-photo-01-620x465.jpg
@@ -10,10 +9,8 @@ layout: post
 permalink: /2012/08/22/vinn-dvd-av-the-avengers/
 categories:
   - Konkurranser
-
 ---
-**Svar på tre enkle spørsmål og vinn en DVD fra den episke superheltfilmen The Avengers.**<!--more-->
-
+**Svar på tre enkle spørsmål og vinn en DVD fra den episke superheltfilmen The Avengers.**
 
 <img class="alignnone size-large wp-image-3155" src="/wp-content/uploads/2012/04/the-avengers-photo-01-620x465.jpg" alt="" width="620" height="465" />
 _Foto: Disney_
@@ -28,7 +25,7 @@ The Avengers var en av de filmene jeg så mest fram til i 2012. Marvel gjorde en
 – Black Sabbath
 
 **2. Hvilken superhelt som er i The Avengers får vi se i èn scene i Thor?**
-–  Hawkeye
+–  Hawkeye
 – Iron Man
 – Black Widow
 
@@ -39,4 +36,4 @@ The Avengers var en av de filmene jeg så mest fram til i 2012. Marvel gjorde en
 
 Send navn, adresse, postnummer og riktig svar til hanskristian@rangnes.no innen 10. september.
 
-Følg oss på [Facebook](//www.facebook.com/Filmbloggen) og [twitter](//www.twitter.com/Filmbloggen).
+Følg oss på [Facebook](//www.facebook.com/Filmbloggen) og [twitter](//www.twitter.com/Filmbloggen).

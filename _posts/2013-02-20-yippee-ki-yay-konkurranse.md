@@ -1,5 +1,4 @@
 ---
-id: 9999
 title: Yippee-ki-yay konkurranse
 description: "Vinn effekter fra A Good Day to Die Hard ved å svare på tre spørsmål."
 image: /wp-content/uploads/2013/02/eurhjno25-620x413.jpg
@@ -10,10 +9,8 @@ layout: post
 permalink: /2013/02/20/yippee-ki-yay-konkurranse/
 categories:
   - Konkurranser
-
 ---
-**Vinn effekter fra A Good Day to Die Hard ved å svare på tre spørsmål.<!--more-->**
-
+**Vinn effekter fra A Good Day to Die Hard ved å svare på tre spørsmål.**
 
 <img class="alignnone size-large wp-image-10002" src="/wp-content/uploads/2013/02/eurhjno25-620x413.jpg" alt="" width="620" height="413" />
 De aller fleste gutter har et ønske om å være John McLane. Meg selv, inkludert. Mannen som alltid er på feil sted, til feil tid, tar alltid muligheten til å banke livskiten ut av terrorister.

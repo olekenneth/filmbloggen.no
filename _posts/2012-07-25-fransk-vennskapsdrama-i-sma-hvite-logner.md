@@ -1,5 +1,4 @@
 ---
-id: 5444
 title: Fransk vennskapsdrama i Små Hvite Løgner
 description: "Små Hvite Løgner er en Fransk-regissert film som på realistisk vis tar oss med på et dykk i vennskapets positive og negative sider. Den er filmatisk…"
 image: /wp-content/uploads/2012/07/4-002-620x414.jpg
@@ -13,30 +12,27 @@ categories:
   - Drama
   - Komedie
 tags:
-  - Benoît Magimel
-  - François Cluzet
+  - 'Benoît Magimel'
+  - 'François Cluzet'
   - Gilles Lellouche
   - Guillaume Canet
   - Jean Dujardin
-  - Joël Dupuch
+  - 'Joël Dupuch'
   - Laurent Lafitte
   - Les petits mouchoirs
   - Marion Cotillard
   - Pascale Arbillot
   - Små Hvite Løgner
-  - Valérie Bonneton
+  - 'Valérie Bonneton'
 rating: 7
 movie: "Les petits mouchoirs"
-
 ---
 **Små Hvite Løgner er en Fransk-regissert film som på realistisk vis tar oss med på et dykk i vennskapets positive og negative sider. Den er filmatisk vakker og hjerteskjærende og viser at ordinære ensamblefilmer kan være bedre enn superhelter.**
 
-<!--more-->
-
-**Originaltittel:** Les petits mouchoir
-**Sjanger:** Drama / Komedie
-**Regi:** Guillaume Canet
-**Manus:** Guillaume Canet
+**Originaltittel:** Les petits mouchoir  
+**Sjanger:** Drama / Komedie  
+**Regi:** Guillaume Canet  
+**Manus:** Guillaume Canet  
 **Skuespillere:** Marion Cotillard, François Cluzet, Benoît Magimel, Gilles Lellouche, Jean Dujardin, Laurent Lafitte, Valérie Bonneton, Pascale Arbillot, Joël Dupuch
 
 <img class="alignnone size-large wp-image-5447" src="/wp-content/uploads/2012/07/4-002-620x414.jpg" alt="" width="620" height="414" />

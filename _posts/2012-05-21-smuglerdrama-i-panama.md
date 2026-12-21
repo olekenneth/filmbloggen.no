@@ -1,38 +1,33 @@
 ---
-id: 3474
 title: Smuglerdrama i Panama
 description: "Contraband viser at den klarer å engasjere på noe annet enn et hjerneløst nivå – den har sjarm og er smart. Hovedproblemet ligger i action-klisjeene, de…"
 image: /wp-content/uploads/2012/05/contraband-1-620x384.jpg
 thumb: /assets/thumbs/2012-05-21-smuglerdrama-i-panama.jpg
 date: 2012-05-21T13:19:52+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/05/21/smuglerdrama-i-panama/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Drama
 tags:
   - Ben Foster
   - Caleb Landry Jones
-  - "David O'Hara"
+  - 'David O''Hara'
   - Giovanni Ribisi
   - J.K. Simmons
   - Kate Beckinsale
   - Mark Wahlberg
 rating: 6
 movie: "Contraband"
-
 ---
 **Contraband viser at den klarer å engasjere på noe annet enn et hjerneløst nivå – den har sjarm og er smart. Hovedproblemet ligger i action-klisjeene, de dukker til stadighet opp når man minst trenger dem og det gjør filmen mindre unik.**
-****
 
-**<!--more-->Originaltittel:** Contraband
-
-
-**Kategori:** Actiondrama
-**Regi:** Baltasar Kormákur
-**Skuespillere:** Mark Wahlberg, Ben Foster, Kate Beckinsale, Giovanni Ribisi, Caleb Landry Jones, David O’Hara, J.K. Simmons.
+**Originaltittel:** Contraband  
+**Sjanger:** Actiondrama  
+**Regi:** Baltasar Kormákur  
+**Skuespillere:** Mark Wahlberg, Ben Foster, Kate Beckinsale, Giovanni Ribisi, Caleb Landry Jones, David O’Hara, J.K. Simmons.  
 **Spilletid:** 1 time og 49 minutter
 
 <img class="alignnone size-large wp-image-3563" src="/wp-content/uploads/2012/05/contraband-1-620x384.jpg" alt="" width="620" height="384" />

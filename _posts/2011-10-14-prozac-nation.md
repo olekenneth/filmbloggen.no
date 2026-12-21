@@ -1,11 +1,10 @@
 ---
-id: 1439
 title: Prozac Nation
 description: "Erik Skjoldbjærg leverer en nokså interessant dramafilm om rusmisbruk, familieforhold og psykisk lidelse. Den har historiemessige brister, men skuespillet…"
 image: /wp-content/uploads/2011/10/1-620x412.jpg
 thumb: /assets/thumbs/2011-10-14-prozac-nation.jpg
 date: 2011-10-14T12:53:31+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2011/10/14/prozac-nation/
 categories:
@@ -19,16 +18,14 @@ tags:
   - Michelle Williams
 rating: 5
 movie: "Prozac Nation"
-
 ---
-** **Erik Skjoldbjærg leverer en nokså interessant dramafilm om** ****rusmisbruk, familieforhold og psykisk lidelse. Den har historiemessige brister, men skuespillet er bra.
-**
+** **Erik Skjoldbjærg leverer en nokså interessant dramafilm om** rusmisbruk, familieforhold og psykisk lidelse. Den har historiemessige brister, men skuespillet er bra.
 
-**Originaltittel**: Prozac Nation
-**Kategori:** Drama**
-Regissør:** Erik Skjoldbjærg
-**Spilletid:** 95 min
-**Med:** Christina Ricci, Jason Biggs, Anne Heche, Michelle Williams, Jonathan Rhys Meyers, Jessica Lange
+**Originaltittel:** Prozac Nation  
+**Sjanger:** Drama  
+**Regi:** Erik Skjoldbjærg  
+**Skuespillere:** Christina Ricci, Jason Biggs, Anne Heche, Michelle Williams, Jonathan Rhys Meyers, Jessica Lange  
+**Spilletid:** 95 min
 
 <img class="alignnone size-large wp-image-1467" src="/wp-content/uploads/2011/10/1-620x412.jpg" alt="" width="620" height="412" />
 Jeg hadde store forhåpninger til denne filmen, ettersom Erik Skjoldbjærg stod for regien, mannen som ga oss «Insomnia». Den handler om en ung jente (Christina Ricci) som skal begynne på Harvard. Hun er en meget talentfull skribent, men hun har alvorlige rusproblemer, og det viser seg etterhvert at det går utover psyken hennes. Hun ble oppdratt av bare moren, ettersom faren dro fra dem da hun var en liten jente, så det skal vise seg at hun har et veldig dysfunksjonelt forhold til faren sin. Hun har aldri vært særlig flink til å ta kontakt med mennesker, men hun får seg allikevel et par venner på Harvard. Disse blir etterhvert bekymret for henne fordi hun nekter å sove før hun er ferdig med en artikkeloppgave. Dette gjør at hun blir manisk og festingen kommer til et bråstopp.

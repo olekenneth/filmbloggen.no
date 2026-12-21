@@ -1,5 +1,4 @@
 ---
-id: 834
 title: Et seriøst og vakkert kunstverk
 description: "Oslo 31. august er en film, som bruker alle de viktige filmkriteriene for å lage en god teknisk film, som dessuten tar opp et viktig tabubelagt tema om…"
 image: /wp-content/uploads/2011/09/oslo31august-e1315860798560.jpg
@@ -21,11 +20,12 @@ movie: "Oslo 31. august"
 ---
 **Oslo 31. august er en film, som bruker alle de viktige filmkriteriene for å lage en god teknisk film, som dessuten tar opp et viktig tabubelagt tema om det norske narkomiljøet.**
 [<img class="alignnone size-full wp-image-835" src="/wp-content/uploads/2011/09/oslo31august-e1315860798560.jpg" alt="" width="379" height="302" />](/wp-content/uploads/2011/09/oslo31august-e1315860798560.jpg)
-**Originaltittel:** Oslo 31. august
-**Sjanger:** Drama
+
+**Originaltittel:** Oslo 31. august  
+**Sjanger:** Drama  
+**Regi:** Joachim Trier  
+**Skuespillere:** Anders Danielsen Lie, Hans Olav Brenner, Ingrid Olava og Petter With  
 **Spilletid:** 1 t 34 min
-**Regissør:** Joachim Trier
-**Med:** Anders Danielsen Lie, Hans Olav Brenner, Ingrid Olava og Petter With
 
 Anders Danielsen Lie gjør en utrolig god jobb i denne filmen. Han spiller med ikke så altfor mange ord, og klarer å gjøre en sterk rollefigur ved bruk av taushet og blikk du kan lese klart, men på samme tid klarer han å beholde mystikken rundt det hele.
 

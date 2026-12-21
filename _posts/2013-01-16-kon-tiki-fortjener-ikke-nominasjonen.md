@@ -1,5 +1,4 @@
 ---
-id: 9388
 title: '– Kon-Tiki fortjener ikke nominasjonen'
 description: "Forrige uke ble det kjent at Norges Kon-Tiki er Oscar-nominert i kategorien «Beste utenlandske film». Nominasjonen blir bare akseptert av nasjonalisten i…"
 image: /wp-content/uploads/2012/08/kontiki.jpg
@@ -11,14 +10,13 @@ layout: post
 permalink: /2013/01/16/kon-tiki-fortjener-ikke-nominasjonen/
 categories:
   - Artikler
-
 ---
-**Forrige uke ble det kjent at Norges Kon-Tiki er Oscar-nominert i kategorien «Beste utenlandske film». Nominasjonen blir bare akseptert av nasjonalisten i meg, ikke filmelskeren.<!--more-->**
+**Forrige uke ble det kjent at Norges Kon-Tiki er Oscar-nominert i kategorien «Beste utenlandske film». Nominasjonen blir bare akseptert av nasjonalisten i meg, ikke filmelskeren.**
 
 <img class="size-full wp-image-6435 alignnone" src="/wp-content/uploads/2012/08/kontiki.jpg" alt="" width="630" height="400" />
 _Foto: Carl Christian Raabe_
 
-**Først og fremst fortjener Joachim Rønning og Espen Sandberg en gratulasjon** for å skape en ordentlig norsk kommersiell film som kan kjempe for prisen blant noen ordentlig gode filmer fra andre land. Dessverre sier filmelskeren i meg at Kon-Tiki absolutt ikke fortjener å vinne prisen, eller i det hele tatt å være nominert på Norges vegne. Den er for all del en storslått filmproduksjon som står større enn mange andre norske filmer fra fjoråret, eller tidligere for den saks skyld. Den briljerer udiskutabelt med sitt produksjonsnivå, men det er i mine øyne alt den faktisk gjør. Kon-Tiki er av typen Hollywood-produksjon, hvor alt av virkemidler er til de grader pompøst og storslått, og at det helt tilfeldig er en norsk regissør-duo kreditert. Den er verken typisk norsk, innovativ eller spennende i sitt filmspråk, og kunne like gjerne vært regissert av en utenlands regissør hvor alt vi hadde mistet er den konstant bitende patriotismen filmen, som Max Manus, ønsker å holde over oss nordmenn.
+**Først og fremst fortjener Joachim Rønning og Espen Sandberg en gratulasjon** for å skape en ordentlig norsk kommersiell film som kan kjempe for prisen blant noen ordentlig gode filmer fra andre land. Dessverre sier filmelskeren i meg at Kon-Tiki absolutt ikke fortjener å vinne prisen, eller i det hele tatt å være nominert på Norges vegne. Den er for all del en storslått filmproduksjon som står større enn mange andre norske filmer fra fjoråret, eller tidligere for den saks skyld. Den briljerer udiskutabelt med sitt produksjonsnivå, men det er i mine øyne alt den faktisk gjør. Kon-Tiki er av typen Hollywood-produksjon, hvor alt av virkemidler er til de grader pompøst og storslått, og at det helt tilfeldig er en norsk regissør-duo kreditert. Den er verken typisk norsk, innovativ eller spennende i sitt filmspråk, og kunne like gjerne vært regissert av en utenlands regissør hvor alt vi hadde mistet er den konstant bitende patriotismen filmen, som Max Manus, ønsker å holde over oss nordmenn.
 
 **Når Elling ble nominert til samme pris i 2001 var den bedre stilt til å representere Norge** fordi den faktisk stilte med typisk norske elementer, som ga den et særeget uttrykk i konkurransen. Elling ga oss en større nasjonalfølelse enn Kon-Tiki, og på tross av at Kon-Tiki virkelig ønsker å være patriotisk.
 

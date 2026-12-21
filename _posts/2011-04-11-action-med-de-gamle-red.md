@@ -1,5 +1,4 @@
 ---
-id: 104
 title: Action med de gamle
 description: "Pensjonistaction i tusen. Morsom, tullete og ikke seriøs i det hele tatt. Rett og slett god underholdning! (Anmeldelse av RED)"
 image: /wp-content/uploads/2011/04/red-1024x682.jpg
@@ -18,18 +17,17 @@ tags:
   - Mary-Lousie Parker
   - Morgan Freeman
   - Robert Schwentke
-
 ---
 **Pensjonistaction i tusen. Morsom, tullete og ikke seriøs i det hele tatt. Rett og slett god underholdning!
-** ****(Anmeldelse av RED)****
+** (Anmeldelse av RED)
 
 [<img class="alignnone size-large wp-image-106" title="RED" src="/wp-content/uploads/2011/04/red-1024x682.jpg" alt="" width="620" height="412" />](/wp-content/uploads/2011/04/red.jpg)
 
-**Originaltittel:** RED**
-Kategori:** Action
+**Originaltittel:** RED  
+**Sjanger:** Action  
+**Regi:** Robert Schwentke  
+**Skuespillere:** Bruce Willis, Helen Mirren, Brian Cox, John Malkovich og Morgan Freeman  
 **Spilletid:** 1 time og 51 minutter
-**Regissør:** Robert Schwentke
-**Med:** Bruce Willis, Helen Mirren, Brian Cox, John Malkovich og Morgan Freeman
 
 <img class="alignleft size-medium wp-image-105" title="RED" src="/wp-content/uploads/2011/04/red2-e1310642639305-270x300.jpg" alt="" width="270" height="300" />
 

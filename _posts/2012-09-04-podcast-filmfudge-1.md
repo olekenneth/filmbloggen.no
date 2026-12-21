@@ -1,5 +1,4 @@
 ---
-id: 6801
 title: 'Podcast: Filmfudge #1'
 description: "Filmfudge er et filmprogram på Volda studentradio som går hver mandag. Programledere er Filmbloggens redaktør Hans-Kristian og Benjamin Brekken."
 date: 2012-09-04T20:39:42+00:00

@@ -1,11 +1,10 @@
 ---
-id: 7170
 title: Videobloggernes rykte står på spill
 description: "Dette er en film som tilfredstiller en særdeles liten målgruppe og det er etter min mening et under at filmen ble realisert. Den har et uklart budskap og…"
 image: /wp-content/uploads/2012/09/TrianaogElse772-620x321.jpg
 thumb: /assets/thumbs/2012-10-06-videobloggernes-rykte-star-pa-spill.jpg
 date: 2012-10-06T13:12:59+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/10/06/videobloggernes-rykte-star-pa-spill/
 categories:
@@ -21,16 +20,13 @@ tags:
   - Triana Iglesias Holten
 rating: 4
 movie: "Tina & Bettina - The movie"
-
 ---
 **Dette er en film som tilfredstiller en særdeles liten målgruppe og det er etter min mening et under at filmen ble realisert. Den har et uklart budskap og et uinteressant handlingsforløp.**
 
-**<!--more-->Originaltittel:** Tina og Bettina – The Movie
-
-
-**Kategori:** Komedie
-**Regi:** Simen Alsvik
-**Skuespillere:** Odd Magnus Williamson, Henrik Thodesen, Else Kåss Furuseth, Ingar Helge Gimle, Bjørn Gustafsson, Triana Iglesias Holten, Nils Jørgen Kaalstad.
+**Originaltittel:** Tina og Bettina – The Movie  
+**Sjanger:** Komedie  
+**Regi:** Simen Alsvik  
+**Skuespillere:** Odd Magnus Williamson, Henrik Thodesen, Else Kåss Furuseth, Ingar Helge Gimle, Bjørn Gustafsson, Triana Iglesias Holten, Nils Jørgen Kaalstad.  
 **Spilletid:** 1 time og 21 minutter
 
 <img class="alignnone size-large wp-image-7371" src="/wp-content/uploads/2012/09/TrianaogElse772-620x321.jpg" alt="" width="620" height="321" />

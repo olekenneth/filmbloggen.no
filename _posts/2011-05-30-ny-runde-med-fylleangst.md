@@ -1,5 +1,4 @@
 ---
-id: 376
 title: Ny runde med fylleangst!
 description: "The Hangover hadde ENDELIG premiere på fredag. Og den holder virkelig nivået oppe!!"
 image: /wp-content/uploads/2011/05/hangover-2-e1310576095397-620x463.jpg
@@ -16,19 +15,19 @@ tags:
   - Jamie Chung
   - Juliette Lewis
   - Justin Bartha
-  - liam neeson
+  - Liam Neeson
   - Todd Phillips
   - Zack Galifianakis
-
 ---
 **The Hangover hadde ENDELIG premiere på fredag. Og den holder virkelig nivået oppe!!**
 
 [<img class="alignnone size-large wp-image-614" title="The Hangover Part II" src="/wp-content/uploads/2011/05/hangover-2-e1310576095397-620x463.jpg" alt="" width="620" height="463" />](/wp-content/uploads/2011/05/hangover-2.jpg)
-****Originaltittel:**** The Hangover Part 2****
-Kategori:**** Komedie**
-**Spilletid:**** 1 time og 41 minutter**
-**Regissør:**** Todd Phillips
-**Med:** Bradley Cooper, Liam Neeson, Zack Galifianakis, Jamie Chung, Juliette Lewis, Ed Helms, Justin Bartha
+
+**Originaltittel:** The Hangover Part 2  
+**Sjanger:** Komedie  
+**Regi:** Todd Phillips  
+**Skuespillere:** Bradley Cooper, Liam Neeson, Zack Galifianakis, Jamie Chung, Juliette Lewis, Ed Helms, Justin Bartha  
+**Spilletid:** 1 time og 41 minutter
 
 Jeg starter bare med å si at jeg forventet sinnsykt store ting av denne filmen. På grunn av at Todd Phillips sto bak både Hangover 1 og Due Date som er geniale på komedie-fronten. Jeg krysset alt jeg hadde av fingre, tær og alt jeg har av hår for at de ikke gjorde skam på skuespillerne og konseptet som vi alle har blitt forelska i.
 

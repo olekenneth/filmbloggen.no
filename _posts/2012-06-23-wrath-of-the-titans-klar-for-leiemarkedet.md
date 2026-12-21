@@ -1,5 +1,4 @@
 ---
-id: 4253
 title: Wrath of the Titans klar for leiemarkedet
 description: "Wrath of the Titans er så full av klisjèer at det funker. Den har hevet nivået litt fra eneren, det er det ingen tvil om."
 image: /wp-content/uploads/2012/06/wrath-of-the-titans1-620x348.jpg
@@ -9,31 +8,30 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/06/23/wrath-of-the-titans-klar-for-leiemarkedet/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Eventyr
 tags:
   - Bill Nighy
   - Danny Huston
-  - Édgar Ramírez
+  - 'Édgar Ramírez'
   - Freddy Drabble
   - John Bell
   - Kathryn Carpenter
-  - liam neeson
+  - Liam Neeson
   - Ralph Fiennes
   - Rosamund Pike
   - Sam Worthington
   - Toby Kebbell
 rating: 6
 movie: "Wrath of the Titans"
-
 ---
-**Wrath of the Titans er så full av klisjèer at det funker. Den har hevet nivået litt fra eneren, det er det ingen tvil om.<!--more--></p>
+**Wrath of the Titans er så full av klisjèer at det funker. Den har hevet nivået litt fra eneren, det er det ingen tvil om.
 
-Originaltittel:</strong> Wrath of the Titans
-**Kategori:** Action / Eventyr
-**Regi:** Jonathan Liebesman
-**Skuespillere:** Sam Worthington, Liam Neeson, Ralph Fiennes, Édgar Ramírez, Toby Kebbell, Rosamund Pike, Bill Nighy, Danny Huston, John Bell, Freddy Drabble, Kathryn Carpenter.
+**Originaltittel:** Wrath of the Titans  
+**Sjanger:** Action / Eventyr  
+**Regi:** Jonathan Liebesman  
+**Skuespillere:** Sam Worthington, Liam Neeson, Ralph Fiennes, Édgar Ramírez, Toby Kebbell, Rosamund Pike, Bill Nighy, Danny Huston, John Bell, Freddy Drabble, Kathryn Carpenter.  
 **Spilletid:** 1 time og 39 minutter
 
 <img class="alignnone size-large wp-image-4277" src="/wp-content/uploads/2012/06/wrath-of-the-titans1-620x348.jpg" alt="" width="620" height="348" />

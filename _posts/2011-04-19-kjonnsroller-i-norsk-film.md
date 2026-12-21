@@ -1,5 +1,4 @@
 ---
-id: 214
 title: Kjønnsroller i norsk film
 description: "Jeg kom over denne artikkelen skrevet av Lars Ole Kristiansen for «Ny Tid» og gitt ut på Montages sine hjemmesider."
 image: /wp-content/uploads/2011/04/fatso.jpg
@@ -10,12 +9,10 @@ layout: post
 permalink: /2011/04/19/kjonnsroller-i-norsk-film/
 categories:
   - Artikler
-
 ---
 **Jeg kom over denne artikkelen skrevet av Lars Ole Kristiansen for «Ny Tid» og gitt ut på Montages sine hjemmesider.**
 
-**[<img class="size-full wp-image-215 alignnone" title="fatso" src="/wp-content/uploads/2011/04/fatso.jpg" alt="" width="500" height="281" />](/wp-content/uploads/2011/04/fatso.jpg)
-**
+[<img class="size-full wp-image-215 alignnone" title="fatso" src="/wp-content/uploads/2011/04/fatso.jpg" alt="" width="500" height="281" />](/wp-content/uploads/2011/04/fatso.jpg)
 
 > I norsk film har vi blitt vant til at det meste dreier seg om unge menn, men ser vi til den norske barne- og ungdomsfilmen er bildet et ganske annet. Her har det lenge vært jentene som har styrt showet. Hva skjer da med gutterollene?
 

@@ -1,5 +1,4 @@
 ---
-id: 3896
 title: Teasere bør brukes i større grad
 description: "Noen gang sittet med den følelsen av at du har sett en hel film etter å ha sett en trailer i to og et halvt minutt? Du er ikke den eneste."
 date: 2012-06-01T16:39:21+00:00
@@ -7,12 +6,12 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/06/01/teasere-bor-brukes-i-storre-grad/
 categories:
-  - Artikler
   - Nyheter
+  - Artikler
 ---
-**Noen gang sittet med den følelsen av at du har sett en hel film etter å ha sett en trailer i to og et halvt minutt? Du er ikke den eneste.**<!--more-->
+**Noen gang sittet med den følelsen av at du har sett en hel film etter å ha sett en trailer i to og et halvt minutt? Du er ikke den eneste.**
 
-Thor Benjamin Brekken som driver [judgefudge.net ](//judgefudge.net)skrev tidligere i dag om at trailere i dag, ødelegger filmene. Han starter sin sak med følgende:
+Thor Benjamin Brekken som driver [judgefudge.net ](//judgefudge.net)skrev tidligere i dag om at trailere i dag, ødelegger filmene. Han starter sin sak med følgende:
 
 > Min kritikk går ikke på trailerens evne til å eksplodere i ansiktet ditt, mens du konstruerer et vidt gap og etterlater sikkel i munnviken. De biter hardt fra seg. Men så avslører de også alt for mye!
 
@@ -26,6 +25,6 @@ Vil folk ha trailere som avslører alt, sånn at du ikke får noen overraskelser
 
 {% include youtube.html id="LjLamj-b0I8" %}
 
-  Jeg lar Thor Benjamin Brekken få det siste ordet her også. Fordi jeg synes han sa det helt riktig:
+  Jeg lar Thor Benjamin Brekken få det siste ordet her også. Fordi jeg synes han sa det helt riktig:
 
 > Jeg etterlyser større kreativitet av trailerskaperne, og mindre avslørende elementer. Jeg føler kinoopplevelsen blir hakket dårligere dersom jeg har sett de mest spektakulære stuntene på forhånd, eller jeg har hørt de morsomste vitsene flere uker i forvegen. Istedenfor å fremheve høydepunktene på en ekstremt lite tilslørt måte, kunne en heller ha benyttet traileren til å bygge opp mot disse toppene.

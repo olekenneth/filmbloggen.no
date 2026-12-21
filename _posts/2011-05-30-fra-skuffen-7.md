@@ -1,5 +1,4 @@
 ---
-id: 371
 title: 'Fra skuffen: The Hurricane'
 description: "Jeg kom tilfeldigvis over the Hurricane som har liggi på min eksterne harddisk uten at jeg har sett den. Vanvittig bra!"
 image: /wp-content/uploads/2011/05/the-hurricane-1024x690.jpg
@@ -21,19 +20,17 @@ tags:
   - Vicellous Reon Shannon
 rating: 8
 movie: "The Hurricane"
-
 ---
-**Jeg kom tilfeldigvis over the Hurricane som har liggi på min eksterne harddisk uten at jeg har sett den. Vanvittig bra!**<!--more-->
+**Jeg kom tilfeldigvis over the Hurricane som har liggi på min eksterne harddisk uten at jeg har sett den. Vanvittig bra!**
 
+**Originaltittel:** The Hurricane  
+**Sjanger:** Sport/Drama  
+**Regi:** Norman Jewison  
+**Skuespillere:** Denzel Washington, Vicellous Reon Shannon, Deborah Unger, Liev Schreiber og John Hannah  
+**Spilletid:** 2 timer og 26 minutter
 
-****
-Originaltittel:**** The Hurricane****
-Kategori:**** Sport/Drama**
-**Spilletid:**** 2 timer og 26 minutter**
-**Regissør:**** Norman Jewison**
-**Med: ****Denzel Washington, Vicellous Reon Shannon, Deborah Unger, Liev Schreiber og John Hannah
 [<img class="alignnone size-large wp-image-373" src="/wp-content/uploads/2011/05/the-hurricane-1024x690.jpg" alt="" width="620" height="417" />](/wp-content/uploads/2011/05/the-hurricane.jpg)
-********I 1966 blir Rubin «Hurricane» Carter dømt for mord på tre personer. Allerede tidlig i filmen blir det klart at en korrupt, rasistisk politimann har bestukket folk for å legge skylden på Carter. Malcolm X, Mohammad Ali og et samlet svart folk demonstrerer for å få han ut. Hvite artister likeså, Bob Dylan lager sangen om «The Hurricane» i 1973. Ingenting hjelper.
+I 1966 blir Rubin «Hurricane» Carter dømt for mord på tre personer. Allerede tidlig i filmen blir det klart at en korrupt, rasistisk politimann har bestukket folk for å legge skylden på Carter. Malcolm X, Mohammad Ali og et samlet svart folk demonstrerer for å få han ut. Hvite artister likeså, Bob Dylan lager sangen om «The Hurricane» i 1973. Ingenting hjelper.
 
 Før en ung amerikansk farget tenåring leser Hurricanes bok om sitt liv, skrevet fra fengselet. Han bor i Canada med tre voksne kanadiere som hjelper han med å realisere sin drøm med å komme inn på universitet. Carter er spilt av Denzel Washington, som vant en Golden Globe og ble nominert til Oscar for filmen. The Hurricane er en film som handler om hatet mellom de svarte og hvite i USA. Det som jeg spesielt la merke til er hvor bra portrettert hatet de svarte har. Alle som er hvite er en fiende og alle hvite vil kun skade de svarte.
 

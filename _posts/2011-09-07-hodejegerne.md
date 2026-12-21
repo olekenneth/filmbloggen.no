@@ -1,5 +1,4 @@
 ---
-id: 818
 title: Hodejegerne
 description: "Den nye norske storsatsingen «Hodejegerne» basert på Jo Nesbø’s bok med samme navn fungerer vanvittig bra. Jeg storkoste meg!"
 image: /wp-content/uploads/2011/09/hode-1.jpg
@@ -18,15 +17,15 @@ tags:
   - Synnøve Macody Lund
 rating: 9
 movie: "Hodejegerne"
-
 ---
 **Den nye norske storsatsingen «Hodejegerne» basert på Jo Nesbø’s bok med samme navn fungerer vanvittig bra. Jeg storkoste meg!**
 <img class="alignnone size-full wp-image-819" src="/wp-content/uploads/2011/09/hode-1.jpg" alt="" width="400" height="253" />
-**Originaltittel: **Hodejegerne
-**Kategori:** Action / Thriller
-**Spilletid:** 1 time og 38 minutter
-**Regissør: **Morten Tyldum
-**Med: **Aksel Hennie, Nikolaj Coster-Waldau, Synnøve Macody Lund, Eivind Sander
+
+**Originaltittel:** Hodejegerne  
+**Sjanger:** Action / Thriller  
+**Regi:** Morten Tyldum  
+**Skuespillere:** Aksel Hennie, Nikolaj Coster-Waldau, Synnøve Macody Lund, Eivind Sander  
+**Spilletid:** 1 time og 38 minutter
 
 Tidenes aller første Jo Nesbø-filmatisering er veldig mye på én gang, men den lykkes etter min mening på alle måter. Den har kjappe og gode actionsekvenser og plottet er jo genialt. Jeg har ikke lest boka, men jeg har mange kompiser og bekjente som har lest den som ikke har noen innvendinger på måten historien ble fremlagt på det store lerrettet (skal sies at lerrettet ikke er fullt så massivt her i Volda). Det er jo nemlig alltid mange spørsmål når en bok skal overføres til film, men Hodejegerne er jo den korteste av Jo Nesbø’s bøker. Og derfor passer den nok perfekt til film.
 

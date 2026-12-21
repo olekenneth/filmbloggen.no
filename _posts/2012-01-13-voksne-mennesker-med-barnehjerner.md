@@ -1,11 +1,10 @@
 ---
-id: 1860
 title: Voksne mennesker med barnehjerner
 description: "Sperr øynene, barrikadér ørene og stapp en sokk i kjeften for sikkerhets skyld, denne filmen vil påføre deg ubegripelig stor skade dersom du våger å se…"
 image: /wp-content/uploads/2012/01/grown-ups-620x412.jpg
 thumb: /assets/thumbs/2012-01-13-voksne-mennesker-med-barnehjerner.jpg
 date: 2012-01-13T23:35:30+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/01/13/voksne-mennesker-med-barnehjerner/
 categories:
@@ -20,16 +19,15 @@ tags:
   - Steve Buscemi
 rating: 1
 movie: "Grown Ups"
-
 ---
-**Sperr øynene, barrikadér ørene og stapp en sokk i kjeften for sikkerhets skyld, denne filmen vil påføre deg ubegripelig stor skade dersom du våger å se den.<!--more-->
+**Sperr øynene, barrikadér ørene og stapp en sokk i kjeften for sikkerhets skyld, denne filmen vil påføre deg ubegripelig stor skade dersom du våger å se den.
 
+**Originaltittel:** Grown Ups  
+**Sjanger:** Komedie  
+**Regi:** Dennis Dugan  
+**Skuespillere:** Adam Sandler, Salma Hayek, Kevin James, David Spade, Chris Rock, Rob Schneider, Steve Buscemi  
+**Spilletid:** 1 time og 42 minutter
 
-**Originaltittel:** **Grown Ups
-****Kategori:**** Komedie****
-Spilletid:** **1 time og 42 minutter**
-Regissør:** Dennis Dugan
-**Med:** Adam Sandler, Salma Hayek, Kevin James, David Spade, Chris Rock, Rob Schneider, Steve Buscemi
 **<img class="alignnone size-large wp-image-1881" src="/wp-content/uploads/2012/01/grown-ups-620x412.jpg" alt="" width="620" height="412" />**
 Til å begynne med vil jeg bare si at jeg var i en sårbar tilstand da jeg så denne filmen: mine radarer var slått av og jeg visste ikke selv hva jeg begikk meg ut på. Filmen handler i all hovedsak om en vennegjeng, en unormal og dysfunksjonell vennegjeng, visstnok. Hver karakter er like dum som dustene fra «Dumb & Dumber». Etter mange år fra hverandre, møtes de endelig igjen i begravelsen til basketballtreneren deres, deres store idol. Etter en tårefattig begravelse drar de videre til en stor hytte, hvor de alle sammen skal feire fjerde juli. Let the stupidity begin!
 

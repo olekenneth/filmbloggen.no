@@ -1,11 +1,10 @@
 ---
-id: 1958
 title: Nostalgisk tur til det brølende 20-tallet
 description: "Reisen går fra vår tidsalder til det romantiske 20-tallet. Derifra går reisen enda lenger tilbake i tid. En nær uendelig lang nostalgisk reise."
 image: /wp-content/uploads/2012/01/Midnight_in_Paris_219213a-620x413.jpg
 thumb: /assets/thumbs/2012-01-26-nostalgisk-tur-til-det-brolende-20-tallet.jpg
 date: 2012-01-26T14:49:06+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/01/26/nostalgisk-tur-til-det-brolende-20-tallet/
 categories:
@@ -23,17 +22,14 @@ tags:
   - Tom Hiddleston
 rating: 8
 movie: "Midnight in Paris"
-
 ---
 **Reisen går fra vår tidsalder til det romantiske 20-tallet. Derifra går reisen enda lenger tilbake i tid. En nær uendelig lang nostalgisk reise.**
 
-<!--more-->
-
-
 **Tittel:** Midnight in Paris
-**Kategori:** Romantisk komedie
-**Regi:** Woody Allen
-**Skuespillere:** Owen Wilson, Rachel McAdams, Kathy Bates, Michael Sheen, Kurt Fuller, Marion Cotillard, Mimi Kennedy, Adrien Brody, Tom Hiddleston.
+
+**Sjanger:** Romantisk komedie  
+**Regi:** Woody Allen  
+**Skuespillere:** Owen Wilson, Rachel McAdams, Kathy Bates, Michael Sheen, Kurt Fuller, Marion Cotillard, Mimi Kennedy, Adrien Brody, Tom Hiddleston.  
 **Spilletid:** 1 time og 34 minutter
 
 <img class="alignnone size-large wp-image-2067" src="/wp-content/uploads/2012/01/Midnight_in_Paris_219213a-620x413.jpg" alt="" width="620" height="413" />

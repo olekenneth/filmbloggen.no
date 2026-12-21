@@ -1,5 +1,4 @@
 ---
-id: 631
 title: Endelig nytt design!
 description: "Da kan jeg gledelig si at jeg ved hjelp av www.rait.no sluppet et nytt design, ny logo og et par nye funksjoner. Blant annet et helt nytt ratingsystem!…"
 date: 2011-07-13T21:02:24+00:00
@@ -7,7 +6,7 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2011/07/13/endelig-nytt-design/
 categories:
-  - Ukategorisert
+  - Annet
 ---
 Da kan jeg gledelig si at jeg ved hjelp av www.rait.no sluppet et nytt design, ny logo og et par nye funksjoner. Blant annet et helt nytt ratingsystem! Det trengtes virkelig og jeg må si meg rimelig fornøyd med resultatet. Det kommer til å komme noen endringer de neste dagene men det er ikke store greier. Jeg setter pris på tilbakemeldinger og kritikk.
 

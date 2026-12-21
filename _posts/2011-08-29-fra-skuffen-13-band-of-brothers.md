@@ -1,5 +1,4 @@
 ---
-id: 808
 title: 'Fra skuffen #13: Band of Brothers'
 description: "Den beste «filmen» som er laget om andre verdenskrig etter min mening. Selv om den teknisk sett er en mini-serie så skal man slite med å finne en mer…"
 image: /wp-content/uploads/2011/08/filmbloggen-net-seppo_band_of_brothers-620x267.jpg
@@ -13,22 +12,22 @@ categories:
   - Drama
 tags:
   - Damian Lewis
-  - david schwimmer
+  - David Schwimmer
   - Ron Livingston
   - Scott Grimes
   - Steven Spielberg
   - Tom Hanks
 rating: 10
 movie: "Band of Brothers"
-
 ---
 **Den beste «filmen» som er laget om andre verdenskrig etter min mening. Selv om den teknisk sett er en mini-serie så skal man slite med å finne en mer gjennomført og velskreven historie om andre verdenskrig. Uansett medium. Denne ukas «Fra skuffen» er Band of Brothers.**
 <img class="alignnone size-large wp-image-809" src="/wp-content/uploads/2011/08/filmbloggen-net-seppo_band_of_brothers-620x267.jpg" alt="" width="620" height="267" />
-**Originaltittel: **Band of Brothers
-**Kategori:** Action/Drama
-**Spilletid:** 11 timer og 45 minutter
-**Regissør: **Tom Hanks / Steven Spielberg
-**Med:** Scott Grimes, Damian Lewis og Ron Livingston
+
+**Originaltittel:** Band of Brothers  
+**Sjanger:** Action/Drama  
+**Regi:** Tom Hanks / Steven Spielberg  
+**Skuespillere:** Scott Grimes, Damian Lewis og Ron Livingston  
+**Spilletid:** 11 timer og 45 minutter
 
 Band of Brothers med først sendt på TV i 2001. Den er produsert og skrevet for det aller meste av Tom Hanks med utgangspunkt i Stephen Ambrose sine bøker om easy-kompaniet i 101. airborne. Ambrose skrev sine bøker etter lange intervjuer med alle gjenlevende av kompaniet. Serien hadde et budsjett på svimlende 140 millioner dollar som gir 14 millioner per episode. Det var i 2001 det meste som noensinne var blitt brukt på en tv-serie noensinne.
 
@@ -39,5 +38,3 @@ Det lille av kritikk serien har fått så har det gått ut på at serien til en 
 Alt er så sinnsykt godt gjennomført, velspilt og det er veldig lite feil. Jeg har lest meg fram til at det er et par feil med blant annet fallskjermene de hopper i på d-dagen. Men det er bare småtteri. For meg finnes det ikke en bedre måte å tilbringe over 11 timer på! Må jeg velge ut en av de ti «episodene» som min yndlingsepisode så må det være episode to. Når de lander i Frankrike.
 
 _Hva er din yndlingsepisode i Band of Brothers?_
-
-

@@ -1,5 +1,4 @@
 ---
-id: 7165
 title: Moderne western
 description: "Vi har tatt en liten titt på den amerikanske dramaserien Justified."
 image: /wp-content/uploads/2012/09/Justified-Wallpaper-justified-13027063-900-563-620x387.jpg
@@ -9,13 +8,12 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/09/24/moderne-western/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Drama
   - TV
-
 ---
-**Vi har tatt en liten titt på den amerikanske dramaserien Justified.**<!--more-->
+**Vi har tatt en liten titt på den amerikanske dramaserien Justified.**
 
 <img class="alignnone size-large wp-image-7166" src="/wp-content/uploads/2012/09/Justified-Wallpaper-justified-13027063-900-563-620x387.jpg" alt="" width="620" height="387" />
 Justified er en amerikansk dramaserie som er laget av Graham Yost. Den er basert på tre noveller av Elmore Leonard. Serien omhandler en US Marshall ved navn Raylan Givens, spilt av Timothy Olyphant. Olyphant hadde sitt store gjennombrudd i Deadwood, men er kanskje best kjent fra filmer som Hitman og Live Free or Die Hard. Politimannen Givens blir forflyttet fra Miami til stedet han vokste opp. Nemlig Lexington, Kentucky. Han er en tøffing som gjerne manipulerer loven til det som passer han best og han har ikke noe i mot og implementere sin egen form for rettferdighet.

@@ -1,5 +1,4 @@
 ---
-id: 206
 title: 'Ukas Idrettsfilm #1: Coach Carter'
 description: "I min andre artikkelserie kommer jeg til å velge ut en ny idrettsfilm hver onsdag som jeg anmelder. Den første jeg valgte er Coach Carter."
 image: /wp-content/uploads/2011/04/coach-carter.jpg
@@ -15,19 +14,18 @@ categories:
 tags:
   - Ken Carter
   - Rick Gonzalez
-  - "Robert Ri'chard"
+  - 'Robert Ri''chard'
   - Samuel L. Jackson
   - Thomas Carter
-
 ---
-**I min andre artikkelserie kommer jeg til å velge ut en ny idrettsfilm hver onsdag som jeg anmelder. Den første jeg valgte er Coach Carter.****
+**I min andre artikkelserie kommer jeg til å velge ut en ny idrettsfilm hver onsdag som jeg anmelder. Den første jeg valgte er Coach Carter.
 <img class="alignnone size-medium wp-image-208" src="/wp-content/uploads/2011/04/coach-carter.jpg?w=300" alt="" width="566" height="424" />**
 
-**Originaltittel:** Coach Carter****
-Kategori:**** Drama/Sport**
-**Spilletid:**** 2 timer og 16 minutter**
-**Regissør:**** Thomas Carter**
-Med:** Samuel L. Jackson, Rick Gonzalez and Robert Ri’chard
+**Originaltittel:** Coach Carter  
+**Sjanger:** Drama/Sport  
+**Regi:** Thomas Carter  
+**Skuespillere:** Samuel L. Jackson, Rick Gonzalez and Robert Ri’chard  
+**Spilletid:** 2 timer og 16 minutter
 
 Coach Carter er den sanne historien om Ken Carter. Carter tar over et basketballag i ghettoen i Richmond, California. Han starter med en gang et hardt regime med vanvittig hard trening og mener at respekt for medmennesker er blant det viktigste i livet. Miljøet i nabolaget ertøft med dop, damer og mye vold. Han mener også at laget er et lag sammen uansett. Klarer ikke en spiller å opprettholde sine karakterer, så spiller ingen.
 

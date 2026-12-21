@@ -1,5 +1,4 @@
 ---
-id: 9813
 title: Uinspirert Jeremy Renner
 description: "Hansel and Gretel: Witch Hunters klarer ikke å engasjere meg i det hele tatt. Verken i den positive eller i den negative retningen. Dette er nemlig ikke…"
 image: /wp-content/uploads/2013/02/mdwhlno8-620x412.jpg
@@ -13,17 +12,16 @@ categories:
   - Eventyr
 rating: 4
 movie: "Hansel and Gretel: Witch Hunters"
-
 ---
-**Hansel and Gretel: Witch Hunters klarer ikke å engasjere meg i det hele tatt. Verken i den positive eller i den negative retningen. Dette er nemlig ikke noe mer enn «greit nok», selv etter hodeløs actionstandard.<!--more-->**
+**Hansel and Gretel: Witch Hunters klarer ikke å engasjere meg i det hele tatt. Verken i den positive eller i den negative retningen. Dette er nemlig ikke noe mer enn «greit nok», selv etter hodeløs actionstandard.**
 
-**
-Originaltittel:** Hansel and Gretel: Witch Hunters
-**Sjanger:** Action / Eventyr
-**Regi:** Tommy Wirkola
-**Manus: **Paul Hupfield, Stewart Williams
-**Skuespillere:** Jeremy Renner, Thomas Mann, Gemma Arterton, Famke Janssen, Peter Stormare, Zoe Bell, Ingrid Bolsø Berdal, Pihla Viitala, Christian Rubeck, Stig Frode Henriksen, Jeppe Laursen
-**Spilletid: **1 time og 27 minutter
+**Originaltittel:** Hansel and Gretel: Witch Hunters  
+**Sjanger:** Action / Eventyr  
+**Regi:** Tommy Wirkola  
+**Manus:** Paul Hupfield, Stewart Williams  
+**Skuespillere:** Jeremy Renner, Thomas Mann, Gemma Arterton, Famke Janssen, Peter Stormare, Zoe Bell, Ingrid Bolsø Berdal, Pihla Viitala, Christian Rubeck, Stig Frode Henriksen, Jeppe Laursen  
+**Spilletid:** 1 time og 27 minutter
+
 <img class="alignnone size-large wp-image-9918" src="/wp-content/uploads/2013/02/mdwhlno8-620x412.jpg" alt="" width="620" height="412" />
 **Vår historie starter med at Hans og Grete beseirer heksen ved å dytte hun inn i ovnen når de er små barn.** De får en blodtørst for å drepe alle verdens hekser og mange år senere blir de tilkalt byen Augsburg hvor mange barn har blitt bortført. Filmen bruker altså ingen tid på å introdusere oss for karakterene eller fortelle noen ting om forholdet mellom de to. Det skader filmen litt. Jeg skjønner at dette er ment som hodeløs underholdning og for all del ingen setter mer pris på det enn meg. Men starten kunne bygget opp litt mer isteden for å starte rett i en actionscene. Fordi de var det mer enn nok av uansett.
 
@@ -33,4 +31,4 @@ Originaltittel:** Hansel and Gretel: Witch Hunters
 
 **Det store plusset til denne filmen er actionscenene (og det skulle vel egentlig bare mangle).** Høyt tempo og mye blod i tillegg til rimelig kule 3D-effekter. Er faktisk første gangen jeg har blitt positivt overrasket av 3D-effekter. Det er masse energi, med flere forsøk på cheesy one-liners. For meg så var de ikke cheesy eller morsomme nok. Igjen, så er det ingenting jeg elsker mer enn sinnsykt teite one-liners som man finner i The Expendables. Hansel and Gretel er langt unna det stadiet. Den prøver å spille på det, men mislykkes.
 
-**Alt i alt er dette helt greit. Har du noen kroner ekstra så dra på kino, ellers bør du vente til den kommer på DVD og du kan drive med andre ting samtidig. **
+**Alt i alt er dette helt greit. Har du noen kroner ekstra så dra på kino, ellers bør du vente til den kommer på DVD og du kan drive med andre ting samtidig.**

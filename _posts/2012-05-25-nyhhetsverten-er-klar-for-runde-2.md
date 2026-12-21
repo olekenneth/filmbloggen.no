@@ -1,21 +1,17 @@
 ---
-id: 3644
 title: Nyhetsverten er klar for runde 2
 description: "Mannen med den uimotståelige sjarmen er tilbake. Ron Burgundy og gjengen er beredt på en ny runde med ablegøyer og forhåpentligvis intense…"
 image: /wp-content/uploads/2012/05/original-620x350.jpg
 thumb: /assets/thumbs/2012-05-25-nyhhetsverten-er-klar-for-runde-2.jpg
 date: 2012-05-25T17:11:24+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/05/25/nyhhetsverten-er-klar-for-runde-2/
 categories:
-  - Nyheter
   - Trailere
-
+  - Nyheter
 ---
 **Mannen med den uimotståelige sjarmen er tilbake. Ron Burgundy og gjengen er beredt på en ny runde med ablegøyer og forhåpentligvis intense nyhetssendinger. Anchorman 2 kommer til norske kinoer i 2013.**
-
-<!--more-->
 
 <img class="alignnone size-large wp-image-3768" src="/wp-content/uploads/2012/05/original-620x350.jpg" alt="" width="620" height="350" />
 

@@ -1,5 +1,4 @@
 ---
-id: 8237
 title: Grensesprengende Les Misérables?
 description: "Les Misérables er en av de mest kjente franske musikalene gjennom tidene. Nå kommer det fram at all syngingen under filmen ble gjort live på sett. Ikke et…"
 image: /wp-content/uploads/2012/11/lginvwj4-620x413.jpg
@@ -10,7 +9,6 @@ layout: post
 permalink: /2012/11/29/grensesprengende-les-miserables/
 categories:
   - Nyheter
-  - Ukategorisert
 tags:
   - Aaron Tveit
   - Amanda Seyfried
@@ -28,10 +26,9 @@ tags:
   - Russell Crowe
   - Sacha Baron Cohen
   - Samatha Barks
-  - tom hooper
-
+  - Tom Hooper
 ---
-**Les Misérables er en av de mest kjente franske musikalene gjennom tidene. Nå kommer det fram at all syngingen under filmen ble gjort live på sett. Ikke et nytt fenomen, men kjempespennende!**<!--more-->
+**Les Misérables er en av de mest kjente franske musikalene gjennom tidene. Nå kommer det fram at all syngingen under filmen ble gjort live på sett. Ikke et nytt fenomen, men kjempespennende!**
 
 <img class="alignnone size-large wp-image-8239" src="/wp-content/uploads/2012/11/lginvwj4-620x413.jpg" alt="" width="620" height="413" />
 **Eddie Redmayne og Amanda Seyfried. FOTO: UIP**

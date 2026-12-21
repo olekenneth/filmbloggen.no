@@ -1,11 +1,10 @@
 ---
-id: 3767
 title: Uvanlig Superhelttrio
 description: "Ansvaret som følger med det å ha superkrefter og grensene for hva som tolkes som rettferdig oppførsel, er hva Josh Trank har valgt å fokusere på i denne…"
 image: /wp-content/uploads/2012/05/Chronicle11-620x438.jpg
 thumb: /assets/thumbs/2012-05-28-uvanlig-superhelttrio.jpg
 date: 2012-05-28T16:19:35+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/05/28/uvanlig-superhelttrio/
 categories:
@@ -22,17 +21,13 @@ tags:
   - Michael Kelly
 rating: 7
 movie: "Chronicle"
-
 ---
 **Ansvaret som følger med det å ha superkrefter og grensene for hva som tolkes som rettferdig oppførsel, er hva Josh Trank har valgt å fokusere på i denne uvanlige superheltfilmen.**
-****
 
-**<!--more-->Originaltittel:** Chronicle
-
-
-**Kategori:** Thriller/drama/sci-fi
-**Regi:** Josh Trank
-**Skuespillere:** Dane DeHaan, Alex Russell, Michael B. Jordan, Michael Kelly, Anna Wood, Ashley Hinshaw, Bo Petersen.
+**Originaltittel:** Chronicle  
+**Sjanger:** Thriller/drama/sci-fi  
+**Regi:** Josh Trank  
+**Skuespillere:** Dane DeHaan, Alex Russell, Michael B. Jordan, Michael Kelly, Anna Wood, Ashley Hinshaw, Bo Petersen.  
 **Spilletid:** 1 time og 24 minutter
 
 <img class="alignnone size-large wp-image-3800" src="/wp-content/uploads/2012/05/Chronicle11-620x438.jpg" alt="" width="620" height="438" />
@@ -51,5 +46,3 @@ Skuespillet og effektene er upåklagelige, det er klasse over innsatsen til den 
 Denne filmen følger etter sine forgjengere: Blair Witch Project, Cloverfield og Paranormal Activity. Den er etter min mening bedre enn sine inspirasjonskilder – den er fantasifull, original og reelt underholdende. Dette er den beste såkalte «found footage» filmen jeg har sett. Den gjør veldig mye bra, men den er dessverre ikke feilfri. Noen scener kunne vært annerledes, dog regien og redigeringen er superb. Alt i alt flotte effekter og godt skuespill fra en ung besetning, men historien vakler og stemningen er litt ujevn, hvilket gjør filmen litt svak.
 
 {% include youtube.html id="nGcwSDNFcsU" %}
-
-

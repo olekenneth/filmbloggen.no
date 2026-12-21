@@ -1,11 +1,10 @@
 ---
-id: 4916
 title: To timer med klisjè
 description: "«What to expect when you´re expecting» er en romantisk komedie fylt med klisjeer. Filmen prøver hardt å gi oss noe å le av, uten at vi helt oppnår de…"
 image: /wp-content/uploads/2012/07/kcfjrsu5-620x413.jpg
 thumb: /assets/thumbs/2012-07-06-to-timer-med-klisje.jpg
 date: 2012-07-06T17:40:33+00:00
-author: synne
+author: Synne
 layout: post
 permalink: /2012/07/06/to-timer-med-klisje/
 categories:
@@ -25,15 +24,15 @@ tags:
   - Rodrigo Santoro
 rating: 4
 movie: "What to expect when youre expecting"
-
 ---
-**«What to expect when you´re expecting» er en romantisk komedie fylt med klisjeer. Filmen prøver hardt å gi oss noe å le av, uten at vi helt oppnår de store latterkrampene. Spøkene blir gjentatt og handlingen blir dratt ut alt for lenge.**<!--more-->
+**«What to expect when you´re expecting» er en romantisk komedie fylt med klisjeer. Filmen prøver hardt å gi oss noe å le av, uten at vi helt oppnår de store latterkrampene. Spøkene blir gjentatt og handlingen blir dratt ut alt for lenge.**
 
-**Originaltittel:** What to expect
-**Kategori:** Komedie / Drama / Romantisk
-**Regi:** Kirk Jones
-**Skuespillere: **Cameron Diaz, Elizabeth Banks, Brooklyn Decker, Anna Kendrick, Jennifer Lopez, Rodrigo Santoro, Chris Rock, Amir Talai
-**Spilletid:** 1 time og 59 minutter
+**Originaltittel:** What to expect  
+**Sjanger:** Komedie / Drama / Romantisk  
+**Regi:** Kirk Jones  
+**Skuespillere:** Cameron Diaz, Elizabeth Banks, Brooklyn Decker, Anna Kendrick, Jennifer Lopez, Rodrigo Santoro, Chris Rock, Amir Talai  
+**Spilletid:** 1 time og 59 minutter
+
 <img class="alignnone size-large wp-image-4918" src="/wp-content/uploads/2012/07/kcfjrsu5-620x413.jpg" alt="" width="620" height="413" />
 _Foto: Nordisk Filmdistribusjon_
 

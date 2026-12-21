@@ -1,17 +1,15 @@
 ---
-id: 6888
 title: Store forventninger til Steven Spielbergs Lincoln
 description: "Oscarvinnerne Daniel Day-Lewis, Tommy Lee Jones og Sally Field har sentrale roller i Steven Spielbergs kommende storfilm Lincoln. Med slike skuespiller og…"
 image: /wp-content/uploads/2012/09/Lincoln-Daniel-Day-Lewisroom-620x412.jpg
 thumb: /assets/thumbs/2012-09-14-store-forhapninger-til-steven-spielbergs-lincoln.jpg
 date: 2012-09-14T16:52:47+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/09/14/store-forhapninger-til-steven-spielbergs-lincoln/
 categories:
-  - Nyheter
   - Trailere
-
+  - Nyheter
 ---
 **Oscarvinnerne Daniel Day-Lewis, Tommy Lee Jones og Sally Field har sentrale roller i Steven Spielbergs kommende storfilm Lincoln. Med slike skuespiller og med en såpass prestisjetung regissør bak prosjektet kan vi ikke gjøre annet enn å glede oss. Den kommer til norske kinoer 1. Februar 2013.**
 

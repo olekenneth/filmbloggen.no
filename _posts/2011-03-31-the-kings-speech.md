@@ -1,5 +1,4 @@
 ---
-id: 12
 title: 'The King’s Speech'
 description: "Klarer virkelig en film som handler om taleproblemer og som bygger egentlig kun opp til en ting, en tale, å underholde i to timer?"
 image: /wp-content/uploads/2011/03/the-kings-speech.jpg
@@ -18,16 +17,15 @@ tags:
   - Helena Bonham Carter
   - Richard Dixon
   - Robert Portal
-
 ---
 **Klarer virkelig en film som handler om taleproblemer og som bygger egentlig kun opp til en ting, en tale, å underholde i to timer?**
 
 [<img class="alignnone size-medium wp-image-9" src="/wp-content/uploads/2011/03/the-kings-speech.jpg?w=300" alt="" width="540" height="360" />](/wp-content/uploads/2011/03/the-kings-speech.jpg)
 
-**Kategori:** Drama
+**Sjanger:** Drama  
+**Regi:** Tom Hooper  
+**Skuespillere:** Colin Firth, Helena Bonham Carter, Geoffrey Rush, Derek Jacobi, Robert Portal, Richard Dixon.  
 **Spilletid:** 1 time og 58 minutter
-**Regissør:** Tom Hooper
-**Med:** Colin Firth, Helena Bonham Carter, Geoffrey Rush, Derek Jacobi, Robert Portal, Richard Dixon.
 
 I britisk og europeisk historie står den britiske kongen Georg VI (1895 – 1952) sterkt. Han ble konge i 1936, og ble et samlingspunkt og symbol for sitt land og sitt folk og den frie verden gjennom 2. verdenskrig.
 
@@ -43,6 +41,6 @@ Colin Firth har fått rollen som Kong George og han har på alle måter klart å
 
 Det er mye humor og fantastisk portretert. Jeg ble underholdt til det fulle i hvert eneste minutt og filmen gir et fantastisk innblikk i hvor vanskelig det må være å være konge – alle forventningene og ansvaret.
 
-Trailer kan ses [her](//www.youtube.com/watch?v=OAm7gRXFiRo).
+{% include youtube.html id="OAm7gRXFiRo" %}
 
 Jeg har forresten [presentert bloggen min](//bloggurat.net/minblogg/registrere/292fa2b47c41aee804e9cbba80e91ddb819dcffc) på Bloggurat.

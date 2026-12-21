@@ -1,5 +1,4 @@
 ---
-id: 1402
 title: Barnepiken
 description: "I Barnepiken følger vi Skeeter, Aibileen og Minny – tre veldig ulike og ekstraordinære kvinner i 60-tallets Mississippi som danner et usannsynlig vennskap…"
 image: /wp-content/uploads/2011/10/Barnepiken_219523o.jpg
@@ -25,22 +24,24 @@ tags:
   - Viola Davis
 rating: 8
 movie: "The Help"
-
 ---
-**I Barnepiken følger vi Skeeter, Aibileen og Minny – tre veldig ulike og ekstraordinære kvinner i 60-tallets Mississippi som danner et usannsynlig vennskap gjennom et hemmelig skriveprosjekt som bryter samfunnsmessige regler og setter dem alle i fare.<!--more-->**
+**I Barnepiken følger vi Skeeter, Aibileen og Minny – tre veldig ulike og ekstraordinære kvinner i 60-tallets Mississippi som danner et usannsynlig vennskap gjennom et hemmelig skriveprosjekt som bryter samfunnsmessige regler og setter dem alle i fare.**
 
-**Originaltittel:** The Help
-**Sjanger:** Drama
-**Lengde:** 2t 26 min
-**Regi:** Tate Taylor
-**Manus:** Tate Taylor
-**Med:** Emma Stone, Bryce Dallas Howard, Mike Vogel, Sissy Spacek, Allison Janney, Jessica Chastain, Chris Lowell, Viola Davis, Anna Camp, Cicely Tyson, Leslie Jordan og Aunjanue Ellis
+**Originaltittel:** The Help  
+**Sjanger:** Drama
 
-<img class="size-full wp-image-1403 alignnone" src="/wp-content/uploads/2011/10/Barnepiken_219523o.jpg" alt="" width="600" height="400" /><br /> Barnepiken tar opp et viktig tema om raseskillet i sørstatene på 60-tallet. Historien følger Skeeter som er en ung lovende skribent. Hun drømmer om å bli forfatter og journalist, og får sin første jobb hos Jackson Journal, for å svare på spørsmål om husstell og rengjøring. Hun vet ikke mye om dette, så hun søker råd hos sin venninnes hushjelp Aibileen.
+**Lengde:** 2t 26 min
 
-Skeeter er den rake motsetningen fra resten av overklassen, og er interessert i å fortelle hushjelpenes historie; hvordan det er å oppdra hvite barn, samtidig som deres egne barn blir oppdratt av noen andre. Hun skriver historien til Aibileen og Minny, og går etterhvert løs på historiene til et titalls svarte hushjelper, som etter mye overtalelse blir med på revolusjonen.
+**Regi:** Tate Taylor  
+**Manus:** Tate Taylor  
+**Skuespillere:** Emma Stone, Bryce Dallas Howard, Mike Vogel, Sissy Spacek, Allison Janney, Jessica Chastain, Chris Lowell, Viola Davis, Anna Camp, Cicely Tyson, Leslie Jordan og Aunjanue Ellis
 
-Filmen inneholder sterke og stødige karakterer, den har mye alvor, men også en hel del humor. Filmen er kanskje en 70-talls stereotype, men den er på mange måter også helt unik. I tillegg til å more seg, så lærer man også utrolig mye av denne filmen, og den har noen reale kvinnfolk i seg. De er tøffe, modige og samtidig sårbare og redde.
+<img class="size-full wp-image-1403 alignnone" src="/wp-content/uploads/2011/10/Barnepiken_219523o.jpg" alt="" width="600" height="400" />  
+Barnepiken tar opp et viktig tema om raseskillet i sørstatene på 60-tallet. Historien følger Skeeter som er en ung lovende skribent. Hun drømmer om å bli forfatter og journalist, og får sin første jobb hos Jackson Journal, for å svare på spørsmål om husstell og rengjøring. Hun vet ikke mye om dette, så hun søker råd hos sin venninnes hushjelp Aibileen.
+
+Skeeter er den rake motsetningen fra resten av overklassen, og er interessert i å fortelle hushjelpenes historie; hvordan det er å oppdra hvite barn, samtidig som deres egne barn blir oppdratt av noen andre. Hun skriver historien til Aibileen og Minny, og går etterhvert løs på historiene til et titalls svarte hushjelper, som etter mye overtalelse blir med på revolusjonen.
+
+Filmen inneholder sterke og stødige karakterer, den har mye alvor, men også en hel del humor. Filmen er kanskje en 70-talls stereotype, men den er på mange måter også helt unik. I tillegg til å more seg, så lærer man også utrolig mye av denne filmen, og den har noen reale kvinnfolk i seg. De er tøffe, modige og samtidig sårbare og redde.
 
 Castinga til filmen er perfekt og det er vanvittige prestasjoner av Emma Stone, Jessica Chastain, Sissy Spacek og Octavia Spencer. Personlig kunne jeg ikke ha funnet bedre personer som passer bedre. Det er så mange dype og gode karakterer i filmen at det krever gode skuespillere. Det har Barnepiken.
 

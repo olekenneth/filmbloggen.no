@@ -1,16 +1,15 @@
 ---
-id: 1948
 title: India på kryss og tvers
 description: "Tre brødre drar på en spirituell reise gjennom India for å knytte nye bånd slik at de igjen kan bli de brødrene de en gang var."
 image: /wp-content/uploads/2012/01/the_darjeeling_limited_movie_image_adrien_brody__jason_schwartzman_and_owen_wilson__1_.jpg
 thumb: /assets/thumbs/2012-01-23-india-pa-kryss-og-tvers.jpg
 date: 2012-01-23T14:10:58+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/01/23/india-pa-kryss-og-tvers/
 categories:
-  - Eventyr
   - Komedie
+  - Eventyr
 tags:
   - Adrien Brody
   - Amara Karan
@@ -20,17 +19,15 @@ tags:
   - Owen Wilson
 rating: 7
 movie: "The Darjeeling Limited"
-
 ---
-**Tre brødre drar på en spirituell reise gjennom India for å knytte nye bånd slik at de igjen kan bli de brødrene de en gang var. **
+**Tre brødre drar på en spirituell reise gjennom India for å knytte nye bånd slik at de igjen kan bli de brødrene de en gang var.**
 
-**<!--more-->Originaltittel:** The Darjeeling Limited
-
-
-**Kategori:** Eventyr/komedie
-**Regi:** Wes Anderson
-**Skuespillere:** Owen Wilson, Jason Schwartzman, Adrien Brody, Bill Murray, Amara Karan, Anjelica Huston.
+**Originaltittel:** The Darjeeling Limited  
+**Sjanger:** Eventyr/komedie  
+**Regi:** Wes Anderson  
+**Skuespillere:** Owen Wilson, Jason Schwartzman, Adrien Brody, Bill Murray, Amara Karan, Anjelica Huston.  
 **Spilletid:** 1 time og 31 minutter
+
 <img class="alignnone size-full wp-image-1994" src="/wp-content/uploads/2012/01/the_darjeeling_limited_movie_image_adrien_brody__jason_schwartzman_and_owen_wilson__1_.jpg" alt="THE DARJEELING LIMITED" width="600" height="399" />
 Wes Anderson har laget «The Life Aquatic with Steve Zissou» og «The Royal Tenenbaums», to filmer som etter min mening er litt snodige, men på en god måte. Regissøren lager et så interessant univers at det nesten er umulig å ikke like det. Alle detaljer ved miljøet i filmene er godt gjennomtenkt og smart iverksatt. Karakterene er også veldig oppfinnsomt konstruert, og hver og en av dem er like likandes. Filmen «Moonrise Kingdom» kommer i 2012, og den kan vi med god samvittighet glede oss til.
 

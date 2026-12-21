@@ -1,5 +1,4 @@
 ---
-id: 404
 title: En krigerprest!
 description: "En helt OK film med Paul Bettany som en krigerprest som beskytter menneskeheten mot vampyrene."
 image: /wp-content/uploads/2011/06/priest1-620x413.jpg
@@ -19,15 +18,15 @@ tags:
   - Maggie Q
   - Paul Bettany
   - Scott Charles Stewart
-
 ---
-****En helt OK film med Paul Bettany som en krigerprest som beskytter menneskeheten mot vampyrene.
+En helt OK film med Paul Bettany som en krigerprest som beskytter menneskeheten mot vampyrene.
 [<img class="alignnone size-large wp-image-612" title="priest riktig" src="/wp-content/uploads/2011/06/priest1-620x413.jpg" alt="" width="620" height="413" />](/wp-content/uploads/2011/06/priest1.jpg)
-Originaltittel:**** Priest****
-Kategori:**** Action**
-**Spilletid:**** 1 time og 28 minutter**
-**Regissør:**** Scott Charles Stewart
-**Med:** Paul Bettany, Cam Gigandet, Karl Urban, Maggie Q, Lily Collins, Christopher Plumme
+
+**Originaltittel:** Priest  
+**Sjanger:** Action  
+**Regi:** Scott Charles Stewart  
+**Skuespillere:** Paul Bettany, Cam Gigandet, Karl Urban, Maggie Q, Lily Collins, Christopher Plumme  
+**Spilletid:** 1 time og 28 minutter
 
 Priest handler om den legendariske krigerpresten (Paul Bettany) fra forrige vampyrkrig. Han lever nå i skjul blant de undertrykte menneskene bak murene i dystopiske byer regjert av kirken. Da hans niese (Lily Collins) blir bortført av en morderisk vampyrgjeng, bryter Priest sitt hellige løfte og legger ut på en besettende jakt for å finne henne før niesen blir til en vampyr. Med seg på toktet får han niesens kjæreste (Cam Gigandet), en skyteglad sheriff.
 

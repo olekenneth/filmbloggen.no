@@ -1,5 +1,4 @@
 ---
-id: 5582
 title: En verdig konklusjon av Batman-trilogien
 description: "Det har vært umulig å overse at The Dark Knight Rises hadde Norgespremiere forrige uke. Her vurderer jeg Christopher Nolans store filmepos som helhetlig…"
 image: /wp-content/uploads/2012/07/9-620x310.jpg
@@ -9,15 +8,15 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/07/31/en-verdig-konklusjon-av-batman-trilogien/
 categories:
-  - Action
   - Anmeldelser
-  - Artikler
+  - Action
   - Drama
-  - Eventyr
   - Thriller
+  - Eventyr
+  - Artikler
 tags:
   - Anne Hathaway
-  - batman
+  - Batman
   - Christian Bale
   - Christopher Nolan
   - Gary Oldman
@@ -28,11 +27,11 @@ tags:
   - Morgan Freeman
   - The Dark Knight Rises
   - Tom Hardy
-
 ---
-**Det har vært umulig å overse at The Dark Knight Rises hadde Norgespremiere forrige uke. Her vurderer jeg Christopher Nolans store filmepos som helhetlig filmunderholdning og verdig konklusjon for den publikums- og kritikerroste Batman-trilogien.<!--more-->**
+**Det har vært umulig å overse at The Dark Knight Rises hadde Norgespremiere forrige uke. Her vurderer jeg Christopher Nolans store filmepos som helhetlig filmunderholdning og verdig konklusjon for den publikums- og kritikerroste Batman-trilogien.**
 
-<img class="alignnone size-large wp-image-5583" src="/wp-content/uploads/2012/07/9-620x310.jpg" alt="" width="620" height="310" /></a><a href="//filmbloggen.net/2012/07/31/en-verdig-konklusjon-av-batman-trilogien/dark-knight-rises-7/" rel="attachment wp-att-5588"><br /> _Foto/Copyright: SF Norge AS_
+<img class="alignnone size-large wp-image-5583" src="/wp-content/uploads/2012/07/9-620x310.jpg" alt="" width="620" height="310" /></a><a href="//filmbloggen.net/2012/07/31/en-verdig-konklusjon-av-batman-trilogien/dark-knight-rises-7/" rel="attachment wp-att-5588">  
+_Foto/Copyright: SF Norge AS_
 
 **PS! Denne teksten inneholder spoilere fra alle tre filmene. Du er advart!**
 
@@ -44,25 +43,17 @@ Det var ikke bare Batman som pensjonerte seg, men også mannen under masken; Den
 
 **For meg er det viktig å presisere at Batman og Bruce Wayne på mange måter står som egne karakterer i Christopher Nolans trilogi, spesielt her i den siste.** Vi får se Bruce Wayne i sin høyklassestatus hvor han later interesse for forskjellige sammenkomster en forventes å møte opp på for å holde på en annen maske. I The Dark Knight ser vi dette i en av filmens beste scener, like før Jokeren kaster Rachel ut vinduet, og i The Dark Knight Rises ser vi dette når han vil vite mer om Selina Kyle. Det er flere eksempler å komme med på dette punktet, men jeg vil heller fokusere på hvor mye personlighet Wayne blir tildelt i den siste filmen. Den siste filmen er mye mer et episk krigsdrama enn det er en Batman-film, noe jeg personlig syntes fungerer godt til Nolans ultra dystre fremtoning.
 
-<div id="attachment_5588" style="width: 630px" class="wp-caption alignnone">
-  <img class="size-large wp-image-5588" src="/wp-content/uploads/2012/07/18-1-620x310.jpg" alt="Illustrer min idé om at Batman og Bruce Wayne er to forskjellige karakterer" width="620" height="310" />
+<img class="size-large wp-image-5588" src="/wp-content/uploads/2012/07/18-1-620x310.jpg" alt="Illustrer min idé om at Batman og Bruce Wayne er to forskjellige karakterer" width="620" height="310" />
 
-  <p class="wp-caption-text">
-    Illustrerer min idé om at Batman og Bruce Wayne er to forskjellige karakterer
-  </p>
-</div>
+Illustrerer min idé om at Batman og Bruce Wayne er to forskjellige karakterer
 
 Batman (i kostyme) har ikke så alt for mye tid på skjermen, men det har Bruce Wayne. Vi får se ham nedslit og livløs i starten av filmen, hvor han sakte reiser seg tilbake til de sosiale og respekterte rammene. Senere i filmen blir vi vitne til en personlig og sterk rekonstruksjon av Waynes fysiske og psykiske styrke etter Bane knekker ryggen hans og kaster ham i ”hullet”. Her får vi se hvor ødelagt mannen egentlig er, når Bane uttaler at den eneste grunnen til at Wayne ikke får dø er fordi han ønsker det. Vi blir minnet på hans depressive sørgmodighet som lett kan glemmes under de velkonstruerte action sekvensene som tar plass mellom introduksjonen og den tredje akten (fengselet). Så blir han født på ny. Den gamle mannen i sidecella sier at det ikke er modig å ønske døden velkommen, han sier at Wayne må kjenne på dødsangsten for å kunne gjøre det han vil: Redde Gotham fra Banes stålgrep.
 
 **Også i scenen hvor Marion Cotillards karakter viser sine ekte farger blir et sterkt Bruce Wayne-øyeblikk, selv om det er Batman som er avbildet på skjermen.** Når Talia – den første kvinnelige personen Wayne slapp inn i livet etter Rachel – kjører kniven inn i ryggen på ham hører vi ikke Batmans ultra maskuline brølestemme, men Wayne sitt håpløse skrik og hulk, og det er en sjokkert Wayne som fordøyer det som skjedde, ikke en analytisk Batman. Jeg har hørt mye kritikk ovenfor den scenen, men for meg er det en av de få scenene som viser at begge identitetene til vår protagonist er like viktig og at Batman ikke kan overleve uten Waynes psykiske styrke og moralkompass.
 
-<div id="attachment_5584" style="width: 630px" class="wp-caption alignnone">
-  <img class="size-large wp-image-5584" src="/wp-content/uploads/2012/07/10-620x310.jpg" alt="Bruce Wayne er tilbake i det sosiale høyklasselivet for å danse med katten" width="620" height="310" />
+<img class="size-large wp-image-5584" src="/wp-content/uploads/2012/07/10-620x310.jpg" alt="Bruce Wayne er tilbake i det sosiale høyklasselivet for å danse med katten" width="620" height="310" />
 
-  <p class="wp-caption-text">
-    Bruce Wayne er tilbake i det sosiale høyklasselivet for å danse med katten
-  </p>
-</div>
+Bruce Wayne er tilbake i det sosiale høyklasselivet for å danse med katten
 
 Talia derimot blir en av filmens svakere karakterer. Introduksjonen tyder til at også hun bærer forskjellige identiteter og Nolan hinter kanskje litt for mye om han ønsket en sjokkeffekt på slutten. Jeg var en av dem som ikke visste noe om Talia-ryktene før jeg gikk inn i filmen, men det var ikke vanskelig å se at denne dama ikke var til å stole på. Marion Cotillard gjorde jobben sin godt, men det var nok manuset sin skyld at hun ikke ble ordentlig karakterisert.
 
@@ -72,13 +63,9 @@ En av de tingene som var i alles tanker på forhånd av The Dark Knight Rises va
 
 **De forskjellige talene Bane holdt rundt om i Gotham var også veldig sterk, og var de første assosiasjonene til forskjellige krigsfilmer hvor helten – i dette tilfellet skurken – gir en motiverende eller ekte tale som kommer direkte fra hjertet.** Når Bane stiller seg utenfor Gotham-fengselet for å avsløre hemmeligheten om Harvey Dent gjør han det med slik intensitet og innlevelse at det er til å føle på stemningen rundt ham. Og med Banes stemme, som jeg ser på som en blanding av Sean Connery og Optimus Prime er helt vidunderlig passende. Den er så fremmed for oss dødelige, som gjør at Bane blir forsterket som et trusselbilde.
 
-<div id="attachment_5587" style="width: 630px" class="wp-caption alignnone">
-  <img class="size-large wp-image-5587" src="/wp-content/uploads/2012/07/17-1-620x310.jpg" alt="Bane gjør sitt nærvær kjent for Gotham" width="620" height="310" />
+<img class="size-large wp-image-5587" src="/wp-content/uploads/2012/07/17-1-620x310.jpg" alt="Bane gjør sitt nærvær kjent for Gotham" width="620" height="310" />
 
-  <p class="wp-caption-text">
-    Bane gjør sitt nærvær kjent for Gotham
-  </p>
-</div>
+Bane gjør sitt nærvær kjent for Gotham
 
 Den kritikken jeg så vidt nevnte ovenfor Talia-avsløringen er at Bane blir diskvalifisert som et ekte trusselbilde og at alt han har gjort gjennom filmen blir tilintetgjort som smarte og personlige handlinger. Han er liksom bare Talias livvakt som følger hennes ordre. Men jeg er ganske sikker på at Bane har fått veldig stor frihet i sitt arbeid, for når alt kommer til alt har han bare gjort det The Joker aldri klarte: Skape fullstendig kaos i hele Gotham, hvor også høyklassen blir dradd ned i sumpen. Han viser også at Talia ikke har full kontroll på ham når han uttaler at både han og Batman vet at han må drepe ham nå, og at Batman bare må forestille seg atomeksplosjonen. Bane er sint og vil ta hevn på personen som skadet ham. Selvsagt skjer ikke dette da Catwoman skyter ham veggimellom med Bat-sykkelen.
 

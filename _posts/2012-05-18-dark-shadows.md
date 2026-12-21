@@ -1,5 +1,4 @@
 ---
-id: 3542
 title: Mørke skygger med tynn historie
 description: "Selv om Dark Shadows er en fryd for øyet, har den flere hull i historien. Men filmen er faktisk basert på en TV- serie med over 1200 episoder."
 image: /wp-content/uploads/2012/05/ds.jpg
@@ -12,19 +11,18 @@ categories:
   - Anmeldelser
   - Komedie
 tags:
-  - dark shadows
+  - Dark Shadows
   - Johnny Depp
-  - tim burton
+  - Tim Burton
 rating: 5
 movie: "Dark Shadows"
-
 ---
-**Selv om Dark Shadows er en fryd for øyet, har den flere hull i historien. Men filmen er faktisk basert på en TV- serie med over 1200 episoder.<!--more-->**
+**Selv om Dark Shadows er en fryd for øyet, har den flere hull i historien. Men filmen er faktisk basert på en TV- serie med over 1200 episoder.**
 
-**Originaltittel:** Dark Shadows
-**Kategori:** Fantasykomedie
-**Regi:** Tim Burton
-**Skuespillere:** Johnny Depp, Michelle Pfeiffer, Helena Bonham Carter, Eva Green.
+**Originaltittel:** Dark Shadows  
+**Sjanger:** Fantasykomedie  
+**Regi:** Tim Burton  
+**Skuespillere:** Johnny Depp, Michelle Pfeiffer, Helena Bonham Carter, Eva Green.  
 **Spilletid:** 1 time og 53 minutter
 
 <img class="size-full wp-image-3543 alignnone" src="/wp-content/uploads/2012/05/ds.jpg" alt="" width="620" height="349" />

@@ -1,5 +1,4 @@
 ---
-id: 227
 title: Hjelp, vi er publikum!
 description: "Ja, det var faktisk en tanke som streifet meg mens jeg satt i salen på Klingenberg Kino. (Anmeldelse av Hjelp, vi er russ!)"
 image: /wp-content/uploads/2011/04/hjelp-vi-er-russ-1024x682.jpg
@@ -22,19 +21,18 @@ tags:
   - Kristoffer Gustavsen
   - Kristoffer Joner
   - Marte Aunemo
-  - norsk
+  - Norsk
   - Vinh Duy Nguyen
-
 ---
 **Ja, det var faktisk en tanke som streifet meg mens jeg satt i salen på Klingenberg Kino.**
 (Anmeldelse av Hjelp, vi er russ!)
 [<img class="alignnone size-large wp-image-229" title="hjelp vi er russ" src="/wp-content/uploads/2011/04/hjelp-vi-er-russ-1024x682.jpg" alt="" width="620" height="412" />](/wp-content/uploads/2011/04/hjelp-vi-er-russ.jpg)
 
-**Originaltittel:** Hjelp, vi er russ!****
-Kategori:**** Komedie**
-**Spilletid:**** 1 time og 32 minutter**
-**Regissør:**** Kenneth Olaf Hjellum**
-Med:** Erlend Bentesønn Fougner<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Bjørnar Nilsen Øksenvåg<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Marte Aunemo<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Even Vesterhus<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Kristi-Helene Engeberg<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Kristoffer Gustavsen<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Vinh Duy Nguyen<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Kristoffer Joner<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Are Kalvø<span style="color: #000000;"><span style="font-family: ArialMT,sans-serif;"><span style="font-size: small;">, </span></span></span>Aslag Guttormsgaard
+**Originaltittel:** Hjelp, vi er russ!  
+**Sjanger:** Komedie  
+**Regi:** Kenneth Olaf Hjellum  
+**Skuespillere:** Erlend Bentesønn Fougner, Bjørnar Nilsen Øksenvåg, Marte Aunemo, Even Vesterhus, Kristi-Helene Engeberg, Kristoffer Gustavsen, Vinh Duy Nguyen, Kristoffer Joner, Are Kalvø, Aslag Guttormsgaard  
+**Spilletid:** 1 time og 32 minutter
 
 Fredag 15. april hadde filmen «Hjelp, vi er russ!» premiere, og det var duket for fest på Klingenberg kino. Og selv om det var mye festing på lerretet, var det lite å feire for.
 

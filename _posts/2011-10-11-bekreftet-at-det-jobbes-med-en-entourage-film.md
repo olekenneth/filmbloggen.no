@@ -1,5 +1,4 @@
 ---
-id: 1377
 title: Bekreftet at det jobbes med en Entourage-film
 description: "Dette er nå bekreftet både av produsent Mark Wahlberg og av skuespiller Jeremy Piven som spiller Ari Gold i serien. Etter åtte suksessfulle sesonger var…"
 image: /wp-content/uploads/2011/10/entourage-entourage-124106_1024_768_20110729021555-620x465.jpg
@@ -10,7 +9,6 @@ layout: post
 permalink: /2011/10/11/bekreftet-at-det-jobbes-med-en-entourage-film/
 categories:
   - Komedie
-
 ---
 **Dette er nå bekreftet både av produsent Mark Wahlberg og av skuespiller Jeremy Piven som spiller Ari Gold i serien.
 <img class="alignnone size-large wp-image-1382" src="/wp-content/uploads/2011/10/entourage-entourage-124106_1024_768_20110729021555-620x465.jpg" alt="" width="620" height="465" />

@@ -1,5 +1,4 @@
 ---
-id: 1715
 title: 'Film For Faen: Ladder 49'
 description: "Ladder 49 er en utrolig god skildring av brannmenns hverdager, hvordan det er blant gutta på stasjonen, og ikke minst hvordan det er hjemme."
 image: /wp-content/uploads/2011/11/ladder-49-9-620x413.jpg
@@ -13,16 +12,17 @@ categories:
   - Drama
 rating: 10
 movie: "Ladder 49"
-
 ---
 **Ladder 49 er en utrolig god skildring av brannmenns hverdager, hvordan det er blant gutta på stasjonen, og ikke minst hvordan det er hjemme.**
 
-**Originaltittel:** Ladder 49
-**Sjanger:** Action/drama
-**Lengde:** 1 t 55 min
-**Regi:** Jay Russel
-**Manus:** Lewis Colick
-**Med:**** **John Travolta, Joaquin Phoenix, Jay Hernandez, Morris Chestnut, Robert Patrick, Balthazar Getty, Jacinda Barrett, Billy Burke, Tim Guinee, Kevin Daniels og Kevin Chapman
+**Originaltittel:** Ladder 49  
+**Sjanger:** Action/drama
+
+**Lengde:** 1 t 55 min
+
+**Regi:** Jay Russel  
+**Manus:** Lewis Colick  
+**Skuespillere:** John Travolta, Joaquin Phoenix, Jay Hernandez, Morris Chestnut, Robert Patrick, Balthazar Getty, Jacinda Barrett, Billy Burke, Tim Guinee, Kevin Daniels og Kevin Chapman
 
 <img class="alignnone size-large wp-image-1717" src="/wp-content/uploads/2011/11/ladder-49-9-620x413.jpg" alt="" width="620" height="413" />
 

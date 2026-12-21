@@ -1,5 +1,4 @@
 ---
-id: 298
 title: 'Fra skuffen: Bang Bang You’re Dead'
 description: "Denne uka har jeg valgt en av de mest ekte og følelsesladde filmene som noensinne er lagd."
 image: /wp-content/uploads/2011/05/ben-in-bang-bang-you-re-dead-e1310643186716.jpg
@@ -18,17 +17,15 @@ tags:
   - Tom Cavanagh
 rating: 9
 movie: "Bang Bang You're Dead"
-
 ---
-**Denne uka har jeg valgt en av de mest ekte og følelsesladde  filmene som noensinne er lagd.![](//filmbloggen.net/wp-includes/js/tinymce/plugins/wordpress/img/trans.gif)<!--more-->
+**Denne uka har jeg valgt en av de mest ekte og følelsesladde  filmene som noensinne er lagd.!
 
+**Originaltittel:** Bang Bang You’re Dead  
+**Sjanger:** Drama/Thriller  
+**Regi:** Guy Ferland  
+**Skuespillere:** Tom Cavanagh, Ben Foster og Randy Harrison  
+**Spilletid:** 1 time og 29 minutter
 
-**
-Originaltittel: ****Bang Bang You’re Dead****
-Kategori:** **Drama/Thriller**
-**Spilletid:** **1 time og 29 minutter**
-**Regissør: ****Guy Ferland**
-**Med: ****Tom Cavanagh, Ben Foster og Randy Harrison**
 ** [<img src="/wp-content/uploads/2011/05/ben-in-bang-bang-you-re-dead-e1310643186716.jpg" alt="" width="619" height="453" />](/wp-content/uploads/2011/05/ben-in-bang-bang-you-re-dead-e1310643186716.jpg)
 
 Det verste jeg vet om er å få spørsmålet om hva mitt favorittfilm er. Det er jo så sinnsykt mange kandidater og så mange som jeg elsker av helt forskjellige grunner, men om jeg blir tvunget til det så ender som regel alltid opp med Bang Bang You’re Dead. Jeg skal prøve å forklare hvorfor (det man som regel gjør i en anmeldelse?). Jeg starter som jeg pleier å gjøre med handlingen.
@@ -40,6 +37,3 @@ Dette er et tema som jeg tror alltid kommer til å være aktuelt og noe vi aldri
 Filmen starter når Trevor kommer tilbake på skolen og han starter sin harde kamp tilbake til en normal tilværelse. Det som virkelig får filmen opp enda et nivå er at ingen av karakterene har helt feil eller helt rett. Det er ingen svart/hvitt skille, bare masse gråsone. Man skjønner hver eneste karakter på hver sin måte. De som mobber gjør det fordi det er lettere enn å se på seg selv, de som blir mobbet og truer med vold ser på det som sin eneste utvei, lærerne er litt naive men mener det godt. Trevors foreldre vil han alt godt, men er blitt redde for han.
 
 Det er høy kvalitet på skuespillerne i filmen, og flere kommer nok til å kjenne igjen flere av karakterne. Dette er en film med et vanvittig tema og det jeg digger med den er rett og slett at den har så mange muligheter til å lage klisjèer og en «happy-ending» med tanke på at dette ikke er en film som er basert på en sann historie. Men den føles som om den er det. Dette er en film av høy kvalitet og alle bør se den og tenke ekstra over hva du gjør mot andre mennesker.
-
-**
-**

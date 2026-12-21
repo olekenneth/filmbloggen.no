@@ -1,24 +1,20 @@
 ---
-id: 2910
 title: Filmer i Påsken
 description: "Påskeferien er i full gang og her er et utdrag av alle filmene du kan se på kino denne uka:"
 date: 2012-04-02T16:12:04+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/04/02/filmer-i-pasken/
 categories:
   - Nyheter
-  - Ukategorisert
 ---
-**Påskeferien er i full gang og her er et utdrag av alle filmene du kan se på kino denne uka:<!--more-->**
+**Påskeferien er i full gang og her er et utdrag av alle filmene du kan se på kino denne uka:**
 
 **Iron sky** – premiere på onsdag (4.4)
 
 Denne filmen har vært en snakkis blant folk, og setter handlingen sin til slutten av andre verdenskrig da naziene tydeligvis gjør et vitenskapelig gjennombrudd og rømmer fra jorda etter nederlaget.
 
 {% include youtube.html id="Py_IndUbcxc" %}
-
-
 
 **American pie: reunion** – premiere på onsdag (4.4)
 
@@ -58,14 +54,12 @@ _The Best Exotic Marigold Hotel_
 
 _[John Carter](//wp.me/p1HlbS-Jl)_
 
-[_Kompani Orheim _
+[_Kompani Orheim _
 ](//wp.me/p1HlbS-IC)  __
 
 _Hamilton_
- __
 
 _The Devil Inside_
- __
 
 _Star wars 3D_
 
@@ -83,7 +77,3 @@ Lille speil på veggen der (mirror mirror)
 Lorax – skogens vokter
 
 Pus med støvler
-
-
-
-

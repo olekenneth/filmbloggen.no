@@ -1,5 +1,4 @@
 ---
-id: 190
 title: 'Ukas Idrettsfilm #2: Remember the Titans'
 description: "Denne uka hadde jeg ikke noe annet valg, jeg måtte velge en av mine favorittfilmer gjennom tidene, Remember the Titans!"
 image: /wp-content/uploads/2011/04/remember-the-titans-1024x511.jpg
@@ -19,18 +18,16 @@ tags:
   - Ryan Hurst
   - Will Patton
   - Wood Harris
-
 ---
-**Denne uka hadde jeg ikke noe annet valg, jeg måtte velge en av mine favorittfilmer gjennom tidene, Remember the Titans!****
-**
+**Denne uka hadde jeg ikke noe annet valg, jeg måtte velge en av mine favorittfilmer gjennom tidene, Remember the Titans!
 
 [<img class="alignnone size-large wp-image-249" title="remember the titans" src="/wp-content/uploads/2011/04/remember-the-titans-1024x511.jpg" alt="" width="620" height="309" />](/wp-content/uploads/2011/04/remember-the-titans.jpg)
 
-**Originaltittel:** Remember the Titans**
-Kategori:** Drama/Sport
+**Originaltittel:** Remember the Titans  
+**Sjanger:** Drama/Sport  
+**Regi:** Boaz Yakin  
+**Skuespillere:** Denzel Washington, Will Patton, Wood Harris, Ryan Hurst  
 **Spilletid:** 1 time og 53 minutter
-**Regissør:** Boaz Yakin
-**Med:** Denzel Washington, Will Patton, Wood Harris, Ryan Hurst
 
 Jeg vet at jeg har valgt ut veldig kjente filmer så langt i denne artikkelserien, men jeg kunne ikke dy meg rett og slett på grunn av hvor sykt konge denne filmen er. Remember the Titans baserer seg på en sann historie fra Alexandria, Virginia, i 1971. Myndighetene bestemmer at svarte og hvite skal blandes, de skal gå på samme skole – de skal spille på samme fotballag. Den hvite dyktige – og meget populære – trener Yoast (Will Patton) må finne seg i å bli hjelpetrener under den afroamerikanske trener Boone (Denzel Washington). Bare det skaper vel nok problemer?
 

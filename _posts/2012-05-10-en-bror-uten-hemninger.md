@@ -1,11 +1,10 @@
 ---
-id: 3268
 title: En bror uten hemninger
 description: "Den har utvilsomt sine øyeblikk, men de kommer sjelden og man skulle helst ønske at det komiske ble prioritert framfor det traurige dramaet."
 image: /wp-content/uploads/2012/05/Paul-Rudd-My-Idiot-Brother-620x411.jpg
 thumb: /assets/thumbs/2012-05-10-en-bror-uten-hemninger.jpg
 date: 2012-05-10T15:33:08+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/05/10/en-bror-uten-hemninger/
 categories:
@@ -23,16 +22,13 @@ tags:
   - Zooey Deschanel
 rating: 6
 movie: "Our Idiot Brother"
-
 ---
 **Den har utvilsomt sine øyeblikk, men de kommer sjelden og man skulle helst ønske at det komiske ble prioritert framfor det traurige dramaet.**
 
-**<!--more-->Originaltittel:** Our idiot brother
-
-
-**Kategori:** Dramakomedie
-**Regi:** Jesse Peretz
-**Skuespillere:** Paul Rudd, Elisabeth Banks, Zooey Deschanel, Emily Mortimer, Steve Coogan, Adam Scott, Rashida Jones, T.J. Miller.
+**Originaltittel:** Our idiot brother  
+**Sjanger:** Dramakomedie  
+**Regi:** Jesse Peretz  
+**Skuespillere:** Paul Rudd, Elisabeth Banks, Zooey Deschanel, Emily Mortimer, Steve Coogan, Adam Scott, Rashida Jones, T.J. Miller.  
 **Spilletid:** 1 time og 30 minutter
 
 <img class="alignnone size-large wp-image-3309" src="/wp-content/uploads/2012/05/Paul-Rudd-My-Idiot-Brother-620x411.jpg" alt="" width="620" height="411" />

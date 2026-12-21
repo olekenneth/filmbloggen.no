@@ -1,5 +1,4 @@
 ---
-id: 6793
 title: Disse har vunnet Kon-Tiki billetter!
 description: "Disse to har vunnet to kinobilletter til Kon-Tiki hver!"
 image: /wp-content/uploads/2012/08/kontiki-620x413.jpg
@@ -10,10 +9,8 @@ layout: post
 permalink: /2012/09/04/disse-har-vunnet-kon-tiki-billetter/
 categories:
   - Konkurranser
-
 ---
-**Disse to har vunnet to kinobilletter til Kon-Tiki hver!**<!--more-->
-
+**Disse to har vunnet to kinobilletter til Kon-Tiki hver!**
 
 <img class="alignnone size-large wp-image-6435" src="/wp-content/uploads/2012/08/kontiki-620x413.jpg" alt="" width="620" height="413" />
 Noe forsinket er vinnerne av Kon-Tiki konkurransen kåret. Riktige svar på spørsmålene er:
@@ -34,6 +31,6 @@ _**– Bandidas er riktig svar**_
 – Kon-Tiki
 
 Vinnerne er:
-Veronica Pedersen og Margrethe K. Johnsen. Gratulerer!
+Veronica Pedersen og Margrethe K. Johnsen. Gratulerer!
 
-Følg oss på [Facebook](//www.facebook.com/Filmbloggen) og [twitter](//www.twitter.com/Filmbloggen).
+Følg oss på [Facebook](//www.facebook.com/Filmbloggen) og [twitter](//www.twitter.com/Filmbloggen).

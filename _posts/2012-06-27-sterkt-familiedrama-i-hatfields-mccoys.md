@@ -1,5 +1,4 @@
 ---
-id: 4388
 title: 'Sterkt familiedrama i Hatfields & McCoys'
 description: "Hatfields & McCoys er en episk mini-serie på tre episoder som skildrer en av Amerikas største og mest gjenkjennelige familiefeider gjennom tidene.Dette er…"
 image: /wp-content/uploads/2012/06/matt-barr-kevin-costner-hatfields-mccoys-4-for-blog-copy.jpeg
@@ -10,11 +9,11 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/06/27/sterkt-familiedrama-i-hatfields-mccoys/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Drama
-  - Romantisk
   - Thriller
+  - Romantisk
   - TV
 tags:
   - Bill Paxton
@@ -22,14 +21,13 @@ tags:
   - Kevin Costner
   - Westeren
 rating: 9
-
 ---
-**_Hatfields & McCoys_ er en episk mini-serie på tre episoder som skildrer en av Amerikas største og mest gjenkjennelige familiefeider gjennom tidene.Dette er ekstravagant TV uten sidestykke.<!--more-->**
+**_Hatfields & McCoys_ er en episk mini-serie på tre episoder som skildrer en av Amerikas største og mest gjenkjennelige familiefeider gjennom tidene.Dette er ekstravagant TV uten sidestykke.**
 
-**Originaltittel:** Hatfields & McCoys
-**Sjanger:** Western / Drama / Action
-**Regi:** Kevin Raynolds
-**Manus:** Bill Kirby, Ted Mann, Ronald Parker
+**Originaltittel:** Hatfields & McCoys  
+**Sjanger:** Western / Drama / Action  
+**Regi:** Kevin Raynolds  
+**Manus:** Bill Kirby, Ted Mann, Ronald Parker  
 **Skuespillere:** Kevin Costner, Bill Paxton, Matt Barr, Tom Berenger, Powers Boothe, Andrew Howard…
 
 <img class="alignnone size-full wp-image-4389" src="/wp-content/uploads/2012/06/matt-barr-kevin-costner-hatfields-mccoys-4-for-blog-copy.jpeg" alt="" width="640" height="420" />

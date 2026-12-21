@@ -1,11 +1,10 @@
 ---
-id: 3880
 title: Avhengighet er ingen lek
 description: "Steve McQueen satte seg som mål å skildre virkeligheten, og med Shame har han virkelig fått det til. Sammen med Hollywood-favoritten Michael Fassbender…"
 image: /wp-content/uploads/2012/06/Michael-Fassbender-in-Shame-620x412.jpg
 thumb: /assets/thumbs/2012-06-07-avhengighet-er-ingen-lek.jpg
 date: 2012-06-07T12:32:28+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/06/07/avhengighet-er-ingen-lek/
 categories:
@@ -19,17 +18,13 @@ tags:
   - Nicole Beharie
 rating: 9
 movie: "Shame"
-
 ---
 **Steve McQueen satte seg som mål å skildre virkeligheten, og med Shame har han virkelig fått det til. Sammen med Hollywood-favoritten Michael Fassbender gjør de Shame til en troverdig og minneverdig film.**
-****
 
-**<!--more-->Originaltittel:** Shame
-
-
-**Kategori:** Drama
-**Regi:** Steve McQueen
-**Skuespillere:** Michael Fassbender, Carey Mulligan, James Badge Dale, Nicole Beharie, Elizabeth Masucci.
+**Originaltittel:** Shame  
+**Sjanger:** Drama  
+**Regi:** Steve McQueen  
+**Skuespillere:** Michael Fassbender, Carey Mulligan, James Badge Dale, Nicole Beharie, Elizabeth Masucci.  
 **Spilletid:** 1 time og 41 minutter
 
 <img class="alignnone size-large wp-image-3932" src="/wp-content/uploads/2012/06/Michael-Fassbender-in-Shame-620x412.jpg" alt="" width="620" height="412" />
@@ -46,4 +41,4 @@ Dette er definitivt Michael Fassbenders beste rolletolkning så langt. Rollen er
 
 Denne filmen tar for seg et viktig tema: det sies at 3-5 % av USAs befolkning sliter med den slags avhengighet. Og da var det kanskje på sin plass at Steve McQueen lagde en godt skildret film om sexavhengighet. Filmen anbefales på det sterkeste.
 
-{% include youtube.html id="Zh2w0iym0Gk" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «Shame» på YouTube](https://www.youtube.com/results?search_query=Shame+trailer)._

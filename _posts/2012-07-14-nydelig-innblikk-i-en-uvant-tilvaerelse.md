@@ -1,11 +1,10 @@
 ---
-id: 4848
 title: Nydelig innblikk i en uvant tilværelse
 description: "Fortryllende vakkert filmet, detaljrik skildring (av India) og et interessant ensamble med eldre mennesker – som alle og en hver har sine holdninger og…"
 image: /wp-content/uploads/2012/07/best-exotic-marigold05-620x413.jpg
 thumb: /assets/thumbs/2012-07-14-nydelig-innblikk-i-en-uvant-tilvaerelse.jpg
 date: 2012-07-14T14:30:16+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/07/14/nydelig-innblikk-i-en-uvant-tilvaerelse/
 categories:
@@ -24,17 +23,13 @@ tags:
   - Tom Wilkinson
 rating: 7
 movie: "The Best Exotic Marigold Hotel"
-
 ---
 **Fortryllende vakkert filmet, detaljrik skildring (av India) og et interessant ensamble med eldre mennesker – som alle og en hver har sine holdninger og forhold til det eksotiske landet. Denne er verdt å få med seg.**
-****
 
-**<!--more-->Originaltittel:** The Best Exotic Marigold Hotel
-
-
-**Kategori:** Dramakomedie
-**Regi:** John Madden
-**Skuespillere:** Judi Dench, Bill Nighy, Tom Wilkinson, Maggie Smith, Ronald Pickup, Celia Imrie, Penelope Wilton, Dev Patel, Tena Desae.
+**Originaltittel:** The Best Exotic Marigold Hotel  
+**Sjanger:** Dramakomedie  
+**Regi:** John Madden  
+**Skuespillere:** Judi Dench, Bill Nighy, Tom Wilkinson, Maggie Smith, Ronald Pickup, Celia Imrie, Penelope Wilton, Dev Patel, Tena Desae.  
 **Spilletid:** 2 timer og 4 minutter
 
 <img class="alignnone size-large wp-image-5031" src="/wp-content/uploads/2012/07/best-exotic-marigold05-620x413.jpg" alt="" width="620" height="413" />
@@ -53,6 +48,4 @@ The Best Exotic Marigold Hotel tar opp viktige temaer som tvangsgiftemål, homof
 
 **Dette er feelgood på sitt beste, den har et interessant plott og flotte skuespillerprestasjoner. Og skildringen av landet og kulturen er presis, det er noe av det beste med filmen. Den har fokus på både de rike og de fattige, det er en veldig ekstensiv historie sådan, men den er ikke banebrytende. Og det er grunnen til at den ikke oppnår full score. Ikke la deg distrahere av rollebesetningens eldre garde, dette er en film for folk i alle aldre.**
 
-{% include youtube.html id="dDY89LYxK0w" %}
-
-
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «The Best Exotic Marigold Hotel» på YouTube](https://www.youtube.com/results?search_query=The+Best+Exotic+Marigold+Hotel+trailer)._

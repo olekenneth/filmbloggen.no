@@ -1,5 +1,4 @@
 ---
-id: 5999
 title: Tvetydighet i Bronson
 description: "For mange er Nicolas Winding Refn en overentusiastisk person som aldri gjør noe utav sin ambisjon for filmkunst. Men for andre er han et friskt pust i…"
 image: /wp-content/uploads/2012/08/14-620x371.gif
@@ -9,23 +8,23 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/08/15/tvetydighet-i-bronson/
 categories:
-  - Artikler
   - Nyheter
+  - Artikler
 tags:
   - A Clockwork Orange
-  - batman
+  - Batman
   - Bronson
   - Charlie Bronson
   - Nicolas Winding Refn
   - The Dark Knight Rises
   - Tom Hardy
-
 ---
-**For mange er Nicolas Winding Refn en overentusiastisk person som aldri gjør noe utav sin ambisjon for filmkunst. Men for andre er han et friskt pust i dagens filmindustri. <!--more-->**
+**For mange er Nicolas Winding Refn en overentusiastisk person som aldri gjør noe utav sin ambisjon for filmkunst. Men for andre er han et friskt pust i dagens filmindustri.**
 
-<img class="alignnone size-large wp-image-6060" src="/wp-content/uploads/2012/08/14-620x371.gif" alt="" width="620" height="371" /><br /> _F__oto: Scanbox Entertainment AS_
+<img class="alignnone size-large wp-image-6060" src="/wp-content/uploads/2012/08/14-620x371.gif" alt="" width="620" height="371" />  
+_F__oto: Scanbox Entertainment AS_
 
-I denne teksten vil jeg ta for meg den høyst kontroversielle, plagiat-anklagde, **Bronson**. Ut ifra noen raske Google-søk vil jeg konstatere at **Bronson** står som Refns mest paradoksale verk i filmkretser. Enten elsker du den, eller hater du den, sies det i mange anmeldelser og diskusjonstråder på nettet. En uttalelse som har mye sannhet i seg. **Bronson** er fortellingen om ”Storbritannias voldeligste fange” satt til Charlie Bronsons egne premisser, noe som fort kan tolkes som en hyllest av hans handlinger og ideologi, men når vi ser nærmere på Refns film er det tydelig at den er samfunnskritisk og alarmerende frekk mot Charlie Bronson.
+I denne teksten vil jeg ta for meg den høyst kontroversielle, plagiat-anklagde, **Bronson**. Ut ifra noen raske Google-søk vil jeg konstatere at **Bronson** står som Refns mest paradoksale verk i filmkretser. Enten elsker du den, eller hater du den, sies det i mange anmeldelser og diskusjonstråder på nettet. En uttalelse som har mye sannhet i seg. **Bronson** er fortellingen om ”Storbritannias voldeligste fange” satt til Charlie Bronsons egne premisser, noe som fort kan tolkes som en hyllest av hans handlinger og ideologi, men når vi ser nærmere på Refns film er det tydelig at den er samfunnskritisk og alarmerende frekk mot Charlie Bronson.
 
 Vi blir introdusert for Charlie Bronson, spilt av **The Dark Knight Rises**-aktuelle Tom Hardy, under noe som ligner et teaterstykke, hvor Bronson er den eneste karakteren på scenen (senere spiller han flere roller enn seg selv). Han snakker til et stort og stumt publikum; En perfekt talerstol for en mentalt syk kriminell som sitt eneste ønske er berømmelse og offentlig presse. Passende nok er det denne teaterscenen som deler filmen i forskjellige scener og akter, og det er her Charlie Bronsons (Tom Hardys) fortellerstemme gir liv til en historie som hyller mannen, men en film som gjør narr av ham.
 
@@ -43,4 +42,4 @@ For meg er **Bronson** en av Refns mest tvetydige verker, og derfor ekstra inter
 
 {% include youtube.html id="KKC-FKGMeCY" %}
 
-**Del dine meninger og tanker i kommentarfeltet under. Er du på «elsk» eller «hat»-siden av denne filmen? **
+**Del dine meninger og tanker i kommentarfeltet under. Er du på «elsk» eller «hat»-siden av denne filmen?**

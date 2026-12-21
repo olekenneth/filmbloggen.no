@@ -1,5 +1,4 @@
 ---
-id: 8221
 title: 'TV-serie: Burn Notice'
 description: "Vi har alle våre guilty-pleasures her i livet. Jenter har sjokolade og The Notebook, mens jeg har Burn Notice!"
 image: /wp-content/uploads/2012/11/cast-620x465.jpg
@@ -10,9 +9,8 @@ layout: post
 permalink: /2012/11/29/tv-serie-burn-notice/
 categories:
   - TV
-
 ---
-**Vi har alle våre guilty-pleasures her i livet. Jenter har sjokolade og The Notebook, mens jeg har Burn Notice!**<!--more-->
+**Vi har alle våre guilty-pleasures her i livet. Jenter har sjokolade og The Notebook, mens jeg har Burn Notice!**
 
 **<img class="alignnone size-large wp-image-8222" src="/wp-content/uploads/2012/11/cast-620x465.jpg" alt="" width="620" height="465" />
 Burn Notice omhandler Michael Westen som har blitt kastet ut av CIA etter å ha blitt satt opp av en hemmelig organisasjon som vil tvinge han til å jobbe for de**. Dette er selvfølgelig ikke noe vår superspion godtar og han skal få tilbake jobben sin. Uansett hva det koster! Rundt seg har han seg en kompis som pleide å tyste på han til FBI, en x-kjæreste som jobber som våpensmugler og sin mor. Ikke akkurat ubegrensede ressurser. Men det stopper jo selvfølgelig ikke Michael Weston.

@@ -1,11 +1,10 @@
 ---
-id: 3931
 title: Forbudt ungdomskjærlighet
 description: "Wes Anderson presenterer sin nyeste film i kjent stil – med særegent kameraarbeid, flotte farger og nydelig scenografi."
 image: /wp-content/uploads/2012/06/Moonrise-Kingdom-prog-620x375.jpg
 thumb: /assets/thumbs/2012-06-10-forbudt-ungdomskjaerlighet.jpg
 date: 2012-06-10T15:24:54+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/06/10/forbudt-ungdomskjaerlighet/
 categories:
@@ -25,16 +24,13 @@ tags:
   - Tilda Swinton
 rating: 9
 movie: "Moonrise Kingdom"
-
 ---
 **Wes Anderson presenterer sin nyeste film i kjent stil – med særegent kameraarbeid, flotte farger og nydelig scenografi.**
 
-**<!--more-->Originaltittel:** Moonrise Kingdom
-
-
-**Kategori:** Romantisk Dramakomedie
-**Regi:** Wes Anderson
-**Skuespillere:** Edward Norton, Bruce Willis, Bill Murray, Kara Hayward, Tilda Swinton, Jason Schwartzman, Frances McDormand, Harvey Keitel, Jared Gilman.
+**Originaltittel:** Moonrise Kingdom  
+**Sjanger:** Romantisk Dramakomedie  
+**Regi:** Wes Anderson  
+**Skuespillere:** Edward Norton, Bruce Willis, Bill Murray, Kara Hayward, Tilda Swinton, Jason Schwartzman, Frances McDormand, Harvey Keitel, Jared Gilman.  
 **Spilletid:** 1 time og 34 minutter
 
 <img class="alignnone size-large wp-image-4035" src="/wp-content/uploads/2012/06/Moonrise-Kingdom-prog-620x375.jpg" alt="" width="620" height="375" />

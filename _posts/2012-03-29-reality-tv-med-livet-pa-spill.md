@@ -1,16 +1,15 @@
 ---
-id: 2896
 title: Reality-tv med livet på spill
 description: "The Hunger Games’ univers er lite troverdig og tvers igjennom kjedelig. Bøkene til Suzanne Collins er blitt en suksess blant ungdom, men jeg føler…"
 image: /wp-content/uploads/2012/03/the-hunger-games-movie-for-dummies-img-620x413.jpg
 thumb: /assets/thumbs/2012-03-29-reality-tv-med-livet-pa-spill.jpg
 date: 2012-03-29T16:25:25+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/03/29/reality-tv-med-livet-pa-spill/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Drama
 tags:
   - Elizabeth Banks
@@ -24,17 +23,13 @@ tags:
   - Woody Harrelson
 rating: 5
 movie: "The Hunger Games"
-
 ---
 **The Hunger Games’ univers er lite troverdig og tvers igjennom kjedelig. Bøkene til Suzanne Collins er blitt en suksess blant ungdom, men jeg føler forøvrig at filmen kunne vi vært foruten.**
-****
 
-**<!--more-->Originaltittel:** The Hunger Games
-
-
-**Kategori:** Action/Drama
-**Regi:** Gary Ross
-**Skuespillere:** Jennifer Lawrence, Josh Hutcherson, Stanley Tucci, Wes Bentley, Willow Shields, Elizabeth Banks, Lenny Kravitz, Woody Harrelson, Toby Jones.
+**Originaltittel:** The Hunger Games  
+**Sjanger:** Action/Drama  
+**Regi:** Gary Ross  
+**Skuespillere:** Jennifer Lawrence, Josh Hutcherson, Stanley Tucci, Wes Bentley, Willow Shields, Elizabeth Banks, Lenny Kravitz, Woody Harrelson, Toby Jones.  
 **Spilletid:** 2 timer og 22 minutter
 
 <img class="alignnone size-large wp-image-2912" src="/wp-content/uploads/2012/03/the-hunger-games-movie-for-dummies-img-620x413.jpg" alt="" width="620" height="413" />

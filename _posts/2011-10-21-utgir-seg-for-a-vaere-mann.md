@@ -1,5 +1,4 @@
 ---
-id: 1571
 title: Utgir seg for å være mann
 description: "I rollen som butleren Albert Nobbs, som egentlig er kvinne."
 image: /wp-content/uploads/2011/10/Albert-Nobbs-e1319204232314.jpg
@@ -10,7 +9,6 @@ layout: post
 permalink: /2011/10/21/utgir-seg-for-a-vaere-mann/
 categories:
   - Trailere
-
 ---
  **I rollen som butleren Albert Nobbs, som egentlig er kvinne.**
 

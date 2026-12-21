@@ -1,5 +1,4 @@
 ---
-id: 3782
 title: Vinnerne av The Best Exotic Marigold Hotel-konkurransen!
 description: "Var du en av de heldige som vant t-skjorte? Klikk deg inn for å se!"
 image: /wp-content/uploads/2012/05/the-best-exotic-620x413.jpg
@@ -10,15 +9,13 @@ layout: post
 permalink: /2012/05/27/vinnerne-av-the-best-exotic-marigold-hotel-konkurransen/
 categories:
   - Konkurranser
-
 ---
-**Var du en av de heldige som vant t-skjorte? Klikk deg inn for å se!**<!--more-->
-
+**Var du en av de heldige som vant t-skjorte? Klikk deg inn for å se!**
 
 <img class="alignnone size-large wp-image-3657" src="/wp-content/uploads/2012/05/the-best-exotic-620x413.jpg" alt="" width="620" height="413" />
 Vi startet med en lett konkurranse. Det var ingen som hadde nevneverdige problemer med å svare på våre to spørsmål.
 
-**1. Hvilken mannlig skuespiller hadde en rolle både i The Best Exotic Marigold Hotel og i Love Actually (2003)?**
+**1. Hvilken mannlig skuespiller hadde en rolle både i The Best Exotic Marigold Hotel og i Love Actually (2003)?**
 a) Tom Wilkinson
 **b) Bill Nighy**
 c) Ronald Pickup

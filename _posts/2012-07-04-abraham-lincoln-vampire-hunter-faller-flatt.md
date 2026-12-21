@@ -1,5 +1,4 @@
 ---
-id: 4650
 title: 'Abraham Lincoln: Vampire Hunter faller flatt'
 description: "Abraham Lincoln: Vampire Hunter er basert på boken med samme navn og det eneste filmen gir oss er greie actionscener og en bekreftelse på at bok til film…"
 image: /wp-content/uploads/2012/07/7-620x413.jpg
@@ -9,8 +8,8 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/07/04/abraham-lincoln-vampire-hunter-faller-flatt/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Eventyr
 tags:
   - 'Abraham Lincoln: Vampire Hunter'
@@ -25,19 +24,19 @@ tags:
   - Timur Bekmambetov
 rating: 6
 movie: "Abraham Lincoln: Vampire Hunter"
-
 ---
-**Abraham Lincoln: Vampire Hunter er basert på boken med samme navn og det eneste filmen gir oss er greie actionscener og en bekreftelse på at bok til film adaptasjoner ikke alltid fungerer.<!--more-->**
+**Abraham Lincoln: Vampire Hunter er basert på boken med samme navn og det eneste filmen gir oss er greie actionscener og en bekreftelse på at bok til film adaptasjoner ikke alltid fungerer.**
 
-**Originaltittel:**Abraham Lincoln: Vampire Hunter**
-Sjanger:** Action / Eventyr**
-Regi:** Timur Bekmambetov**
-Manus:** Seth Grahame-Smith**
-Skuespillere:** Benjamin Walker, Dominic Cooper, Anthony Mackie, Mary Elizabeth Winstead, Rufus Sewell, Jimmi Simpson, Alan Tudyk
+**Originaltittel:** Abraham Lincoln: Vampire Hunter  
+**Sjanger:** Action / Eventyr  
+**Regi:** Timur Bekmambetov  
+**Manus:** Seth Grahame-Smith  
+**Skuespillere:** Benjamin Walker, Dominic Cooper, Anthony Mackie, Mary Elizabeth Winstead, Rufus Sewell, Jimmi Simpson, Alan Tudyk
+
 <img class="alignnone size-large wp-image-4651" src="/wp-content/uploads/2012/07/7-620x413.jpg" alt="" width="620" height="413" />
 _Foto: 20th Century Fox_
 
-Når konseptet er såpass spesielt som at Amerikas 16. president drepte vampyrer på deltid må  vi forvente å ta historien med en klype salt. Vi blir introdusert for en ung Abraham, og på kort tid får vi vite litt om hvorfor han i sin ungdom skal jakte på vampyrer. Det handler hovedsakelig om hevn. Men når Abraham møter en mystisk mann spilt av Dominic Cooper blir idéen om å slakte alle vampyrene i verden satt i gang.
+Når konseptet er såpass spesielt som at Amerikas 16. president drepte vampyrer på deltid må  vi forvente å ta historien med en klype salt. Vi blir introdusert for en ung Abraham, og på kort tid får vi vite litt om hvorfor han i sin ungdom skal jakte på vampyrer. Det handler hovedsakelig om hevn. Men når Abraham møter en mystisk mann spilt av Dominic Cooper blir idéen om å slakte alle vampyrene i verden satt i gang.
 
 **Historien er ok i seg selv. Den er såpass latterlig urealistisk at jeg ikke forventet noe spesielt fra den, men den faller enda lenger enn det jeg hadde trodd. Ett stykke ut i filmen møter vi Mary Todd (Mary Elizabeth Winstead) og vampyrjakten blir satt til side for å fortelle en kort kjærlighetshistorie. Vel og merke den eneste filmen hvor jeg ikke har blitt betatt av Mary Elizabeth. Filmen sporer av igjen mot slutten, og det blir rett og slett en rotete affære som får meg til å lure på om de vet hva de ønsket å fortelle selv.**
 

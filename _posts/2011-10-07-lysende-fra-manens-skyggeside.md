@@ -1,5 +1,4 @@
 ---
-id: 1342
 title: Lysende fra månens skyggeside
 description: "Man skal lete lenge etter ”verdensrom”-filmer som kan tre inn i ringen og ta opp kampen med Stanley Kubrick sitt episke mesterverk 2001: en romodyssé fra…"
 image: /wp-content/uploads/2011/10/7f4a8613674f0cb053355e01a634a5bd-620x413.jpg
@@ -17,20 +16,16 @@ tags:
   - Sam Rockwell
 rating: 10
 movie: "Moon"
-
 ---
-**Man skal lete lenge etter ”verdensrom”-filmer som kan tre inn i ringen og ta opp kampen med Stanley Kubrick sitt episke mesterverk 2001: en romodyssé fra 1968. En karrieredefinerende film som omhandler mennesket i en marerittaktig situasjon, ensom og langt vekke fra enhver sivilisasjon. En film som med ramme alvor kunne snøret på seg hanskene, er den klaustrofobiske fortellingen Moon.  **
+**Man skal lete lenge etter ”verdensrom”-filmer som kan tre inn i ringen og ta opp kampen med Stanley Kubrick sitt episke mesterverk 2001: en romodyssé fra 1968. En karrieredefinerende film som omhandler mennesket i en marerittaktig situasjon, ensom og langt vekke fra enhver sivilisasjon. En film som med ramme alvor kunne snøret på seg hanskene, er den klaustrofobiske fortellingen Moon.**  
 
-**<!--more-->**
+**Originaltittel:** Moon  
+**Sjanger:** Drama/Sci-Fi  
+**Regi:** Duncan Jones  
+**Skuespillere:** Sam Rockwell, Kevin Spacey  
+**Spilletid:** 1 time og 37 minutter
 
-**Originaltittel:** Moon**
-** **Kategori:** Drama/Sci-Fi**
-** **Spilletid:** 1 time og 37 minutter**
-** **Regissør:** Duncan Jones**
-** **Med:** Sam Rockwell, Kevin Spacey
-
-**
-<img class="alignnone size-large wp-image-1343" src="/wp-content/uploads/2011/10/7f4a8613674f0cb053355e01a634a5bd-620x413.jpg" alt="" width="620" height="413" /><br /> **
+<img class="alignnone size-large wp-image-1343" src="/wp-content/uploads/2011/10/7f4a8613674f0cb053355e01a634a5bd-620x413.jpg" alt="" width="620" height="413" />  
 
 **Av:** Ole-Ottar Karlsen Høgstavoll
 

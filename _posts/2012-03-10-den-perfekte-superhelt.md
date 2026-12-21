@@ -1,5 +1,4 @@
 ---
-id: 2811
 title: Den perfekte superhelten
 description: "John Carter er en visuell nytelse, som har en perfekt blanding av action, humor og effekter."
 image: /wp-content/uploads/2012/03/john-carter-620x412.jpg
@@ -9,8 +8,8 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/03/10/den-perfekte-superhelt/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Eventyr
 tags:
   - Bryan Cranston
@@ -27,16 +26,15 @@ tags:
   - with Thomas Hayden Church
 rating: 8
 movie: "John Carter"
-
 ---
-**John Carter er en visuell nytelse, som har en perfekt blanding av action, humor og effekter.**<!--more-->
+**John Carter er en visuell nytelse, som har en perfekt blanding av action, humor og effekter.**
 
-**
-Originaltittel: **John Carter
-****Kategori:** **Action / Sci-Fi**
-**Spilletid:** **2 timer og 12 minutter**
-**Regissør: ****Andrew Stanton
-**Med: **Taylor Kitsch, Lynn Collins, Samantha Morton, Mark Strong, Ciaran Hinds, Dominic West, James Purefoy, Daryl Sabara, Polly Walker, Bryan Cranston, with Thomas Hayden Church, Willem Dafoe
+**Originaltittel:** John Carter  
+**Sjanger:** Action / Sci-Fi  
+**Regi:** Andrew Stanton  
+**Skuespillere:** Taylor Kitsch, Lynn Collins, Samantha Morton, Mark Strong, Ciaran Hinds, Dominic West, James Purefoy, Daryl Sabara, Polly Walker, Bryan Cranston, with Thomas Hayden Church, Willem Dafoe  
+**Spilletid:** 2 timer og 12 minutter
+
 <img class="alignnone size-large wp-image-2812" src="/wp-content/uploads/2012/03/john-carter-620x412.jpg" alt="" width="620" height="412" />
 Filmen åpner skuffende. Den første scenen virker som et billig salgstriks fra nervøse produsenter, og passer ikke inn med resten av filmen. Heldigvis fortsetter ikke filmen i samme stil. John Carter var en fryd for øye. Den var morsom når den skulle være morsom, den var intens når den skulle være det og den har en gjeng bunnsolide skuespillere.
 
@@ -59,6 +57,6 @@ Tross småfeil og et veldig tynt plott var dette en god kinoopplevelse. John Car
 **Litt fakta i bunn:**
 Taylor Kitsch er best kjent fra Tim Riggens i tv-serien Friday Night Lights. Lynn Collins har hatt mindre roller i filmer som The Lake House og The Number 23. Kitsch og Collins spilte også sammen i X-Men Origins: Wolverine. Willem Defoe (Platoon og Shadow of the Vampire) i rollen som Tars Tarkas nok kan skilte med den lengste CV’en. Prinsessen Dejah Thoris spilles av Lynn Collins, mens kjente tv-fjes som Dominic West (The Wire) og Bryan Cranston (Breaking Bad og Malcolm i midten) figurerer i mindre roller.
 
-{% include youtube.html id="9ywY6XLj258" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «John Carter» på YouTube](https://www.youtube.com/results?search_query=John+Carter+trailer)._
 
 9ywY6XLj258

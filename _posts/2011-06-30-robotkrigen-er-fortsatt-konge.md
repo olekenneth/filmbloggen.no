@@ -1,5 +1,4 @@
 ---
-id: 450
 title: Robotkrigen er fortsatt konge!
 description: "En av sommerens klart største filmer hadde verdenspremiere onsdag 29. juni og jeg hadde jo selvfølgelig ikke noe annet valg enn å ta turen for å være der…"
 image: /wp-content/uploads/2011/04/transformers-dark-of-the-moon-9.jpg
@@ -22,16 +21,16 @@ tags:
   - Rosie Huntington-Whiteley
   - Shia LaBeouf
   - Tyrese Gibson
-
 ---
 **En av sommerens klart største filmer hadde verdenspremiere onsdag 29. juni og jeg hadde jo selvfølgelig ikke noe annet valg enn å ta turen for å være der på første visning på dagen. Som vanlig skuffet ikke duoen Michael Bay og Steven Spielberg. FOR EN FILM!**
 (Anmeldelse av Transformers: Dark of the Moon)
 [<img class="alignnone size-full wp-image-24" title="TRANSFORMERS 3" src="/wp-content/uploads/2011/04/transformers-dark-of-the-moon-9.jpg" alt="" width="504" height="336" />](//filmbloggen.net/?attachment_id=24)
-****Originaltittel:**** Transformers: Dark of the moon****
-Kategori:**** Action**
-**Spilletid:**** 2 timer og 26 minutter**
-**Regissør:**** Michael Bay
-**Med: **Shia LaBeouf, Rosie Huntington-Whiteley, Josh Duhamel, Tyrese Gibson, Patrick Dempsey, Ken Jeong, Frances McDormand, Alan Tudyk, John Turturro, Tyrese Gibson og Peter Cullen.
+
+**Originaltittel:** Transformers: Dark of the moon  
+**Sjanger:** Action  
+**Regi:** Michael Bay  
+**Skuespillere:** Shia LaBeouf, Rosie Huntington-Whiteley, Josh Duhamel, Tyrese Gibson, Patrick Dempsey, Ken Jeong, Frances McDormand, Alan Tudyk, John Turturro, Tyrese Gibson og Peter Cullen.  
+**Spilletid:** 2 timer og 26 minutter
 
 Ahhhh, da var vi her igjen. Transformers-filmene fortsetter med å holde nivået oppe. Det er høyt tempo, humor og roboter som slåss. Hva mer trenger du?! Shia LaBeouf er tilbake som Sam Witwicky. På forhånd så visste de aller fleste (alle guttene ihvertfall) at Megan Fox ikke kom til å være med i filmen og det resulterte i enda mer prating om filmen på forhånd. For det aller mest negativt. For dere som har fulgt bloggen min siden begynnelsen så tok jeg opp nettopp det for en tid tilbake. Det er bare å søke i arkivet og finne den artikkelen. For meg så er det ikke noe stort problem, fordi jeg drar ikke å ser Transformers for å se deilige damer. Det kan jeg nemlig finne ved hjelp av et google-søk. Jeg dro for å se intens robotaction og en drithard lastebil (Optimus). Det eneste jeg var skeptisk til på forhånd var at Huntington-Whiteley aldri har jobbet som skuespiller før og at hun kom til å være veldig lite troverdig. Det var absolutt ikke noe problem og hu leverte helt greit, selv om karakteren hennes var kjedelig. Det som irriterte meg med dama var at hu har så enorme lepper at det bare blir vanvittig provoserende (bare vent til dere ser siste kysscene).
 

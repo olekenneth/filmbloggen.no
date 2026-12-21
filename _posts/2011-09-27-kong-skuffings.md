@@ -1,5 +1,4 @@
 ---
-id: 1119
 title: Kong Skuffings
 description: "Kong Curling slenger seg på «Hjelp, vi er i filmbransjen» og putter flest mulig norske kjendiser inn i en og en halv time med dårlig underholdning. Det…"
 image: /wp-content/uploads/2011/09/kong-curling-620x413.jpg
@@ -28,15 +27,15 @@ tags:
   - Ulf Brunnberg
 rating: 5
 movie: "Kong Curling"
-
 ---
-**Kong Curling slenger seg på «Hjelp, vi er i filmbransjen» og putter flest mulig norske kjendiser inn i en og en halv time med dårlig underholdning. Det funker ikke for denne gjengen heller.<!--more-->**
+**Kong Curling slenger seg på «Hjelp, vi er i filmbransjen» og putter flest mulig norske kjendiser inn i en og en halv time med dårlig underholdning. Det funker ikke for denne gjengen heller.**
 
-**Originaltittel:** Kong Curling
-**Kategori:** Komedie
+**Originaltittel:** Kong Curling  
+**Sjanger:** Komedie  
+**Regi:** Ole Endresen  
+**Skuespillere:** Atle Antonsen, Jon Øigarden, Ingar Helge Gimle, Kåre Conradi, Steinar Sagen, Jan Sælid, Linn Skåber, Ane Dahl Torp,Else Kåss Furuseth, Anne Marit Jacobsen, Ulf Brunnberg, Bård Tufte Johansen, Harald Eia, Hans Morten Hansen  
 **Spilletid:** 1 timer og 31 minutter
-**Regissør:** Ole Endresen
-**Med:** Atle Antonsen, Jon Øigarden, Ingar Helge Gimle, Kåre Conradi, Steinar Sagen, Jan Sælid, Linn Skåber, Ane Dahl Torp,Else Kåss Furuseth, Anne Marit Jacobsen, Ulf Brunnberg, Bård Tufte Johansen, Harald Eia, Hans Morten Hansen
+
 <img class="alignnone size-large wp-image-1121" src="/wp-content/uploads/2011/09/kong-curling-620x413.jpg" alt="" width="620" height="413" />
 Konkurransen mellom norske filmer er hard om dagen: Hodejegerne, Knerten, Sønner av Norge og Kong Curling er alle nye filmer som har fått stor nasjonal oppmerksomhet. Kong Curling kommer dårligst ut av konkurransen. Forventningene er store når man får se navn som Antonsen, Skåber, Eia, Conradi, Tufte Johansen og Dahl Thorp. Men Kong Curling er et tydelig eksempel på at det betyr likevel ikke at resultatet blir bra.
 

@@ -1,5 +1,4 @@
 ---
-id: 2766
 title: Joner med karrierebeste i Kompani Orheim
 description: "Kristoffer Joner med en av sine beste prestasjoner i Kompani Orheim."
 image: /wp-content/uploads/2012/03/kompani-orheim-620x409.jpg
@@ -15,22 +14,23 @@ tags:
   - Andreas Cappelen
   - Cecilie Mosli
   - Eili Harboe
-  - Glenn André Viste Bø
+  - 'Glenn André Viste Bø'
   - Henrik Mestad
   - Kristoffer Joner
   - Rolf Kristian Larsen
   - Vebjørn Enger
 rating: 9
 movie: "Kompani Orheim"
-
 ---
-**Kristoffer Joner med en av sine beste prestasjoner i Kompani Orheim.<!--more-->**
+**Kristoffer Joner med en av sine beste prestasjoner i Kompani Orheim.**
 
-**Tittel:** Kompani Orheim
-**Kategori:** Drama
-**Regi:** Arild Andersen
-**Skuespillere:** Vebjørn Enger, Kristoffer Joner, Cecilie Mosli, Glenn André Viste Bø, Eili Harboe, Rolf Kristian Larsen, Henrik Mestad, Andreas Cappelen
-**Spilletid:** 1 time og 40 minutter
+**Tittel:** Kompani Orheim
+
+**Sjanger:** Drama  
+**Regi:** Arild Andersen  
+**Skuespillere:** Vebjørn Enger, Kristoffer Joner, Cecilie Mosli, Glenn André Viste Bø, Eili Harboe, Rolf Kristian Larsen, Henrik Mestad, Andreas Cappelen  
+**Spilletid:** 1 time og 40 minutter
+
 <img class="alignnone size-large wp-image-2767" src="/wp-content/uploads/2012/03/kompani-orheim-620x409.jpg" alt="" width="620" height="409" />
 Kompani Orheim er den tredje filmadadapsjonen av Tore Reinberg sine bøker om Jarle Klepp. Og kanskje den beste og mest meningsfylte så langt. Filmen starter med at Jarle, nå student i Bergen, får en telefon fra moren med beskjed om at faren er død. Vi blir ført tilbake til 80-tallet, da Jarle hadde etternavnet Orheim.
 

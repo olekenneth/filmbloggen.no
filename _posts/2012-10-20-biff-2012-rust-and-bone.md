@@ -1,5 +1,4 @@
 ---
-id: 7611
 title: 'BIFF 2012: Rust and Bone'
 description: "Rust and Bone er mitt første møte med den franske regissøren Jacques Audiard, men etter dette er jeg nødt til å se flere!"
 image: /wp-content/uploads/2012/10/13-620x310.jpg
@@ -12,8 +11,8 @@ categories:
   - Drama
 tags:
   - Armand Verdure
-  - Céline Sallette
-  - "De rouille et d'os"
+  - 'Céline Sallette'
+  - 'De rouille et d''os'
   - Jacques Audiard
   - Marion Cotillard
   - Matthias Schoenaerts
@@ -21,14 +20,13 @@ tags:
   - Thomas Bidegain
 rating: 6
 movie: "De rouille et d'os"
-
 ---
-**Rust and Bone er mitt første møte med den franske regissøren Jacques Audiard, men etter dette er jeg nødt til å se flere!<!--more-->**
+**Rust and Bone er mitt første møte med den franske regissøren Jacques Audiard, men etter dette er jeg nødt til å se flere!**
 
-**Originaltittel:** De rouille et d’os
-**Sjanger:** Drama
-**Regi:** Jacques Audiard
-**Manus:** Jacques Audiard, Thomas Bidegain
+**Originaltittel:** De rouille et d’os  
+**Sjanger:** Drama  
+**Regi:** Jacques Audiard  
+**Manus:** Jacques Audiard, Thomas Bidegain  
 **Skuespillere:** Marion Cotillard, Matthias Schoenaerts, Armand Verdure, Céline Sallette…
 
 <img class="alignnone size-large wp-image-7613" src="/wp-content/uploads/2012/10/13-620x310.jpg" alt="" width="620" height="310" />
@@ -46,7 +44,4 @@ _Bilde: Arthaus_
 
 **Er du en som liker franske filmer som stiller noen provokative spørsmål, og skaper et karakterdrama er Rust and Bone kanskje verdt en titt.** Den har sine mangler, men kunne fort blitt en av årets beste om historien fikk litt større pusterom. Men Marion Cotillard og Matthias Schoenaerts fortjener din tid.
 
-{% include youtube.html id="vyAJDL3mTxI" %}
-
-**
-**
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «De rouille et d'os» på YouTube](https://www.youtube.com/results?search_query=De+rouille+et+d%27os+trailer)._

@@ -1,5 +1,4 @@
 ---
-id: 257
 title: Marvel-magien fortsetter
 description: "Gjett om jeg har gleda meg lenge til å se Thor. Den skuffet ikke i et sekund! (Anmeldelse av Thor)"
 image: /wp-content/uploads/2011/04/thor2-e1310589960998-620x484.jpg
@@ -20,16 +19,16 @@ tags:
   - Samuel L. Jackson
   - Stellan Skarsgård
   - Tom Hiddleston
-
 ---
 **Gjett om jeg har gleda meg lenge til å se Thor. Den skuffet ikke i et sekund!
 ** (Anmeldelse av Thor)
 [<img class="alignnone size-large wp-image-661" title="Thor" src="/wp-content/uploads/2011/04/thor2-e1310589960998-620x484.jpg" alt="" width="620" height="484" />](/wp-content/uploads/2011/04/thor2.jpg)
-**Originaltittel:** Thor**
-Kategori:** Action/Eventyr
+
+**Originaltittel:** Thor  
+**Sjanger:** Action/Eventyr  
+**Regi:** Kenneth Branagh  
+**Skuespillere:** Chris Hemsworth, Anthony Hopkins, Rene Russo, Stellan Skarsgård, Natalie Portman, Samuel L. Jackson og Tom Hiddleston  
 **Spilletid:** 2 timer og 10 minutter
-**Regissør:** Kenneth Branagh
-**Med:** Chris Hemsworth, Anthony Hopkins, Rene Russo, Stellan Skarsgård, Natalie Portman, Samuel L. Jackson og Tom Hiddleston
 
 Jeg er en stor fan av Marvel-filmene og så langt har jeg aldri gått skuffet ut av en kinosal etter en Marvel-film. Heldigvis lagde Marvel en magisk Thor film også. For de som ikke vet så står Marvel Studios bak filmer som: The Punisher, Blade, Spider-Man, Fantastic Four, X-Men, Ghost Rider, Iron Man, The Incredible Hulk osv. Jeg har aldri lest mye tegneserier så jeg har derfor heller ikke lest tegneseriene til disse men Marvel er nøye på å ikke endre mye fra tegneseriene. Grunnen til at jeg liker filmene må vel være at manuset er enkelt, med gode one-linere og mye action.
 

@@ -1,5 +1,4 @@
 ---
-id: 4575
 title: Kjærlig byhyllest i To Rome with Love
 description: "To Rome with Love sklir inn i Woody Allens byhyllest-filmografi, men til tross for sjarm og humor når den ikke helt opp."
 image: /wp-content/uploads/2012/06/dlfcpbm4.jpg
@@ -17,21 +16,20 @@ tags:
   - Ellen Page
   - Jesse Eisenberg
   - Midnight in Paris
-  - Penélope Cruz
+  - 'Penélope Cruz'
   - Roberto Benigni
   - To Rome with Love
   - Woody Allen
 rating: 8
 movie: "To Rome with Love"
-
 ---
-**To Rome with Love sklir inn i Woody Allens byhyllest-filmografi, men til tross for sjarm og humor når den ikke helt opp.<!--more-->**
+**To Rome with Love sklir inn i Woody Allens byhyllest-filmografi, men til tross for sjarm og humor når den ikke helt opp.**
 
-**Originaltittel:** To Rome with Love**
-Sjanger:** Komedie / Romantikk**
-Regi:** Woody Allen**
-Manus:** Woody Allen**
-Skuespillere:** Woody Allen, Alec Baldwin, Ellen Page, Jesse Eisenberg, Greta Gerwig, Roberto Benigni, Penélope Cruz, Alison Pill…
+**Originaltittel:** To Rome with Love  
+**Sjanger:** Komedie / Romantikk  
+**Regi:** Woody Allen  
+**Manus:** Woody Allen  
+**Skuespillere:** Woody Allen, Alec Baldwin, Ellen Page, Jesse Eisenberg, Greta Gerwig, Roberto Benigni, Penélope Cruz, Alison Pill…
 
 <img class="alignnone size-full wp-image-4577" src="/wp-content/uploads/2012/06/dlfcpbm4.jpg" alt="" width="640" height="427" />
 
@@ -47,8 +45,6 @@ Overraskende nok klarer Allen å balansere såpass mange fortellinger på en gan
 
 Men, selv med morsomme historier om pensjonerte operadirektører og Italienske dusjsangere er storbyen Roma like mye en hovedperson. Byen fungerer godt for det Allen vil vise, og det faktum at han er noe overflatisk i sin fremstilling passer filmen perfekt, selv om mange har kritisert det. De fleste karakterene er turister som ser byen gjennom turisters øyne, og da blir det ofte en smule bedre og solfylt enn det egentlig er.
 
-**To Rome with Love er en herlig og kjær film som så absolutt kan sees flere ganger. Dialogen er vittig og smart skrevet og fotoarbeidet til Seven-fotograf, Darius Khondji gir oss et fint blikk på storbyens arkitektur og natur. Dessverre blir den dradd i det lengste laget og historien om familiefaren kunne godt blitt kuttet, men alt i alt er den verdt å se.</p>
+**To Rome with Love er en herlig og kjær film som så absolutt kan sees flere ganger. Dialogen er vittig og smart skrevet og fotoarbeidet til Seven-fotograf, Darius Khondji gir oss et fint blikk på storbyens arkitektur og natur. Dessverre blir den dradd i det lengste laget og historien om familiefaren kunne godt blitt kuttet, men alt i alt er den verdt å se.
 
-{% include youtube.html id="dZcip9HY1Pw" %}
-
- </strong>
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «To Rome with Love» på YouTube](https://www.youtube.com/results?search_query=To+Rome+with+Love+trailer)._

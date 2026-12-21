@@ -1,11 +1,10 @@
 ---
-id: 3799
 title: Skrekk og gru ombord på Prometheus
 description: "Skuespillet med Noomi Rapace i sentrum er utmerket, det samme gjelder de intense effektene, men selve fortellingen om menneskets skapelse blir simpelthen…"
 image: /wp-content/uploads/2012/05/36-images-from-ridley-scotts-prometheus-14-620x310.jpg
 thumb: /assets/thumbs/2012-06-02-skrekk-og-gru-ombord-pa-prometheus.jpg
 date: 2012-06-02T14:49:54+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/06/02/skrekk-og-gru-ombord-pa-prometheus/
 categories:
@@ -21,16 +20,13 @@ tags:
   - Sean Harris
 rating: 6
 movie: "Prometheus"
-
 ---
 **Skuespillet med Noomi Rapace i sentrum er utmerket, det samme gjelder de intense effektene, men selve fortellingen om menneskets skapelse blir simpelthen for sjelløst.**
 
-**<!--more-->Originaltittel:** Prometheus
-
-
-**Kategori:** Action/skrekk/sci-fi
-**Regi:** Ridley Scott
-**Skuespillere:** Noomi Rapace, Michael Fassbender, Logan Marshall-Green, Charlize Theron, Idris Elba, Guy Pierce, Sean Harris.
+**Originaltittel:** Prometheus  
+**Sjanger:** Action/skrekk/sci-fi  
+**Regi:** Ridley Scott  
+**Skuespillere:** Noomi Rapace, Michael Fassbender, Logan Marshall-Green, Charlize Theron, Idris Elba, Guy Pierce, Sean Harris.  
 **Spilletid:** 2 timer og 4 minutter
 
 <img class="alignnone size-large wp-image-3881" src="/wp-content/uploads/2012/05/36-images-from-ridley-scotts-prometheus-14-620x310.jpg" alt="" width="620" height="310" />

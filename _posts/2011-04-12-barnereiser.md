@@ -1,5 +1,4 @@
 ---
-id: 115
 title: Barnereiser
 description: "Jeg er en stor fan av Jack Black, men dette her var bare trist og noe vi har sett så alt for mange ganger før! (Anmeldelse av Gulliver’s Travels)"
 image: /wp-content/uploads/2011/04/gulliver2-1024x576.jpg
@@ -15,7 +14,7 @@ tags:
   - Amanda Peet
   - Billy Connolly
   - Catherine Tate
-  - "Chris O'Dowd"
+  - 'Chris O''Dowd'
   - Emily Blunt
   - Jack Black
   - James Corden
@@ -27,19 +26,17 @@ tags:
   - Romany Malco
   - Stewart Scudamore
   - T.J. Miller
-
 ---
 **Jeg er en stor fan av Jack Black, men dette her var bare trist og noe vi har sett så alt for mange ganger før!
-** (Anmeldelse av Gulliver’s Travels)**
-**
+ **(Anmeldelse av Gulliver’s Travels)**
 
 [<img class="alignnone size-large wp-image-116" title="gulliver2" src="/wp-content/uploads/2011/04/gulliver2-1024x576.jpg" alt="" width="620" height="348" />](/wp-content/uploads/2011/04/gulliver2.jpg)
 
-**Originaltittel:** Gulliver’s Travels**
-Kategori:** Komedie
+**Originaltittel:** Gulliver’s Travels  
+**Sjanger:** Komedie  
+**Regi:** Rob Letterman  
+**Skuespillere:** Jack Black, Jason Segel, Emily Blunt og Amanda Peet  
 **Spilletid:** 1 time og 33 minutter
-**Regissør:** Rob Letterman
-**Med:** Jack Black, Jason Segel, Emily Blunt og Amanda Peet
 
 Jeg synes egentlig Ingvill Dybfest Dahl i VG sa det veldig bra i sin anmeldelse av denne filmen.
 – Du har sett det før. Forskjellen er bare at den gang lo du.

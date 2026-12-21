@@ -1,5 +1,4 @@
 ---
-id: 9996
 title: Vinnerne av BC-konkurransen
 description: "Her er vinnerne av Beautiful Creatures-konkurransen."
 image: /wp-content/uploads/2013/01/vxabeny8-620x412.jpg
@@ -10,10 +9,8 @@ layout: post
 permalink: /2013/02/13/vinnerne-av-bc-konkurransen/
 categories:
   - Konkurranser
-
 ---
-**Her er vinnerne av Beautiful Creatures-konkurransen.<!--more-->**
-
+**Her er vinnerne av Beautiful Creatures-konkurransen.**
 
 <img class="alignnone size-large wp-image-9474" src="/wp-content/uploads/2013/01/vxabeny8-620x412.jpg" alt="" width="620" height="412" />
 I hvilken by ble filmen hovedsaklig filmet?

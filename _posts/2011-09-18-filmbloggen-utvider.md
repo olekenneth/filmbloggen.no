@@ -1,5 +1,4 @@
 ---
-id: 907
 title: Filmbloggen utvider!
 description: "Filmbloggen.net har fått to nye skribenter og en grafiker på plass. Men vi er på jakt etter 1-2 aktive skribenter til. I nær fremtid kommer det til å bli…"
 image: /wp-content/uploads/2011/09/filmbloggen_180x105.png
@@ -17,6 +16,7 @@ categories:
 Ta hjertelig imot Ole-Ottar Høgstavoll og Marthe Cecilie Skammelsrud Madsen som nye skribenter, og Jørgen Solli som skal hjelpe til med grafikken.
 
 Følg Filmbloggen på twitter og facebook:
- <a href="//www.twitter.com/Filmbloggen" target="_blank">www.twitter.com/Filmbloggen<br /> </a> <a href="//www.facebook.com/Filmbloggen" target="_blank">www.facebook.com/Filmbloggen</a>
+<a href="//www.twitter.com/Filmbloggen" target="_blank">www.twitter.com/Filmbloggen  
+</a> <a href="//www.facebook.com/Filmbloggen" target="_blank">www.facebook.com/Filmbloggen</a>
 
 For å komme direkte i kontakt med Hans-Kristian send mail til hk@rangnes.no.

@@ -1,5 +1,4 @@
 ---
-id: 432
 title: Anmeldelse av X-Men
 description: "Jeg må ærlig innrømme at jeg misunner de som ikke har sett de foregående filmene, fordi hadde denne filmen stått for seg selv hadde den blitt skikkelig…"
 image: /wp-content/uploads/2011/06/x-men-first-class-1024x642.jpg
@@ -20,15 +19,15 @@ tags:
   - Matthew Vaughn
   - Michael Fassbender
   - Nicholas Hoult
-
 ---
-****Jeg må ærlig innrømme at jeg misunner de som ikke har sett de foregående filmene, fordi hadde denne filmen stått for seg selv hadde den blitt skikkelig magisk.
+Jeg må ærlig innrømme at jeg misunner de som ikke har sett de foregående filmene, fordi hadde denne filmen stått for seg selv hadde den blitt skikkelig magisk.
 [<img class="alignnone size-large wp-image-433" title="X-men" src="/wp-content/uploads/2011/06/x-men-first-class-1024x642.jpg" alt="" width="620" height="388" />](//filmbloggen.net/?attachment_id=433)
-Originaltittel:**** X-Men First Class****
-Kategori:**** Action**
-**Spilletid:**** 2 timer og 12 minutter**
-**Regissør:**** Matthew Vaughn
-**Med:** James McAvoy, Michael Fassbender, Jennifer Lawrence, January Jones, Nicholas Hoult og Kevin Bacon
+
+**Originaltittel:** X-Men First Class  
+**Sjanger:** Action  
+**Regi:** Matthew Vaughn  
+**Skuespillere:** James McAvoy, Michael Fassbender, Jennifer Lawrence, January Jones, Nicholas Hoult og Kevin Bacon  
+**Spilletid:** 2 timer og 12 minutter
 
 X-Men First Class utspiller seg i begynnelsen av X-Men sagaen og viser de hittil skjulte sidene ved flere historiske, globale begivenheter. Før mutantene har gitt seg til kjenne og før Charles Xavier og Erik Lehnsherr tok navnene Professor X og Magneto var de to unge menn som oppdaget kreftene sin for første gang. Før de ble erkefiender var de nære venner som jobbet sammen med andre mutanter (noen kjente, noen nye) for å forhindre en full atomkrig. I prosessen oppstod det en alvorlig konflikt dem imellom som ble roten til den evigvarende krigen mellom Magnetos tilhengere og Professor X’s X-Menn.
 

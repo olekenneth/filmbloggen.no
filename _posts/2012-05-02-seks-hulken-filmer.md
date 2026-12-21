@@ -1,5 +1,4 @@
 ---
-id: 3263
 title: Ruffalo klar for seks Hulken-filmer
 description: "Mark Ruffalo var fantastisk som Hulken i den nye Avengers-filmen. Han imponerte også studiosjefene og har nå signert en kontrakt som gjør han klar for…"
 image: /wp-content/uploads/2012/05/hulken-620x413.jpg
@@ -9,11 +8,10 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/05/02/seks-hulken-filmer/
 categories:
-  - Artikler
   - Nyheter
-
+  - Artikler
 ---
-**Mark Ruffalo var fantastisk som Hulken i den nye Avengers-filmen. Han imponerte også studiosjefene og har nå signert en kontrakt som gjør han klar for potensiellt hele _seks_ Hulken-filmer.<!--more-->**
+**Mark Ruffalo var fantastisk som Hulken i den nye Avengers-filmen. Han imponerte også studiosjefene og har nå signert en kontrakt som gjør han klar for potensiellt hele _seks_ Hulken-filmer.**
 
 <img class="alignnone size-large wp-image-3264" src="/wp-content/uploads/2012/05/hulken-620x413.jpg" alt="" width="620" height="413" />
 – I The Avengers er Bruce Banner mer moden og er klar over ødeleggelsene og livene han har ødelagt. Han er lei av å løpe fra sine problemer og begynner å lure på om han har noen kontroll over dette beistet. Det har vært vanvittig morsomt å spille han, sier Mark Ruffalo til IMDb.

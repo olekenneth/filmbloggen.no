@@ -1,11 +1,10 @@
 ---
-id: 1454
 title: Morsomheter og mordforsøk
 description: "Horrible Bosses er stjernespekket og veldig godt gjennomført!"
 image: /wp-content/uploads/2011/10/jkfjqyd33-620x413.jpg
 thumb: /assets/thumbs/2011-10-18-morsomheter-og-mordforsok.jpg
 date: 2011-10-18T16:32:31+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2011/10/18/morsomheter-og-mordforsok/
 categories:
@@ -19,15 +18,15 @@ tags:
   - Kevin Spacey
 rating: 8
 movie: "Horrible Bosses"
-
 ---
-**Horrible Bosses er stjernespekket og veldig godt gjennomført!**<!--more-->
+**Horrible Bosses er stjernespekket og veldig godt gjennomført!**
 
-**Originaltittel:** Horrible Bosses
-**Kategori:** Komedie
+**Originaltittel:** Horrible Bosses  
+**Sjanger:** Komedie  
+**Regi:** Seth Gordon  
+**Skuespillere:** Jason Bateman, Jason Sudeikis, Charlie Day, Kevin Spacey, Jennifer Aniston og Colin Farrell  
 **Spilletid:** 1 time og 33 minutter
-**Regissør:** Seth Gordon
-**Med:** Jason Bateman, Jason Sudeikis, Charlie Day, Kevin Spacey, Jennifer Aniston og Colin Farrell
+
 <img class="alignnone size-large wp-image-1507" src="/wp-content/uploads/2011/10/jkfjqyd33-620x413.jpg" alt="" width="620" height="413" />
 Horrible Bosses handler om 3 venner som har det tilsynelatende bra, men de har en ting til felles, de hater sjefene sine. Jason Bateman jobber hardt for å få en forfremmelse, men sjefen hans gjør det til et helvete for ham. Mens Jason Sudeikis ikke gjør annet enn å irritere seg over den kokainavhengige nye sjefen sin. Og Charlie Day ønsker bare å slippe å bli seksuelt trakassert av sjefen sin. Så de føler alle at sjefene deres står i veien for deres lykke, og de bestemmer seg derfor etter en liten runde med brainstorming for å drepe dem. For dem virket det som den smarteste og mest lettvinte løsningen på problemene deres.
 

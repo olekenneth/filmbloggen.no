@@ -1,5 +1,4 @@
 ---
-id: 8286
 title: Prøvde å ha et åpent sinn
 description: "Jeg var fast bestemt på at jeg ikke skulle si at Twilight var dårlig bare fordi det er kult å si. Men sorry: Twilight er skikkelig dårlig."
 image: /wp-content/uploads/2012/12/pntyeee23-620x413.jpg
@@ -32,18 +31,16 @@ tags:
   - Taylor Lautner
 rating: 3
 movie: "The Twilight Saga: Breaking Dawn - Part 2"
-
 ---
-**Jeg var fast bestemt på at jeg ikke skulle si at Twilight var dårlig bare fordi det er kult å si. Men sorry: Twilight er skikkelig dårlig.<!--more-->**
+**Jeg var fast bestemt på at jeg ikke skulle si at Twilight var dårlig bare fordi det er kult å si. Men sorry: Twilight er skikkelig dårlig.**
 
-****
+**Originaltittel:** The Twilight Saga: Breaking Dawn – Part 2  
+**Sjanger:** Drama / Fantasy  
+**Regi:** Bill Condon  
+**Skuespillere:** Kristen Stewart, Robert Pattinson, Taylor Lautner, Kellan Lutz, Ashley Greene, Anna Kendrick, Nikki Reed, Jackson Rathbone, Peter Facinelli, Mackenzie Foy, Billy Burke, Elizabeth Reaser, BooBoo Stewart, Alex Meraz, Julia Jones,Chaske Spencer  
+**Spilletid:** 1 time og 55 minutter
 
-**Originaltittel:** The Twilight Saga: Breaking Dawn – Part 2**
-**Kategori:** **Drama / Fantasy**
-**Regi:** **Bill Condon
-****Spilletid:** **1 time og 55 minutter**
-**Skuespillere: ****Kristen Stewart, Robert Pattinson, Taylor Lautner, Kellan Lutz, Ashley Greene, Anna Kendrick, Nikki Reed, Jackson Rathbone, Peter Facinelli, Mackenzie Foy, Billy Burke, Elizabeth Reaser, BooBoo Stewart, Alex Meraz, Julia Jones,Chaske Spencer****
-**** <img class="alignnone size-large wp-image-8289" src="/wp-content/uploads/2012/12/pntyeee23-620x413.jpg" alt="" width="620" height="413" />
+ <img class="alignnone size-large wp-image-8289" src="/wp-content/uploads/2012/12/pntyeee23-620x413.jpg" alt="" width="620" height="413" />
 **Av:** Benjamin Brekken
 **Foto:** Nordisk Film
 

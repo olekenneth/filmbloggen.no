@@ -1,5 +1,4 @@
 ---
-id: 4668
 title: God nok Sjelesurfing
 description: "Soul Surfer er nå å finne på DVD og Blu-Ray. Det er en god familiefilm, men som blir litt for Hollywood-ifisert."
 image: /wp-content/uploads/2012/07/Soul-Surfer-Film-620x342.jpg
@@ -28,16 +27,16 @@ tags:
   - Titus Kinimaka
 rating: 7
 movie: "Soul Surfer"
-
 ---
-**Soul Surfer er nå å finne på DVD og Blu-Ray. Det er en god familiefilm, men som blir litt for Hollywood-ifisert.<!--more-->
+**Soul Surfer er nå å finne på DVD og Blu-Ray. Det er en god familiefilm, men som blir litt for Hollywood-ifisert.
 
+**Originaltittel:** Soul Surfer  
+**Sjanger:** Drama / Familiefilm
 
-Originaltittel: **Soul Surfer**
-Sjanger: **Drama / Familiefilm**
-Regi og manus:** Sean McNamara**
-Skuespillere: **Helen Hunt, Dennis Quaid, Craig T. Nelson,Kevin Sorbo, Jeremy Sumpter, Annasophia Robb,Ross Thomas, Lorraine Nicholson, Chris Brochu,Carrie Underwood, Sonya Balmores, Branscombe Richmond, Cody Gomes, Titus Kinimaka
-<img class="alignnone size-large wp-image-4669" src="/wp-content/uploads/2012/07/Soul-Surfer-Film-620x342.jpg" alt="" width="620" height="342" /></a><a href="//filmbloggen.net/2012/07/04/god-nok-sjelesurfing/soul-surfer-film/" rel="attachment wp-att-4669"><br /> _Foto: Walt Disney_
+Regi og manus: **Sean McNamara**
+Skuespillere: **Helen Hunt, Dennis Quaid, Craig T. Nelson,Kevin Sorbo, Jeremy Sumpter, Annasophia Robb,Ross Thomas, Lorraine Nicholson, Chris Brochu,Carrie Underwood, Sonya Balmores, Branscombe Richmond, Cody Gomes, Titus Kinimaka
+<img class="alignnone size-large wp-image-4669" src="/wp-content/uploads/2012/07/Soul-Surfer-Film-620x342.jpg" alt="" width="620" height="342" /></a><a href="//filmbloggen.net/2012/07/04/god-nok-sjelesurfing/soul-surfer-film/" rel="attachment wp-att-4669">  
+_Foto: Walt Disney_
 
 Soul Surfer er basert på den sanne historien om Bethany Hamilton som mistet en arm etter et haiangrep. Jenta kjempet seg tilbake i vannet og ble en suksessfull surfer. Filmen handler mye om hvordan livet fort kan bli snudd opp/ned og det å aldri gi opp uansett hvor mye som står i mot. Det kommer litt for tydelig frem i filmen at denne er lagd for å melke en inspirerende historie og det blir litt for mange klisjèer.
 

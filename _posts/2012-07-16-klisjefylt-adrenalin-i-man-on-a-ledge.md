@@ -1,5 +1,4 @@
 ---
-id: 5071
 title: Klisjèfylt adrenalin i Man on a Ledge
 description: "Man on a Ledge er fullstendig urealistisk å mangler grep på den virkelige verden, og det er bare en av filmens mange problemer."
 image: /wp-content/uploads/2012/07/oetgada12-620x412.jpg
@@ -9,8 +8,8 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/07/16/klisjefylt-adrenalin-i-man-on-a-ledge/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Thriller
 tags:
   - Anthony Mackie
@@ -25,17 +24,13 @@ tags:
   - Titus Welliver
 rating: 5
 movie: "Man on a Ledge"
-
 ---
-**Man on a Ledge er fullstendig urealistisk å mangler grep på den virkelige verden, og det er bare en av filmens mange problemer.<!--more-->
+**Man on a Ledge er fullstendig urealistisk å mangler grep på den virkelige verden, og det er bare en av filmens mange problemer.
 
-
-**
-
-**Originaltittel:** Man on a Ledge
-**Sjanger:** Thriller / Action
-**Regi:** Asger Leth
-**Manus:** Pablo F. Fenjves
+**Originaltittel:** Man on a Ledge  
+**Sjanger:** Thriller / Action  
+**Regi:** Asger Leth  
+**Manus:** Pablo F. Fenjves  
 **Skuespillere:** Sam Worthington, Elizabeth Banks, Jamie Bell, Anthony Mackie, Ed Harris, Titus Welliver, Genesis Rodriguez
 
 <img class="alignnone size-large wp-image-5074" src="/wp-content/uploads/2012/07/oetgada12-620x412.jpg" alt="" width="620" height="412" />
@@ -49,4 +44,4 @@ Jeg har aldri vært en fan av Worthington, og syntes han er en usmakelig skuespi
 
 Når sant skal sies var det ett par scener som fikk meg til å glemme alt det dårlige, og spesielt en ekstremt urealistisk scene mot slutten er som en ordentlig drømmesekvens, og den er greit nok utført. Om man klarer å overse det faktum at den er fullstendig fiksjon. Man on a Ledge blir for kjedelig og klisjefylt i lengden, men kan være moro å se på en lørdagskveld om du ønsker lett adrenalin og action.
 
-{% include youtube.html id="YWSdm4K-9_0" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «Man on a Ledge» på YouTube](https://www.youtube.com/results?search_query=Man+on+a+Ledge+trailer)._

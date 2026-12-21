@@ -1,33 +1,30 @@
 ---
-id: 1862
 title: Pulserende kjærlighet og voldsomt begjær
 description: "Woody Allen serverer oss et gripende drama ulikt noe annet. Den britiske overklassen blir fremstilt på en fremragende måte!"
 image: /wp-content/uploads/2012/01/match-point-620x401.jpg
 thumb: /assets/thumbs/2012-01-16-pulserende-kjaerlighet-og-voldsomt-begjaer.jpg
 date: 2012-01-16T10:39:21+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/01/16/pulserende-kjaerlighet-og-voldsomt-begjaer/
 categories:
   - Drama
 tags:
-  - Brian Cox.
+  - Brian Cox
   - Emily Mortimer
   - Jonathan Rhys Meyers
   - Matthew Goode
   - Scarlett Johansson
 rating: 10
-
 ---
 **Woody Allen serverer oss et gripende drama ulikt noe annet. Den britiske overklassen blir fremstilt på en fremragende måte!**
 
-**<!--more-->Originaltittel:** Match Point
-
-
-**Sjanger:** Drama
-**Regi:** Woody Allen
-**Skuespillere:** Jonathan Rhys Meyers, Scarlett Johansson, Emily Mortimer, Matthew Goode & Brian Cox.
+**Originaltittel:** Match Point  
+**Sjanger:** Drama  
+**Regi:** Woody Allen  
+**Skuespillere:** Jonathan Rhys Meyers, Scarlett Johansson, Emily Mortimer, Matthew Goode & Brian Cox.  
 **Spilletid:** 2 timer og 4 minutter
+
 <img class="alignnone size-large wp-image-1926" src="/wp-content/uploads/2012/01/match-point-620x401.jpg" alt="" width="620" height="401" />
 Woody Allen er en regissør jeg har hørt mye snakk om, men jeg har ikke oppdaget hvor fantastisk han er før nå. Han er blant annet mannen bak suksessene «Annie Hall», «Manhattan» og den relativt nye «Midnight in Paris». Han fokuserer mye på romanser, kjærlighet og selvrealisering.
 

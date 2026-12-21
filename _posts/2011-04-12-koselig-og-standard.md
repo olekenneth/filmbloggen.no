@@ -1,5 +1,4 @@
 ---
-id: 128
 title: Koselig og standard
 description: "Rachel McAdams og Harrison Ford i en romantisk komedie. Utganspunktet er jo litt interessant. (Anmeldelse av Morning Glory)"
 image: /wp-content/uploads/2011/04/morning-glory-e1310639205692-620x400.jpg
@@ -22,19 +21,17 @@ tags:
   - Rachel McAdams
   - Reed Birney
   - Vanessa Aspillaga
-
 ---
 **Rachel McAdams og Harrison Ford i en romantisk komedie. Utganspunktet er jo litt interessant.**
 (Anmeldelse av Morning Glory)
 
 [<img class="alignnone size-large wp-image-130" title="Morning Glory" src="/wp-content/uploads/2011/04/morning-glory-e1310639205692-620x400.jpg" alt="" width="620" height="400" />](/wp-content/uploads/2011/04/morning-glory.jpg)
 
-**Originaltittel:** Morning Glory**
-Kategori:** Romantisk komedie
+**Originaltittel:** Morning Glory  
+**Sjanger:** Romantisk komedie  
+**Regi:** Roger Michell  
+**Skuespillere:** Rachel McAdams, Harrison Ford, Diane Keaton og Patrick Wilson  
 **Spilletid:** 1 time og 47 minutter
-**Regissør:** Roger Michell
-**Med:** Rachel McAdams, Harrison Ford, Diane Keaton og Patrick Wilson
-****
 
 Til en viss grad en helt standardhistorie. Men det er unntak. Becky Fuller (Rachel McAdams) er lidenskapelig opptatt av jobben sin og drømmen som hun har jaktet siden hun var 8, nemlig å produsere et show på landsdekkende TV. Hu er overentusiastisk og jobber alltid ti ganger mer enn alle andre. Dette er heldigvis ingen gjennomsyra «chick-flick» som ender opp med at gutten gjør noe feil og må vinne jenta tilbake. Dette er på mange måter en mye mer realistisk film, som et forhold utvikler seg rolig og fint.
 

@@ -1,5 +1,4 @@
 ---
-id: 415
 title: 'Fra skuffen: The Company Men'
 description: "Jeg har valgt meg ut The Company Men denne uka. En film om finanskrisa og hvordan den traff mange veldig hardt."
 image: /wp-content/uploads/2011/06/the-company-men1-620x412.jpg
@@ -19,15 +18,15 @@ tags:
   - Tommy Lee Jones
 rating: 7
 movie: "The Company Men"
-
 ---
-**Jeg har valgt meg ut The Company Men denne uka. En film om finanskrisa og hvordan den traff mange veldig hardt.**<!--more-->
+**Jeg har valgt meg ut The Company Men denne uka. En film om finanskrisa og hvordan den traff mange veldig hardt.**
 
-****Originaltittel:**** The Company Men****
-Kategori:**** Drama**
-**Spilletid:**** 1 time og 47 minutter**
-**Regissør:**** John Wells
-**Med:** Ben Affleck, Tommy Lee Jones, Chris Cooper, Kevin Costner og Maria Bello.
+**Originaltittel:** The Company Men  
+**Sjanger:** Drama  
+**Regi:** John Wells  
+**Skuespillere:** Ben Affleck, Tommy Lee Jones, Chris Cooper, Kevin Costner og Maria Bello.  
+**Spilletid:** 1 time og 47 minutter
+
 <img class="alignnone size-large wp-image-1930" src="/wp-content/uploads/2011/06/the-company-men1-620x412.jpg" alt="" width="620" height="412" />
 Nok en dramafilm i «Fra skuffen»-spalten. Jaja, dere får overleve. Må vel innrømme at dette er favorittsjangeren og det er som oftest at det er her vi finner de dypeste og beste filmene. The Company Men handler rundt Bobby Walker (Affleck), Gene McLary (Lee Jones) og Phil Woodward (Cooper). Alle tre lever gode liv med porsche i garasjen, en flott familie og svære hus før de alle blir rammet av downsizingen i GTX. Et desperat forsøk av firmaet for å prøve å holde aksjene oppe i finanskrisa. Mennene reagerer som de aller fleste ville gjort i samme situasjon. Først godtar man det ikke før man går over til å føle depresjon og verdiløshet. Klarer man ikke en gang å forsørge familien sin?
 

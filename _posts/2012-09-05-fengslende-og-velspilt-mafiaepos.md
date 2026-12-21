@@ -1,32 +1,29 @@
 ---
-id: 6808
 title: Fengslende og velspilt mafiaepos
 description: "John Hillcoat er i ferd med å etablere seg som en av filmbransjens største leverandører av mørke, voldelige filmepos."
 image: /wp-content/uploads/2012/09/kctxhcr6-620x407.jpg
 thumb: /assets/thumbs/2012-09-05-fengslende-og-velspilt-mafiaepos.jpg
 date: 2012-09-05T12:36:00+00:00
-author: anders
+author: Anders
 layout: post
 permalink: /2012/09/05/fengslende-og-velspilt-mafiaepos/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Drama
 rating: 9
 movie: "Lawless"
-
 ---
 **John Hillcoat er i ferd med å etablere seg som en av filmbransjens største leverandører av mørke, voldelige filmepos.**
 
-<!--more-->
-
-**Originaltittel:** Lawless
+**Originaltittel:** Lawless  
+**Sjanger:** Action / Drama / Mafia  
+**Regi:** John Hillcoat  
+**Manus:** Nick Cave  
 **Spilletid:** 115 minutter
-**Sjanger:** Action / Drama / Mafia
-**Regi:** John Hillcoat
-**Manus:** Nick Cave
+
 **Musikk:** Nick Cave og Warren Ellis
-**Skuespillere:** Shia LeBeouf, Tom Hardy, Jason Clarke, Guy Pearce, Gary Oldman, Mia Wasikowska, Jessica Chastain
+**Skuespillere:** Shia LeBeouf, Tom Hardy, Jason Clarke, Guy Pearce, Gary Oldman, Mia Wasikowska, Jessica Chastain
 <img class="alignnone size-large wp-image-6815" src="/wp-content/uploads/2012/09/kctxhcr6-620x407.jpg" alt="" width="620" height="407" />
 **Foto: SF Norge**
 

@@ -1,5 +1,4 @@
 ---
-id: 1791
 title: Mesterdetektiven med enklere plott og bedre humor
 description: "Robert Downey Jr. er tilbake i nok en storfilm om detektiven Sherlock Holmes. Vi fortsetter der vi slapp i forrige film og Holmes jakter etter Professor…"
 image: /wp-content/uploads/2012/01/afqlyiu6-620x412.jpg
@@ -22,15 +21,15 @@ tags:
   - Stephen Fry
 rating: 8
 movie: "Sherlock Holmes: A Game of Shadows"
-
 ---
-**Robert Downey Jr. er tilbake i nok en storfilm om detektiven Sherlock Holmes. Vi fortsetter der vi slapp i forrige film og Holmes jakter etter Professor Moriarty.** <!--more-->
+**Robert Downey Jr. er tilbake i nok en storfilm om detektiven Sherlock Holmes. Vi fortsetter der vi slapp i forrige film og Holmes jakter etter Professor Moriarty.**
 
-**Originaltittel:** Sherlock Holmes: A Game of Shadows****
-**Kategori:** ****Action / Adventure****
-**Spilletid:** ****2 timer og 6 minutter****
-**Regissør:****** Guy Ritchie****
-**Med: ******Robert Downey Jr., Jude Law, Stephen Fry, Jared Harris, Rachel McAdams, Noomi Rapace, Kelly Reilly og Geraldine James
+**Originaltittel:** Sherlock Holmes: A Game of Shadows  
+**Sjanger:** Action / Adventure  
+**Regi:** Guy Ritchie  
+**Skuespillere:** Robert Downey Jr., Jude Law, Stephen Fry, Jared Harris, Rachel McAdams, Noomi Rapace, Kelly Reilly og Geraldine James  
+**Spilletid:** 2 timer og 6 minutter
+
 <img class="alignnone size-large wp-image-1792" src="/wp-content/uploads/2012/01/afqlyiu6-620x412.jpg" alt="" width="620" height="412" />
 Den andre filmen om Sherlock Holmes var oppløftende. Robert Downey Jr. og Jude Law har fortsatt en god kjemi på lerrettet og det kommer lett frem at de har hatt det vanvittig morsomt sammen på sett. A Game of Shadows fortsetter der forrige film slapp og Holmes er på jakt etter Professor James Moriarty (spilt bra av Jared Harris) som virker som å være den eneste som er på nivå med herr Holmes. Anarkister tar ansvar for bombeattentater flere steder i Europa. Og mens situasjonen spisser seg mot krig, mistenker Sherlock professor Moriarty for å være hjernen bak. Jeg føler at plottet i film nummer to er noe simplere, men at det nødvendigvis ikke bare er negativt. Utviklen går kjappere og det er mer fokus på humor og action.
 

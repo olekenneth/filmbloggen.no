@@ -1,5 +1,4 @@
 ---
-id: 3100
 title: Hvem er hvem i Game of Thrones
 description: "Her er den fullstendige oversikten over de forskjellige store familiene og hvilken sammenheng alle de nye karakterene har med de gamle."
 image: /wp-content/uploads/2012/04/Skjermbilde-2012-04-25-kl.-12.29.19-620x379.png
@@ -10,51 +9,50 @@ layout: post
 permalink: /2012/04/25/fullstendig-oversikt-over-game-of-thrones/
 categories:
   - Action
-  - Artikler
   - Drama
   - Eventyr
+  - Artikler
 tags:
-  - baratheon
-  - bolton
-  - familiene
-  - familietre
-  - family trees
-  - film
-  - frey
-  - game of thrones
-  - greyjoy
-  - hbo
-  - house
-  - imdb
-  - jack gleeson
-  - lannister
-  - lena headey
+  - Baratheon
+  - Bolton
+  - Familiene
+  - Familietre
+  - Family Trees
+  - Film
+  - Frey
+  - Game of Thrones
+  - Greyjoy
+  - HBO
+  - House
+  - IMDb
+  - Jack Gleeson
+  - Lannister
+  - Lena Headey
   - Mark Addy
-  - martell
-  - oversikt
-  - persongalleri
-  - peter dinklage
+  - Martell
+  - Oversikt
+  - Persongalleri
+  - Peter Dinklage
   - Roberts Rebellion
-  - stark
-  - targaryen
-  - the brotherhood without banners
+  - Stark
+  - Targaryen
+  - The Brotherhood Without Banners
   - The Free Folk
   - The Mad King
   - The Nights Watch
-  - tully
-  - tv
-  - tyrell
+  - Tully
+  - TV
+  - Tyrell
   - Wildlings
-
 ---
-**Her er den fullstendige oversikten over de forskjellige store familiene og hvilken sammenheng alle de nye karakterene har med de gamle.**<!--more-->
+**Her er den fullstendige oversikten over de forskjellige store familiene og hvilken sammenheng alle de nye karakterene har med de gamle.**
 
 Game of Thrones har siden det kom ut vært den serien jeg alltid får med meg med en gang en ny episode er tilgjengelig. Aldri før har jeg sett noe mer gjennomført og sinnsykt bra. Dette er en dramaserie laget av HBO basert på bøkene til George R. R. Martin. Mange av de jeg har pratet med om serien har hatt problemer med å følge med og sliter med å få med seg deler av plottet på grunn av at det er vanvittig mye å følge med på. Jeg valgte å lage denne guiden fordi det som gjør den så bra er alle de gode bakgrunnshistoriene og forholdene.
 
 [<img class="alignnone size-large wp-image-3115" alt="Skjermbilde 2012-04-25 kl. 12.29.19" src="/wp-content/uploads/2012/04/Skjermbilde-2012-04-25-kl.-12.29.19-620x379.png" width="620" height="379" />](/wp-content/uploads/2012/04/Skjermbilde-2012-04-25-kl.-12.29.19.png)
 VERDENSKART: Kartet viser de to kontinentene der serien foregår.
 
-Flere jeg har snakket med sier at de har sittet under episoder og tenkt: «Hvem faen er det her?» Under vil jeg prøve å gi en oversikt over de forskjellige familiene, litt hva de står for og hvor de forskjellige står overfor hverandre. Noen av familiene er veldig godt forklart så langt, så de vil jeg ikke skrive så mye om. Det vil forhåpentligvis gjøre det lettere å skjønne en av de beste seriene som er laget. Under alle familietrærne og forhistoriene til familiene har jeg tatt for meg det som er grunnen til Roberts opprør og alt som skjedde når Aegon the Conqueror samlet de «seven kingdoms». Lykke til med lesingen!
+Flere jeg har snakket med sier at de har sittet under episoder og tenkt: «Hvem faen er det her?» Under vil jeg prøve å gi en oversikt over de forskjellige familiene, litt hva de står for og hvor de forskjellige står overfor hverandre. Noen av familiene er veldig godt forklart så langt, så de vil jeg ikke skrive så mye om. Det vil forhåpentligvis gjøre det lettere å skjønne en av de beste seriene som er laget. Under alle familietrærne og forhistoriene til familiene har jeg tatt for meg det som er grunnen til Roberts opprør og alt som skjedde når Aegon the Conqueror samlet de «seven kingdoms». Lykke til med lesingen!
 
 * * *
 
@@ -63,7 +61,7 @@ Flere jeg har snakket med sier at de har sittet under episoder og tenkt: «Hvem
 [<img class="alignnone size-large wp-image-3103" alt="Skjermbilde 2012-04-24 kl. 22.28.29" src="/wp-content/uploads/2012/04/Skjermbilde-2012-04-24-kl.-22.28.29-620x373.png" width="620" height="373" />](/wp-content/uploads/2012/04/Skjermbilde-2012-04-24-kl.-22.28.29.png)
 HOUSE BARATHEON: «Ours is the Fury»
 
-Som du ser er det tre brødre på toppen av Baratheon-familien: Robert, Stannis og Renly. Robert er eldst og Renly er yngst. Etter at Robert ledet opprøret som førte til Aerys Targaryens (the Mad King) død, overtok han tronen og House Baratheon har styrt de syv kongeriker siden. Krigen startet på grunn av at Rhaegar Targaryen kidnappet Roberts forlovede, Lyanna Stark. Les mer om det under familietrærne der jeg har samlet alt.
+Som du ser er det tre brødre på toppen av Baratheon-familien: Robert, Stannis og Renly. Robert er eldst og Renly er yngst. Etter at Robert ledet opprøret som førte til Aerys Targaryens (the Mad King) død, overtok han tronen og House Baratheon har styrt de syv kongeriker siden. Krigen startet på grunn av at Rhaegar Targaryen kidnappet Roberts forlovede, Lyanna Stark. Les mer om det under familietrærne der jeg har samlet alt.
 
 Etter Roberts død tok hans sønn Joffrey over som konge. Må jo bare legge til at Joffrey er en motbydelig drittunge som vi alle hater. Og la oss håpe at han blir drept snart (fantastisk skuespill av unge Jack Gleeson).
 
@@ -179,7 +177,7 @@ Kanskje den letteste familien å ha oversikt over, siden nesten alle er døde. D
 
 Daenerys ble giftet bort av sin bror til Khal Drogo. De som har fulgt med, vet jo alt som har skjedd der. Rimelig greit å ha kontroll på. Også verdt å merke seg Master Aemon, som er prest i The Nights Watch og onkelen til «The Mad King» – altså grandonkelen til Daenerys.
 
-Forhistorien til Targaryen-familien er lang og interessant. De var en del av den største nasjonen som dette kontinentet noensinne har sett. Nemlig «Valyria». Targaryen-familien valgte å flytte bort fra Valyria når en av de får et visjon om at hele Valyria kommer til å gå under. Derfor flytter de til Dragonstone som er litt vest for Valyria. Noen år senere så kommer visjonet til virkelighet og alle i Valyria dør. Det er ingen som vet helt hva som skjer annet enn at store steiner kommer regnende ned fra himmelen og dreper alle som bor der. De er nå de eneste gjenlevende menneskene fra Valyria. Familien og dens lille hær blir værende på Dragonstone i litt under 100 år, før Aegon Targeryen ser lengre mot vest og Westeros. Han ser et land som er veldig fruktbart og tar med seg sine to søsterkoner og sine tre drager. Han knuser all motstand med sine drager og blir videre kun kalt Aegon the Conqueror.
+Forhistorien til Targaryen-familien er lang og interessant. De var en del av den største nasjonen som dette kontinentet noensinne har sett. Nemlig «Valyria». Targaryen-familien valgte å flytte bort fra Valyria når en av de får et visjon om at hele Valyria kommer til å gå under. Derfor flytter de til Dragonstone som er litt vest for Valyria. Noen år senere så kommer visjonet til virkelighet og alle i Valyria dør. Det er ingen som vet helt hva som skjer annet enn at store steiner kommer regnende ned fra himmelen og dreper alle som bor der. De er nå de eneste gjenlevende menneskene fra Valyria. Familien og dens lille hær blir værende på Dragonstone i litt under 100 år, før Aegon Targeryen ser lengre mot vest og Westeros. Han ser et land som er veldig fruktbart og tar med seg sine to søsterkoner og sine tre drager. Han knuser all motstand med sine drager og blir videre kun kalt Aegon the Conqueror.
 
 Til slutt om House Targaryen så vil jeg fortelle litt om det som skjedde i andre episode i sesong tre. Da får vi et gjensyn med ser Barristan Selmy. Han var noe vi så mye i sesong en fram til han fikk sparken i Joffrey’s Kings Guard. Han fikk beskjed om at han er for gammel og at han ikke kan beskytte noen lenger. Allikevel så er han av de aller fleste regnet som en av de beste krigerne i landet. Ser Jaime Lannister var hans væpner og Jaime ser på ser Barristan som en av de beste. Han er en mann full av ære og lojalitet. Når Robert ledet opprøret mot the Mad King så hadde Robert mulighet til å drepe Ser Barristan flere ganger og Robert sørget til og med for at han fikk medisinsk hjelp isteden for han selv når de begge var skadet. Robert hadde meget stor respekt for Ser Barristan og det var derfor han gjorde han til Lord Commander av the Kings Guard.
 
@@ -192,7 +190,7 @@ Til slutt om House Targaryen så vil jeg fortelle litt om det som skjedde i andr
 [<img class="alignnone size-large wp-image-10866" alt="Skjermbilde-2013-04-11-kl.-17.02.59" src="/wp-content/uploads/2012/04/Skjermbilde-2013-04-11-kl.-17.02.59-620x319.png" width="620" height="319" />
 ](/wp-content/uploads/2012/04/Skjermbilde-2013-04-11-kl.-17.02.59.png) HOUSE TULLY: «Family, Duty, Honor»
 
-Lysa Tully er en klin kokos dame som styrer The Vale. Hun var gift med Jon Arryn som var «The Kings Hand» før Ned Stark. Jon Arryn fikk i oppdrag av Aerys (the Mad King) å drepe Ned Stark og Robert Baretheon. Isteden velger han å marsjere sammen med de i opprør.  Etter at Joffrey drepte Ned Stark, flyktet Lysa opp til The Eyrie. Det som ikke står på familietreet over her er at hun har en sønn, Robin. Lysa har holdt sine menn unna krigen hele veien, og gjør alt hun kan for å beskytte sønnen sin. Hun nekter til og med å hjelpe sin egen nevø Robb i hans opprør mot Joffrey.
+Lysa Tully er en klin kokos dame som styrer The Vale. Hun var gift med Jon Arryn som var «The Kings Hand» før Ned Stark. Jon Arryn fikk i oppdrag av Aerys (the Mad King) å drepe Ned Stark og Robert Baretheon. Isteden velger han å marsjere sammen med de i opprør.  Etter at Joffrey drepte Ned Stark, flyktet Lysa opp til The Eyrie. Det som ikke står på familietreet over her er at hun har en sønn, Robin. Lysa har holdt sine menn unna krigen hele veien, og gjør alt hun kan for å beskytte sønnen sin. Hun nekter til og med å hjelpe sin egen nevø Robb i hans opprør mot Joffrey.
 
 En som kommer inn i sesong tre er en mann som heter Brynden Tully. Eller bare Blackfish Tully. Dette er onkelen til Lysa, Catelyn og Edmure. Altså broren til Hoster Tully. Han er en høyt respektert krigskommandør og ridder. Selv om han har småkranglet litt med sin storebror Hoster, hovedsaklig på grunn av at han aldri giftet seg med damer som kunne skapt gode allianser for House Tully så er Blackfish en svært hengiven familiemann. Han skulle i utgangspunktet blitt introdusert i serien i sesong 2, men han ble aldri castet. En karakter som det blir kjempespennende å følge med.
 
@@ -205,9 +203,9 @@ HOUSE TYRELL: «Growing Strong»
 
 En veldig interessant familie. De ble ikke en stor familie av Westeros før Aegon Targeryen drepte King Gardener i det store slaget som bare blir kalt «The Field of Fire». Her samlet Loren Lannister (King of the Rock) og Mern Gardener (King of the Reach) en hær på 60.000 menn for å stoppe invasjonen til Aegon the Conqueror ved en stor hvetemark. Aegon kommer med sin lille hær som etter kort tid tar halen mellom beina og løper fra denne mektige massen av krigere. Så for første (og eneste) gang i løpet av invasjonen og overtakelsen av Westeros tar Aegon Targeryen fram alle sine tre drager. De brenner 4000 menn levende i hvetemarken og alt tar fyr, derav navnet «The Field of Fire». Mern Gardener er en av disse og hans hus dør med han.
 
-Det er da Harlen Tyrell som er steward av Highgarden (slottet til Gardener) overgir slottet til Aegon. Han blir belønnet med å bli gjort Lord Paramount of the Reach og Warden of the South. Margaery og Loras Tyrell kjenner vi godt fra sesong to. Margeary var gift med Renly Baratheon og Loras var elskeren hans. Ny i sesong tre er Margaery og Loras sin bestemor Olenna. Hun blir populært kalt «The Queen of Thorns» på grunn av hennes sarkasme og intellekt. Hun er en mester i politikk og intriger. Hun klarer å manøvrere seg gjennom alle situasjoner som hun beviser allerede i sin første episode i tv-serien (sesong 3, episode 2).
+Det er da Harlen Tyrell som er steward av Highgarden (slottet til Gardener) overgir slottet til Aegon. Han blir belønnet med å bli gjort Lord Paramount of the Reach og Warden of the South. Margaery og Loras Tyrell kjenner vi godt fra sesong to. Margeary var gift med Renly Baratheon og Loras var elskeren hans. Ny i sesong tre er Margaery og Loras sin bestemor Olenna. Hun blir populært kalt «The Queen of Thorns» på grunn av hennes sarkasme og intellekt. Hun er en mester i politikk og intriger. Hun klarer å manøvrere seg gjennom alle situasjoner som hun beviser allerede i sin første episode i tv-serien (sesong 3, episode 2).
 
-> Ble en stor familie etter slaget ved «The Field of Fire»
+> Ble en stor familie etter slaget ved «The Field of Fire»
 
 * * *
 
@@ -215,7 +213,7 @@ Det er da Harlen Tyrell som er steward av Highgarden (slottet til Gardener) over
 
 [<img class="alignnone size-large wp-image-10868" alt="Skjermbilde-2013-04-11-kl.-17.03.36" src="/wp-content/uploads/2012/04/Skjermbilde-2013-04-11-kl.-17.03.36-620x392.png" width="620" height="392" />](/wp-content/uploads/2012/04/Skjermbilde-2013-04-11-kl.-17.03.36.png)
 
-For 8000 år siden var det mennene i nord som dreiv tilbake «the White Walkers», bygde den store muren og dannet «the Nights Watch». Det var en stor ære å være med i denne hellige ordenen. Nå er det kun voldtekstmenn, tyver og mordere som blir henvist til muren. Med unntak av noen få barn av store familier. Som Samwell Tarly, Benjen Stark og Jon Snow. Det er kun i nord man fortsatt ser på denne ordenen som noe som er nyttig og nødvendig. Alle andre steder i landet så ser du kun på «the Wildlings» som korttenkte aper som aldri er noen reell trussel. Det er hele 19 slott langs med muren, men på grunn av så små ressurser er det kun tre som er i bruk. «Castle Black», «The Shadow Tower» og «Eastwatch by the Sea» er de tre.
+For 8000 år siden var det mennene i nord som dreiv tilbake «the White Walkers», bygde den store muren og dannet «the Nights Watch». Det var en stor ære å være med i denne hellige ordenen. Nå er det kun voldtekstmenn, tyver og mordere som blir henvist til muren. Med unntak av noen få barn av store familier. Som Samwell Tarly, Benjen Stark og Jon Snow. Det er kun i nord man fortsatt ser på denne ordenen som noe som er nyttig og nødvendig. Alle andre steder i landet så ser du kun på «the Wildlings» som korttenkte aper som aldri er noen reell trussel. Det er hele 19 slott langs med muren, men på grunn av så små ressurser er det kun tre som er i bruk. «Castle Black», «The Shadow Tower» og «Eastwatch by the Sea» er de tre.
 
 Nå som de ville i nord samler seg rundt en ny leder spørs det om de få som står på muren klarer å stå i mot.
 
@@ -227,13 +225,13 @@ Nå som de ville i nord samler seg rundt en ny leder spørs det om de få som st
 
 [<img class="alignnone size-large wp-image-10869" alt="Skjermbilde-2013-04-11-kl.-17.18.56" src="/wp-content/uploads/2012/04/Skjermbilde-2013-04-11-kl.-17.18.56-620x394.png" width="620" height="394" />](/wp-content/uploads/2012/04/Skjermbilde-2013-04-11-kl.-17.18.56.png)
 
-The Free Folk som de kaller seg selv, eller Wildlings som de blir kalt sør for muren er en gjeng på åtte forskjellige stammer som i utgangspunktet bare var uheldige som bodde nord for muren når den ble bygget. De er direkte stammet ned fra «the First Men», samme som Stark og resten av de som bor i Nord.
+The Free Folk som de kaller seg selv, eller Wildlings som de blir kalt sør for muren er en gjeng på åtte forskjellige stammer som i utgangspunktet bare var uheldige som bodde nord for muren når den ble bygget. De er direkte stammet ned fra «the First Men», samme som Stark og resten av de som bor i Nord.
 
-Mance Rayder er «the King Beyond the Wall» og det er en stilling som ikke man har ved fødselsrett. Men ved enstemmig vedtak. Han skal lede The Free Folk sør for muren og klarte å samle de alle åtte stammene ved å si: «I told them they would die if we didnt.» Mance Rayder var selv en «Crow» eller et medlem av «the Nights Watch» og derfor kjenner han godt til deres taktikker.
+Mance Rayder er «the King Beyond the Wall» og det er en stilling som ikke man har ved fødselsrett. Men ved enstemmig vedtak. Han skal lede The Free Folk sør for muren og klarte å samle de alle åtte stammene ved å si: «I told them they would die if we didnt.» Mance Rayder var selv en «Crow» eller et medlem av «the Nights Watch» og derfor kjenner han godt til deres taktikker.
 
-Tormund Giantsbane er spilt av Norges egen Kristoffer Hivju. Han er en av Mance Rayders mest betrodde løytnanter og en bad-ass-to-the bone! Rattleshirt eller «the Lord of Bones» er også en av Mance Rayders løytnanter. Han ekte navn er ikke kjent. Han bruker en rustning som er laget av skjelleter av folk han har drept. Isteden for en hjelp så bruker han en skalle. Dette gjør han for å spre frykt hos sine fiender.
+Tormund Giantsbane er spilt av Norges egen Kristoffer Hivju. Han er en av Mance Rayders mest betrodde løytnanter og en bad-ass-to-the bone! Rattleshirt eller «the Lord of Bones» er også en av Mance Rayders løytnanter. Han ekte navn er ikke kjent. Han bruker en rustning som er laget av skjelleter av folk han har drept. Isteden for en hjelp så bruker han en skalle. Dette gjør han for å spre frykt hos sine fiender.
 
-Orell er en mann som kan se ting gjennom dyr sine øyne. Han ble først introdusert i episode to i sesong tre. Craster og Gilly er to karakterer som du også ser på «familietreet» over. Craster er i utgangspunktet en wildling, men lar the Nights Watch sove hos han mot at de gir han stål og våpen. Gilly er hans datter/kone som Samwell Tarly har sverget å redde i sesong to.
+Orell er en mann som kan se ting gjennom dyr sine øyne. Han ble først introdusert i episode to i sesong tre. Craster og Gilly er to karakterer som du også ser på «familietreet» over. Craster er i utgangspunktet en wildling, men lar the Nights Watch sove hos han mot at de gir han stål og våpen. Gilly er hans datter/kone som Samwell Tarly har sverget å redde i sesong to.
 
 * * *
 
@@ -241,15 +239,15 @@ Orell er en mann som kan se ting gjennom dyr sine øyne. Han ble først introdus
 
 [<img class="alignnone size-full wp-image-10870" alt="Skjermbilde-2013-04-11-kl.-17.18.27" src="/wp-content/uploads/2012/04/Skjermbilde-2013-04-11-kl.-17.18.27.png" width="611" height="371" />](/wp-content/uploads/2012/04/Skjermbilde-2013-04-11-kl.-17.18.27.png)
 
-Så til slutt av alle disse presentasjonene så har vi gutta som jeg elsker mest. De kaller seg for «The Brotherhood» og de tre gutta du ser over er de tøffeste, kuleste og mest mandige mennene du kan tenke deg. Lord Beric Dondarrion ble introdusert i sesong en. Han er lord of Blackhaven, som er en liten borg i the Stormlands. Han får i oppgave av Ned Stark som på det tidspunktet er «Hand of the King» å finne ser Gregor Clegane for hans groteske handlinger i the Riverlands. Ser Beric får med seg 100 menn til å henrette ser Gregor. Denne oppgaven mislykkes og hans menn blir slått av ser Gregor. Så blir Ned Stark henrettet og Lord Beric danner the Brotherhood Without Banners for å redde the Riverlands.
+Så til slutt av alle disse presentasjonene så har vi gutta som jeg elsker mest. De kaller seg for «The Brotherhood» og de tre gutta du ser over er de tøffeste, kuleste og mest mandige mennene du kan tenke deg. Lord Beric Dondarrion ble introdusert i sesong en. Han er lord of Blackhaven, som er en liten borg i the Stormlands. Han får i oppgave av Ned Stark som på det tidspunktet er «Hand of the King» å finne ser Gregor Clegane for hans groteske handlinger i the Riverlands. Ser Beric får med seg 100 menn til å henrette ser Gregor. Denne oppgaven mislykkes og hans menn blir slått av ser Gregor. Så blir Ned Stark henrettet og Lord Beric danner the Brotherhood Without Banners for å redde the Riverlands.
 
-Thoros of Myr er en prest som også er en kjent kriger. Under «Greyjoys Rebellion» var han den første mannen gjennom døra på slottet til House Greyjoy. Han er viden kjent for å dyppe sverdet sitt i wildfire før kamp for å skremme sine fiender. Vi ble introdusert for han i andre episode i den tredje sesongen, sammen med Anguy som er en vanvittig talentfull bueskytter.
+Thoros of Myr er en prest som også er en kjent kriger. Under «Greyjoys Rebellion» var han den første mannen gjennom døra på slottet til House Greyjoy. Han er viden kjent for å dyppe sverdet sitt i wildfire før kamp for å skremme sine fiender. Vi ble introdusert for han i andre episode i den tredje sesongen, sammen med Anguy som er en vanvittig talentfull bueskytter.
 
 «_You’ve got nothing to fear from us, son. The Lords of Westeros want to burn the countryside; we’re trying to save it._» – Thoros of Myr.
 
-**Nå tenkte jeg at jeg skulle fortelle litt om hva som var begynnelsen av opprøret mot «The Mad King»:**
-Som de aller fleste vet så kidnappet Rhaegar Targeryen Lyanna Stark. Hun er da søsteren til Ned Stark og forloveden til Robert Baratheon. Det som da skjer er at Ned’s storebror Brandon drar rett til Kings Landing og krever friheten til søsteren sin. Han blir tatt til fange som forræder av «The Mad King» og han sender beskjed til faren til Ned og Brandon, Rickard Stark. Der sier «The Mad King» at han må komme til hovedstaden og betale løsepenger for å få tilbake sønnen sin. Rickard gjør som han får beskjed av kongen sin, men også han blir tatt til fange som forræder.
+**Nå tenkte jeg at jeg skulle fortelle litt om hva som var begynnelsen av opprøret mot «The Mad King»:**
+Som de aller fleste vet så kidnappet Rhaegar Targeryen Lyanna Stark. Hun er da søsteren til Ned Stark og forloveden til Robert Baratheon. Det som da skjer er at Ned’s storebror Brandon drar rett til Kings Landing og krever friheten til søsteren sin. Han blir tatt til fange som forræder av «The Mad King» og han sender beskjed til faren til Ned og Brandon, Rickard Stark. Der sier «The Mad King» at han må komme til hovedstaden og betale løsepenger for å få tilbake sønnen sin. Rickard gjør som han får beskjed av kongen sin, men også han blir tatt til fange som forræder.
 
-Aerys «The Mad King» tar så Rickard til tronerommet og fester lenker til armer og bein. Han ber så sine «alchemister» tenne «wildfire» under bena på Rickard sånn at han skal brenne i hjel. Rett før han tenner på så tar han Brandon inn i rommet. Brandon har en slags lenke rundt nakken. Han sier til Brandon at faren er en død mann med mindre Brandon kan redde han. Han legger så et sverd rett utenfor rekkevidden til Brandon. Jo mer Brandon prøver å nå sverdet jo trangere blir lenken rundt nakken hans. Faren Rickard skriker og blir brent i hjel, mens Brandon kveler seg selv til døde mens han prøver å nå sverdet. Dette ble gjort midt i tronerommet mens hans «Kings Guard» og andre viktige mennesker sto å så på med stor frykt og avsky. Deriblant ser Jaime Lannister.
+Aerys «The Mad King» tar så Rickard til tronerommet og fester lenker til armer og bein. Han ber så sine «alchemister» tenne «wildfire» under bena på Rickard sånn at han skal brenne i hjel. Rett før han tenner på så tar han Brandon inn i rommet. Brandon har en slags lenke rundt nakken. Han sier til Brandon at faren er en død mann med mindre Brandon kan redde han. Han legger så et sverd rett utenfor rekkevidden til Brandon. Jo mer Brandon prøver å nå sverdet jo trangere blir lenken rundt nakken hans. Faren Rickard skriker og blir brent i hjel, mens Brandon kveler seg selv til døde mens han prøver å nå sverdet. Dette ble gjort midt i tronerommet mens hans «Kings Guard» og andre viktige mennesker sto å så på med stor frykt og avsky. Deriblant ser Jaime Lannister.
 
 Etter dette skjer så er det ikke noe mer å prate om. Aerys sender Jon Arryn til å henrette Robert Baratheon og Ned Stark. Jon Arryn hadde vært mentor for begge to og valgte å ikke utføre oppgaven. Isteden så blir han med i opprøret mot kongen. Robert Baratheon sin hær angriper fra sør, mens Arryn og Stark samler sine styrker i nord.

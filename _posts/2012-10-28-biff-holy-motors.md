@@ -1,5 +1,4 @@
 ---
-id: 7779
 title: 'BIFF: Holy Motors'
 description: "Holy Motors er uten tvil den mest bemerkelsesverdige filmene så langt i år."
 image: /wp-content/uploads/2012/10/holy-motors-21-620x348.jpg
@@ -11,27 +10,26 @@ permalink: /2012/10/28/biff-holy-motors/
 categories:
   - Anmeldelser
   - Drama
-  - Eventyr
   - Komedie
   - Skrekk
+  - Eventyr
 tags:
   - Danis Lavant
   - David Lycnh
-  - Gasper Noé
+  - 'Gasper Noé'
   - Holy Motors
   - Leos Corax
   - Nicolas Winding Refn
 rating: 9
 movie: "Holy Motors"
-
 ---
-**Holy Motors er uten tvil den mest bemerkelsesverdige filmene så langt i år.<!--more-->**
+**Holy Motors er uten tvil den mest bemerkelsesverdige filmene så langt i år.**
 
-**Originaltittel:** Holy Motors**
-Sjanger:** Drama / Eventyr / Komedie / Skrekk**
-Regi:** Leos Corax**
-Manus:** Leos Corax**
-Skuespillere:** Denis Lavant, Edith Scob, Eva Mendes, Kylie Minogue
+**Originaltittel:** Holy Motors  
+**Sjanger:** Drama / Eventyr / Komedie / Skrekk  
+**Regi:** Leos Corax  
+**Manus:** Leos Corax  
+**Skuespillere:** Denis Lavant, Edith Scob, Eva Mendes, Kylie Minogue
 
 <img class="alignnone size-large wp-image-7780" src="/wp-content/uploads/2012/10/holy-motors-21-620x348.jpg" alt="" width="620" height="348" />
 
@@ -47,9 +45,4 @@ Skuespillere:** Denis Lavant, Edith Scob, Eva Mendes, Kylie Minogue
 
 **Holy Motors er underholdende fra start til slutt, og har ingen likeverdige. Den er briljant i sin estetiske stil, og alt fra regiarbeidet til skuespillet er verdt sin vekt i gull. Dette er uten tvil en film som må sees flere ganger, og det er ikke usannsynlig at den blir bedre etter at du ser den for andre eller tredje gangen.**
 
-
-**
-
 {% include youtube.html id="yQJrVEgOPRk" %}
-
-</strong>

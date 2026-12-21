@@ -1,5 +1,4 @@
 ---
-id: 4986
 title: Anthony Hopkins i Darren Aronofskys Noah
 description: "Jeg har fulgt Darren Aronofskys seneste prosjekt siden han utalte den første idéen."
 image: /wp-content/uploads/2012/07/41-620x412.jpg
@@ -17,12 +16,9 @@ tags:
   - Darren Aronofsky
   - Mathuselah
   - Noah
-  - russel crowe
-
+  - Russel Crowe
 ---
-**Jeg har fulgt Darren Aronofskys seneste prosjekt siden han utalte den første idéen. <!--more-->Nå begynner den endelig å ta form og det seneste er at Anthony Hopkins vil spille Mathuselah I Aronofskys bibelske film, Noah.
-
-<!--more-->**
+**Jeg har fulgt Darren Aronofskys seneste prosjekt siden han utalte den første idéen. Nå begynner den endelig å ta form og det seneste er at Anthony Hopkins vil spille Mathuselah I Aronofskys bibelske film, Noah.
 
 <img class="alignnone size-large wp-image-4987" src="/wp-content/uploads/2012/07/41-620x412.jpg" alt="" width="620" height="412" />
 _Darren Aronofsky snakker med Vincent Cassel under Black Swan-innspillingen
@@ -32,4 +28,4 @@ Det begynner å bli noen år siden _Black Swan_-regissør Darren Aronofsky begyn
 
 Nå er det også klart at den legandariske Anthony Hopkins vil spille Mathuselah. I følge den bibelske historien er Mathuselah farfaren til Noah og sto som en av verdens eldste personer før han døde, en uke før flommen. Dette er ikke første gang Hopkins tar del i et episk periodedrama, men han har også ett par dårlige prestasjoner på CVen, spesielt når vi ser på slike sjangerfilmer som dette. Derfor vil det bli spennende å se om han klarer å gå inn i rollen som en 969 år gammel mann, eller om han nok engang tar det alt for langt.
 
-**Noah er planlagt på kino i mars 2014, men det er høyst sannsynlig at den datoen endres.******
+**Noah er planlagt på kino i mars 2014, men det er høyst sannsynlig at den datoen endres.

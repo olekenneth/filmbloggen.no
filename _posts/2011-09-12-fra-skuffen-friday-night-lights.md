@@ -1,5 +1,4 @@
 ---
-id: 833
 title: 'Fra skuffen: Friday Night Lights'
 description: "Nok en idrettsfilm til «Fra skuffen»-spalten. Denne uka er det Friday Night Lights med Billy Bob Thornton som senere ble en suksessfull tv-serie."
 image: /wp-content/uploads/2011/09/friday-night-lights-2004-16-g-e1315861386618.jpg
@@ -23,13 +22,14 @@ movie: "Friday Night Lights"
 ---
 **Nok en idrettsfilm til «Fra skuffen»-spalten. Denne uka er det Friday Night Lights med Billy Bob Thornton som senere ble en suksessfull tv-serie.
 [<img class="alignnone size-full wp-image-863" title="friday-night-lights-2004-16-g" src="/wp-content/uploads/2011/09/friday-night-lights-2004-16-g-e1315861386618.jpg" alt="" width="400" height="295" />](/wp-content/uploads/2011/09/friday-night-lights-2004-16-g-e1315861386618.jpg)
-Originaltittel: **Friday Night Lights
-**Kategori:** Drama/Sport
-**Spilletid:** 1 time og 58 minutter
-**Regissør:** Peter Berg
-**Med: **Billy Bob Thornton, Lucas Black,Jay Hernandez, Derek Luke, Garrett Hedlund, Tim McGraw
 
-Friday Night Lights handler om det lokale high-school fotballaget Permian Panthers i Odessa, Texas. Filmen er en vanvittig skildring av en amerikansk småby. Det eneste som har noe å si det er am. fotball. Livet i byen er trist og stusselig. Delt av rasen og en økonomi som er helt krise. Guttene har for å si det mildt ikke mye å se fram til i livet. Men som filmen sier: «Every friday hope comes alive». Alle butikker stenger og alle av Odessa’s innbyggere går på kamp. Fotballtreneren for mer betalt enn rektoren på skolen og det finnes rett og slett ingenting annet å gjøre enn å bli besatt av fotball. For å best forklare hvilke tilstander det er så er det når en av byens innbyggere ringer inn til den lokale radiokanalen etter at Panthers har tapt: «there is to much learning going on at that school». Det er rett og slett helt sykt hvor mye fotball betyr.
+**Originaltittel:** Friday Night Lights  
+**Sjanger:** Drama/Sport  
+**Regi:** Peter Berg  
+**Skuespillere:** Billy Bob Thornton, Lucas Black,Jay Hernandez, Derek Luke, Garrett Hedlund, Tim McGraw  
+**Spilletid:** 1 time og 58 minutter
+
+Friday Night Lights handler om det lokale high-school fotballaget Permian Panthers i Odessa, Texas. Filmen er en vanvittig skildring av en amerikansk småby. Det eneste som har noe å si det er am. fotball. Livet i byen er trist og stusselig. Delt av rasen og en økonomi som er helt krise. Guttene har for å si det mildt ikke mye å se fram til i livet. Men som filmen sier: «Every friday hope comes alive». Alle butikker stenger og alle av Odessa’s innbyggere går på kamp. Fotballtreneren for mer betalt enn rektoren på skolen og det finnes rett og slett ingenting annet å gjøre enn å bli besatt av fotball. For å best forklare hvilke tilstander det er så er det når en av byens innbyggere ringer inn til den lokale radiokanalen etter at Panthers har tapt: «there is to much learning going on at that school». Det er rett og slett helt sykt hvor mye fotball betyr.
 
 Filmen fokuserer på flere personer i løpet av to timer. Men han vi får sett mest til er Coach Gary Gaines, spilt av Billy Bob Thornton. Ingen andre i byen får merke mer på det enorme presset. Om det er på en fancy middag eller noen han møter på gata. Alle har en mening om hvordan han bør spille og hvem som skal spille. Gaines ignorerer bare og nikker høflig.
 

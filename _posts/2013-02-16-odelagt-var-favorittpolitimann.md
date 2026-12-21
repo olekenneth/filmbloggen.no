@@ -1,5 +1,4 @@
 ---
-id: 10010
 title: Ødelagt vår favorittpolitimann
 description: "Kun et ord kan beskrive a Good Day to Die Hard for meg; og det ordet er skuffelse. Det er snakk om en sjette film derpolitimannen John McClane skal…"
 image: /wp-content/uploads/2013/02/wcmjxds3-620x413.jpg
@@ -23,16 +22,15 @@ tags:
   - Yuliya Snigir
 rating: 4
 movie: "A Good Day to Die Hard"
-
 ---
-**Kun et ord kan beskrive a Good Day to Die Hard for meg; og det ordet er skuffelse. Det er snakk om en sjette film derpolitimannen John McClane skal pensjoneres for godt. Etter å ha sett femmeren så kan jeg ikke akkurat si at jeg gleder meg til det.<!--more-->**
+**Kun et ord kan beskrive a Good Day to Die Hard for meg; og det ordet er skuffelse. Det er snakk om en sjette film derpolitimannen John McClane skal pensjoneres for godt. Etter å ha sett femmeren så kan jeg ikke akkurat si at jeg gleder meg til det.**
 
-**Originaltittel:** A Good Day to Die Hard
-**Sjanger:** Action
-**Regi:** John Moore
-**Manus: **Skip Woods**
-** **Spilletid: **1 time og 33 minutter
-**Med:** Bruce Willis, Jai Courtney, Mary Elizabeth Winstead, Patrick Stewart, Megalyn Echikunwoke,Yuliya Snigir, Cole Hauser, Amaury Nolasco,Anne Vyalitsyna, Nikolett Barabas
+**Originaltittel:** A Good Day to Die Hard  
+**Sjanger:** Action  
+**Regi:** John Moore  
+**Manus:** Skip Woods  
+**Skuespillere:** Bruce Willis, Jai Courtney, Mary Elizabeth Winstead, Patrick Stewart, Megalyn Echikunwoke,Yuliya Snigir, Cole Hauser, Amaury Nolasco,Anne Vyalitsyna, Nikolett Barabas  
+**Spilletid:** 1 time og 33 minutter
 
 {% include youtube.html id="6d19bpauBbU" %}
 

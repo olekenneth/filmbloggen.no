@@ -1,11 +1,10 @@
 ---
-id: 8270
 title: Tidenes feelgood film
 description: "Veldig gode skuespillerprestasjoner og et solid og intuitivt manus gjør De Urørlige til en av tidenes beste feelgood-filmer."
 image: /wp-content/uploads/2012/12/Intouch2-620x395.jpg
 thumb: /assets/thumbs/2012-12-06-tidenes-feelgood-film.jpg
 date: 2012-12-06T19:30:45+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/12/06/tidenes-feelgood-film/
 categories:
@@ -13,30 +12,26 @@ categories:
   - Drama
   - Komedie
 tags:
-  - Alba Gaïa Kraghede Bellugi
+  - 'Alba Gaïa Kraghede Bellugi'
   - Anne Le Ny
   - Audrey Fleurot
   - Christian Ameri
   - Clotilde Mollet
   - Cyril Mendy
-  - drama
-  - François Cluzet
-  - Grégoire Oestermann
-  - komedie
+  - Drama
+  - 'François Cluzet'
+  - 'Grégoire Oestermann'
+  - Komedie
   - Omar Sy
 rating: 10
 movie: "Intouchables"
-
 ---
 **Veldig gode skuespillerprestasjoner og et solid og intuitivt manus gjør De Urørlige til en av tidenes beste feelgood-filmer.**
-****
 
-**<!--more-->Originaltittel:** Intouchables
-
-
-**Kategori:** Drama/komedie
-**Regi:** Olivier Nakache, Eric Toledano
-**Skuespillere:**  François Cluzet, Omar Sy, Anne Le Ny, Audrey Fleurot,  Clotilde Mollet,  Alba Gaïa Kraghede Bellugi, Cyril Mendy, Christian Ameri,  Grégoire Oestermann.
+**Originaltittel:** Intouchables  
+**Sjanger:** Drama/komedie  
+**Regi:** Olivier Nakache, Eric Toledano  
+**Skuespillere:** François Cluzet, Omar Sy, Anne Le Ny, Audrey Fleurot, Clotilde Mollet, Alba Gaïa Kraghede Bellugi, Cyril Mendy, Christian Ameri, Grégoire Oestermann.  
 **Spilletid:** 1 time og 52 minutter
 
 <img class="alignnone size-large wp-image-8325" src="/wp-content/uploads/2012/12/Intouch2-620x395.jpg" alt="" width="620" height="395" />

@@ -1,5 +1,4 @@
 ---
-id: 2014
 title: Årets Oscar-nominasjoner
 description: "En del var forutsett og i Filmbloggens anmeldelse av Moneyball lanserer Hans-Kristian både Brad Pitt og Jonah Hill som sterke kandidater til en oscar…"
 image: /wp-content/uploads/2012/01/cxkbmvw3-620x404.jpg
@@ -9,8 +8,7 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/01/24/arets-oscar-nominasjoner/
 categories:
-  - Ukategorisert
-
+  - Annet
 ---
 <img class="alignnone size-large wp-image-1798" src="/wp-content/uploads/2012/01/cxkbmvw3-620x404.jpg" alt="" width="620" height="404" />
 

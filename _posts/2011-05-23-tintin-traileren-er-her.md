@@ -1,5 +1,4 @@
 ---
-id: 345
 title: Tintin-traileren er her
 description: "En av mine yndlingsserier som liten blir film!"
 date: 2011-05-23T13:13:53+00:00

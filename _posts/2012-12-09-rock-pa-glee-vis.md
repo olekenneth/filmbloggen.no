@@ -1,11 +1,10 @@
 ---
-id: 8324
 title: 'Rock på «Glee-vis»'
 description: "En hyllest til 80-tallets rockeballader med Tom Cruise i spissen som alkoholisert rockestjerne er et interessant utgangspunkt. Dessverre blir konseptet…"
 image: /wp-content/uploads/2012/12/Rock-of-Ages_3-620x413.jpg
 thumb: /assets/thumbs/2012-12-09-rock-pa-glee-vis.jpg
 date: 2012-12-09T15:04:42+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/12/09/rock-pa-glee-vis/
 categories:
@@ -18,9 +17,9 @@ tags:
   - Bryan Cranston
   - Cathrine Zeta-Jones
   - Diego Boneta
-  - drama
+  - Drama
   - Julianne Hough
-  - komedie
+  - Komedie
   - Malin Akerman
   - Musikal
   - Paul Giamatti
@@ -28,17 +27,13 @@ tags:
   - Tom Cruise
 rating: 4
 movie: "Rock Of Ages"
-
 ---
 **En hyllest til 80-tallets rockeballader med Tom Cruise i spissen som alkoholisert rockestjerne er et interessant utgangspunkt. Dessverre blir konseptet ødelagt av en fullstendig uoriginal og overfladisk historie.**
-****
 
-**<!--more-->Originaltittel:** Rock Of Ages
-
-
-**Kategori:** Musikal, komedie, drama
-**Regi:** Adam Shankman
-**Skuespillere:** Tom Cruise, Julianne Hough, Diego Boneta, Russel Brand, Alec Baldwin, Bryan Cranston, Cathrine Zeta-Jones, Paul Giamatti, Malin Akerman.
+**Originaltittel:** Rock Of Ages  
+**Sjanger:** Musikal, komedie, drama  
+**Regi:** Adam Shankman  
+**Skuespillere:** Tom Cruise, Julianne Hough, Diego Boneta, Russel Brand, Alec Baldwin, Bryan Cranston, Cathrine Zeta-Jones, Paul Giamatti, Malin Akerman.  
 **Spilletid:** 2 timer og 3 minutter
 
 <img class="alignnone size-large wp-image-8765" src="/wp-content/uploads/2012/12/Rock-of-Ages_3-620x413.jpg" alt="" width="620" height="413" />

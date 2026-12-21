@@ -1,5 +1,4 @@
 ---
-id: 7577
 title: 'BIFF 2012: Seven Psychopats'
 description: "Martin McDonaghs andre spillefilm kjører sitt eget løp, og det fungerer ypperlig."
 image: /wp-content/uploads/2012/10/Seven-Psychopaths-Images-28-620x413.jpg
@@ -9,8 +8,8 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/10/19/biff-2012-seven-psychopats/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Komedie
 tags:
   - Christoph Walken
@@ -23,17 +22,14 @@ tags:
   - Seven Psychopats
 rating: 8
 movie: "Seven Psychopats"
-
 ---
 **Martin McDonaghs andre spillefilm kjører sitt eget løp, og det fungerer ypperlig.**
 
-<!--more-->
-
-**Originaltittel:** Seven Psychopats**
-Sjanger:** Komedie / Action**
-Regi:** Martin McDonagh**
-Manus:** Martin McDonagh**
-** **Skuespillere:  **Colin Farrell, Sam Rockwell, Woody Harrelson, Christopher Walken…
+**Originaltittel:** Seven Psychopats  
+**Sjanger:** Komedie / Action  
+**Regi:** Martin McDonagh  
+**Manus:** Martin McDonagh  
+**Skuespillere:** Colin Farrell, Sam Rockwell, Woody Harrelson, Christopher Walken…
 
 <img class="alignnone size-large wp-image-7580" src="/wp-content/uploads/2012/10/Seven-Psychopaths-Images-28-620x413.jpg" alt="" width="620" height="413" />
 
@@ -45,12 +41,10 @@ For de som ikke kjenner til Martin McDonagh, kan en rask introduksjon være på 
 
 <img class="alignleft size-medium wp-image-7585" src="/wp-content/uploads/2012/10/seven-psychopaths-cbs-films07-300x200.jpg" alt="" width="300" height="200" />
 
-**Som i _In Bruges_ er det karakterene som virkelig gir filmen sin egen identitet, og selv uten Brendan Gleeson og Ralph ****Fiennes ble det en herlig ensemble-film.** Colin Farrell er en dyktig skuespiller når han slipper å stresse med en falsk dialekt, og det kommer tydelig frem her. Han er hysterisk morsom, uten å bli en parodi. Woody Harrelson er også perfekt i rollen som en psykopatisk hundeeier, og behersker rollen sin med full kontroll. Men det er kanskje Sam Rockwell som virkelig fortjener applausen for sin rolletolkning av den merkelige hundekidnapperen, som har mer til seg enn man først tror.
+**Som i _In Bruges_ er det karakterene som virkelig gir filmen sin egen identitet, og selv uten Brendan Gleeson og Ralph Fiennes ble det en herlig ensemble-film.** Colin Farrell er en dyktig skuespiller når han slipper å stresse med en falsk dialekt, og det kommer tydelig frem her. Han er hysterisk morsom, uten å bli en parodi. Woody Harrelson er også perfekt i rollen som en psykopatisk hundeeier, og behersker rollen sin med full kontroll. Men det er kanskje Sam Rockwell som virkelig fortjener applausen for sin rolletolkning av den merkelige hundekidnapperen, som har mer til seg enn man først tror.
 
 **Alle karakterene byr på hjertefølte stunder, midt inni sekvenser som for deg til å le høyt.** Christopher Walken blir også bedre og bedre utover i filmen, og mot slutten var det umulig å ikke like han. Det skal også sies at det er en del gjesteroller som fortjener kudos. Da spesielt Michael Pitt og Michael Stulhbarg i en åpningssekvens, som uten tvil hyller TV-serien Boardwalk Empire.
 
 **Martin McDonagh begynner fort å ta form som en av mine mest respekterte komedieregissører, og med Seven Psychopats har han skapt en minneverdig film. Humoren er på topp hele veien, selv i det trege midtpartiet, og han klarer å skape unike karakterer som du rett og slett blir glad i.**
 
-{% include youtube.html id="OOsd5d8IVoA" %}
-
-
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «Seven Psychopats» på YouTube](https://www.youtube.com/results?search_query=Seven+Psychopats+trailer)._

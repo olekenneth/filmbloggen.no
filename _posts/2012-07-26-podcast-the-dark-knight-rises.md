@@ -1,5 +1,4 @@
 ---
-id: 5541
 title: 'Podcast: The Dark Knight Rises'
 description: "Hans-Kristian og Thomas diskuterer The Dark Knight Rises."
 date: 2012-07-26T22:39:49+00:00
@@ -10,16 +9,16 @@ categories:
   - Podcast
 tags:
   - Anne Hathaway
-  - batman
+  - Batman
   - Catwoman
   - Christian Bale
-  - film
-  - kostyme
-  - nerd
-  - podcast
+  - Film
+  - Kostyme
+  - Nerd
+  - Podcast
   - The Dark Knight Rises
 ---
-**Hans-Kristian og Thomas diskuterer The Dark Knight Rises.**<!--more-->
+**Hans-Kristian og Thomas diskuterer The Dark Knight Rises.**
 
 Hør vår første podcast. Thomas og Hans-Kristian diskuterer Nolans siste verk. Det er en del spoilere så det anbefales kun for de som har sett filmen! Vi tar opp våre opplevelser, skuespillerprestasjoner, manuset og generellt mye nerdeprat. Siden dette er vår første podcast så har vi sikkert masse å jobbe med. Setter pris på tilbakemeldinger!
 

@@ -1,9 +1,9 @@
 ---
 title: Beverly Hills Cop Axel F
 description: "Eddie Murphy er tilbake som Axel Foley i Beverly Hills Cop: Axel F på Netflix. Holder actionkomedien mål 40 år etter originalen? Les anmeldelsen."
+date: 2024-07-28T19:41:00+02:00
 rating: 8
 movie: "Beverly Hills Cop: Axel F"
-date: 2024-07-28T19:41:00+02:00
 streaming:
   - https://www.netflix.com/us/title/81076856?s=i&trkid=258473120&vlang=en&clip=81785232
 ---
@@ -24,6 +24,5 @@ Filmen utforsker temaer som lojalitet, rettferdighet og vennskap. Den adresserer
 *Beverly Hills Cop Axel F* er en frisk og morsom oppfølger som klarer å fange essensen av de originale filmene samtidig som den føles moderne. Eddie Murphy er like sjarmerende som alltid, og filmens blanding av humor og action gjør den til en glede å se.
 
 Totalt sett er *Beverly Hills Cop Axel F* en verdig oppfølger som både gamle fans og nye seere vil sette pris på. Filmen leverer på alle fronter med sterk regi, solide skuespillerprestasjoner, og en underholdende historie.
-
 
 [Se filmen i kveld på netflix](https://www.netflix.com/us/title/81076856?s=i&trkid=258473120&vlang=en&clip=81785232)

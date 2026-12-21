@@ -1,11 +1,10 @@
 ---
-id: 9048
 title: Brutalitet, grådighet og kapitalisme
 description: "Killing Them Softly gir et mørkt og ærlig bilde av en nasjon i økonomisk krise, og det gjør den på en smart, stilsikker og stemningsfull måte."
 image: /wp-content/uploads/2013/01/Killing-them-softly-bilde-4-620x348.jpg
 thumb: /assets/thumbs/2013-01-12-brutalitet-gradighet-og-kapitalisme-som-hovedemner.jpg
 date: 2013-01-12T17:10:53+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2013/01/12/brutalitet-gradighet-og-kapitalisme-som-hovedemner/
 categories:
@@ -14,9 +13,9 @@ categories:
 tags:
   - Ben Mendelsohn
   - Brad Pitt
-  - drama
+  - Drama
   - James Gandolfini
-  - krim
+  - Krim
   - Max Casella
   - Ray Liotta
   - Richard Jenkins
@@ -27,17 +26,13 @@ tags:
   - Vincent Curatola
 rating: 8
 movie: "Killing Them Softly"
-
 ---
-**Killing Them Softly gir et mørkt og ærlig bilde av en nasjon i økonomisk krise, og det gjør den på en smart, stilsikker og stemningsfull måte.  **
-****
+**Killing Them Softly gir et mørkt og ærlig bilde av en nasjon i økonomisk krise, og det gjør den på en smart, stilsikker og stemningsfull måte.**  
 
-**<!--more-->Originaltittel:** Killing Them Softly
-
-
-**Kategori:** Krim/ Thriller / Drama
-**Regi:** Andrew Dominik
-**Skuespillere:** Brad Pitt, Scoot McNairy, Ben Mendelsohn, James Gandolfini, Richard Jenkins, Vincent Curatola, Ray Liotta, Trevor Long, Max Casella, Sam Shepard.
+**Originaltittel:** Killing Them Softly  
+**Sjanger:** Krim/ Thriller / Drama  
+**Regi:** Andrew Dominik  
+**Skuespillere:** Brad Pitt, Scoot McNairy, Ben Mendelsohn, James Gandolfini, Richard Jenkins, Vincent Curatola, Ray Liotta, Trevor Long, Max Casella, Sam Shepard.  
 **Spilletid:** 1 time og 37 minutter
 
 <img class="alignnone size-large wp-image-9079" src="/wp-content/uploads/2013/01/Killing-them-softly-bilde-4-620x348.jpg" alt="" width="620" height="348" />
@@ -55,5 +50,3 @@ _They cry, they plead, they beg, they piss themselves, they cry for their mother
 **Med Killing Them Softly retter Andrew Dominik kritikk mot det politiske systemet som lar de fattige klare seg på egenhånd, mens de rike bare blir rikere.** Med en solid innsats av Brad Pitt blir dette til en forrykende thriller. Den har bra dialog, spesielt mellom Cogan og hans arbeidspartnere Driver (Richard Jenkins) og Mickey (James Gandolfini). Filmen går for å være dyster og det kler den godt. Du kan i tillegg spille gjetteleken «Hvor mange Sopranos-skuespillere er med?». Svaret er mange. Med all sin kritikk og realistiske skildring av den kriminelle underverdenen ble filmen vellykket, dog den hadde potensiale til å bli noe større.
 
 {% include youtube.html id="tDyaNnrgdp4" %}
-
-

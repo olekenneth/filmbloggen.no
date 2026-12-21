@@ -1,5 +1,4 @@
 ---
-id: 7526
 title: Science Fiction-briljanse
 description: "Looper er den type film som kommer alt for sjeldent. Fullstendig original, fryktelig underholdende og visuelt perfekt."
 image: /wp-content/uploads/2012/10/2-620x413.jpg
@@ -9,31 +8,30 @@ author: Per Morten Mjølkeråen
 layout: post
 permalink: /2012/10/18/science-fiction-briljanse-i-looper/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Drama
 tags:
   - Bruce Willis
   - Emily Blunt
-  - jeff daniels
+  - Jeff Daniels
   - Joseph Gordon-Levitt
   - Noah Segan
   - Paul Dano
 rating: 9
 movie: "Looper"
-
 ---
-**Looper er den type film som kommer alt for sjeldent. Fullstendig original, fryktelig underholdende og visuelt perfekt.<!--more-->**
+**Looper er den type film som kommer alt for sjeldent. Fullstendig original, fryktelig underholdende og visuelt perfekt.**
 
-**Originaltittel:** Looper**
-Sjanger:** Action / Science Fiction / Drama **
-Regi:** Rian Johnson
-**Manus:** Rian Johnson**
-Skuespillere:** Joseph Gordon-Levitt, Bruce Willis, Emily Blunt, Paul Dano, Noah Segan, Jeff Daniels…
+**Originaltittel:** Looper  
+**Sjanger:** Action / Science Fiction / Drama  
+**Regi:** Rian Johnson  
+**Manus:** Rian Johnson  
+**Skuespillere:** Joseph Gordon-Levitt, Bruce Willis, Emily Blunt, Paul Dano, Noah Segan, Jeff Daniels…
 
 <img class="alignnone size-large wp-image-7534" src="/wp-content/uploads/2012/10/2-620x413.jpg" alt="" width="620" height="413" />
 
-_Blilde: Norsk filmdistribusjon _
+_Blilde: Norsk filmdistribusjon_
 
 **I Looper følger vi Jon (Joseph Gordon-Levitt), som er i Looper-bransjen.** Det betyr at han fungerer som en leiemorder for gangster-organisasjoner fra fremtiden, hvor tidsreise-teknologien er tilgjengelig, men ulovlig. De sender ofre tilbake i tid, hvor de Looper-ansatte henretter dem. Det blir som om de aldri har eksistert. En Looper har det meste, godt med penger, pene damer, og den eneste regelen de må følge er: aldri la offeret slippe unna.
 
@@ -41,7 +39,7 @@ _Blilde: Norsk filmdistribusjon _
 
 **Tidsreise-teorien blir heldigvis ikke satt under kniven mer enn det trengs, for å _diskutere hva og hvordan_ med fiksjon-teknologi blir fort rotete og vanskelig.** Looper har kanskje noen paradokser og kontradiksjoner i sin presentasjon av tidsreiser, men det gjør ingenting for den helhetlige opplevelsen, og det er ingen fasitsvar på hvordan det egentlig fungerer.
 
-**Rian Johnson har også fullstendig kontroll på regiarbeidet, og får hele filmen til å fungere som en spennende og interessant opplevelse.** Selv de enkle karakterinteraksjonene, som overtok store deler av filmen, fungerte veldig godt og gjorde Looper til mer enn en enkel _Science Fiction_-action-film. Det hele blir en eneste stor sjangerblanding, hvor actionsekvenser smeltes sammen med dype og tankevekende dramadialoger. Det må også sies at filmen byr på en hel del humor, som Rian Johnson ofte gjør i uventede situasjoner.
+**Rian Johnson har også fullstendig kontroll på regiarbeidet, og får hele filmen til å fungere som en spennende og interessant opplevelse.** Selv de enkle karakterinteraksjonene, som overtok store deler av filmen, fungerte veldig godt og gjorde Looper til mer enn en enkel _Science Fiction_-action-film. Det hele blir en eneste stor sjangerblanding, hvor actionsekvenser smeltes sammen med dype og tankevekende dramadialoger. Det må også sies at filmen byr på en hel del humor, som Rian Johnson ofte gjør i uventede situasjoner.
 
 **Et annet aspekt som virkelig løfter filmen er fotoarbeidet til Steve Yedlin, som også tok del i Rian Johnsons _Brick_ (like mesterlig foto)**. Det er nydelig komponert, og blir som en større del av filmen, og ikke bare en måte å presentere den til oss. I mange scener satt jeg faktisk med munnen åpen, og bare stirret på det nydelige bildet som lyste opp kinosalen.
 

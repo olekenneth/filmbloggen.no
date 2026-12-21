@@ -1,5 +1,4 @@
 ---
-id: 9107
 title: Skuffelse fra begynnelse til slutt
 description: "Filmskaperne bak Texas Chainsaw 3D gjør en ny vri og lager en direkte oppfølger til den originale. Resultatet derimot er et uendelig stort gjesp."
 image: /wp-content/uploads/2013/01/bilde-texas-chainsaw-3D-01.jpg
@@ -9,42 +8,37 @@ author: Karina
 layout: post
 permalink: /2013/01/04/skuffelse-fra-begynnelse-til-slutt/
 categories:
-  - Skrekk
   - Thriller
+  - Skrekk
 tags:
   - 3D
   - Alexandra Daddario
   - Dan Yeager
   - John Luessenhop
   - Kirsten Elms
-  - skrekkfilm
+  - Skrekkfilm
   - Slasher
   - Tania Raymonde
   - Tremaine Neverson
 rating: 1
 movie: "Texas Chainsaw 3D"
-
 ---
- **Filmskaperne bak Texas Chainsaw 3D gjør en ny vri og lager en direkte oppfølger til den originale. Resultatet derimot er et uendelig stort gjesp.<!--more-->**
+**Filmskaperne bak Texas Chainsaw 3D gjør en ny vri og lager en direkte oppfølger til den originale. Resultatet derimot er et uendelig stort gjesp.**
 
-**Originaltittel:** Texas Chainsaw 3D
-**Sjanger:** Skrekk / Slasher / Thriller
-**Regi:** John Luessenhop
-**Manus:** Adam Marcus, Debra Sullivan, Kirsten Elms
-**Skuespillere:** Alexandra Daddario, Dan Yeager, Tremaine Neverson, Tania Raymonde, Thom Barry, Paul Rae, Bill Moseley
+**Originaltittel:** Texas Chainsaw 3D  
+**Sjanger:** Skrekk / Slasher / Thriller  
+**Regi:** John Luessenhop  
+**Manus:** Adam Marcus, Debra Sullivan, Kirsten Elms  
+**Skuespillere:** Alexandra Daddario, Dan Yeager, Tremaine Neverson, Tania Raymonde, Thom Barry, Paul Rae, Bill Moseley  
 **Spilletid:** 1 time, 32 min
 
-<p style="text-align: center">
-  <img class="aligncenter size-full wp-image-9111" src="/wp-content/uploads/2013/01/bilde-texas-chainsaw-3D-01.jpg" alt="" width="601" height="400" /><em>Bilde: Twisted Pictures / Lionsgate Entertainment</em>
-</p>
+<img class="aligncenter size-full wp-image-9111" src="/wp-content/uploads/2013/01/bilde-texas-chainsaw-3D-01.jpg" alt="" width="601" height="400" />_Bilde: Twisted Pictures / Lionsgate Entertainment_
 
 **Filmen starter der hvor originalen av _The Texas Chain Saw Massacre (1974)_ ender_._** Innbyggerne av byen Newt i Texas går til angrep mot Sawyer familien som er medskyldig i de utallige brutale mordene begått av Leatherface (Dan Yeager). Huset blir brent til grunne og hele familien blir antatt å være død, med unntak av spebarnet Heather som blir plassert hos en adoptivfamilie. Tjue år seinere, uvitende om hennes biologiske familie, tar en advokat kontakt med Heather (Alexandra Daddario). Han informerer henne om sin avdøde biologiske bestemor og at hun har etterlatt henne en arv. Med ønske om å finne ut mer om familien sin og for å overta huset hun har blitt etterlatt, reiser Heather sammen med vennegjengen til Texas. Problemet er at huset ikke er helt forlatt, det er fortsatt en Sawyer bosatt i huset.
 
 **Vi får først et tilbakeblikk på den originale _The Texas Chain Saw Massacre (1974),_ noe __som er en fin måte å la yngre tilskuere få oppleve Leatherface før han vises i filmen.** Dette skaper en god begynnelse og gir oss fryktinngytende forhåpninger, men disse blir vi ikke å holde lenge på. Noen av hoved skuespillerne, slik som Alexandra Daddario, er så lite troverdige at scener som skulle vært skremmende ender opp med å bli skremmende irriterende. Dan Yeager (Leatherface) klarer å spille en tilbakestående gutt i en voksen kropp bra, men den morderiske lysten skinner ikke helt igjennom. I tillegg, uten troverdige skrik fra hans ofre blir det vanskelig å bli tatt av frykten.
 
-<p style="text-align: center">
-  <img class="aligncenter size-full wp-image-9112" src="/wp-content/uploads/2013/01/bilde-texas-chainsaw-3D-02.jpg" alt="" width="601" height="400" /><em>Bilde: Twisted Pictures / Lionsgate Entertainment</em>
-</p>
+<img class="aligncenter size-full wp-image-9112" src="/wp-content/uploads/2013/01/bilde-texas-chainsaw-3D-02.jpg" alt="" width="601" height="400" />_Bilde: Twisted Pictures / Lionsgate Entertainment_
 
 **Det må sies, det er ikke ofte noen klarer å sage en mann i to med motorsag der resultatet blir kjedelig.** Så virker som de tenkte «vi legger inn litt blodsprut i 3D», noe de burde forutsett ville ende i stor fiasko. Det hele ble overdrevet og falskt. I en av scenene hvor Leatherface slår en mann i hjel med en kjøtthammer, var det så mørk lyssetting at jeg måtte ta av meg 3D-brillene for å få med meg detaljene. Skal noen få hodet knust inn vil jeg jo gjerne se det.
 

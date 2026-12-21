@@ -1,16 +1,15 @@
 ---
-id: 3133
 title: Superheltene innfrir
 description: "Mannen bak Buffy – The Vampire Slayer står for regien i dette fyrverkeriet av en 3D-film. Han har ikke spart på kruttet, her finnes det både usannsynlig…"
 image: /wp-content/uploads/2012/04/the-avengers-photo-01-620x465.jpg
 thumb: /assets/thumbs/2012-04-29-superheltene-innfrir.jpg
 date: 2012-04-29T14:43:50+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/04/29/superheltene-innfrir/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Eventyr
 tags:
   - Chris Evans
@@ -28,16 +27,13 @@ tags:
   - Tom Hiddleston
 rating: 9
 movie: "The Avengers"
-
 ---
 **Mannen bak Buffy – The Vampire Slayer står for regien i dette fyrverkeriet av en 3D-film. Han har ikke spart på kruttet, her finnes det både usannsynlig gode effekter og en historie som overrasker og forbauser.**
 
-**<!--more-->Originaltittel:** The Avengers
-
-
-**Kategori:** Sci-Fi/Action
-**Regi:** Joss Whedon
-**Skuespillere:** Robert Downey Jr, Chris Evans, Mark Ruffalo, Chris Hemsworth, Scarlett Johansson, Jeremy Renner, Tom Hiddleston, Clark Gregg, Cobie Smulders, Stellan Skarsgård, Samuel L. Jackson, Gwyneth Paltrow, Paul Bettany.
+**Originaltittel:** The Avengers  
+**Sjanger:** Sci-Fi/Action  
+**Regi:** Joss Whedon  
+**Skuespillere:** Robert Downey Jr, Chris Evans, Mark Ruffalo, Chris Hemsworth, Scarlett Johansson, Jeremy Renner, Tom Hiddleston, Clark Gregg, Cobie Smulders, Stellan Skarsgård, Samuel L. Jackson, Gwyneth Paltrow, Paul Bettany.  
 **Spilletid:** 2 timer og 22 minutter
 
 <img class="alignnone size-large wp-image-3155" src="/wp-content/uploads/2012/04/the-avengers-photo-01-620x465.jpg" alt="" width="620" height="465" />

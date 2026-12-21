@@ -1,5 +1,4 @@
 ---
-id: 10435
 title: Vinn Rive Rolf-klokke og vekkerklokke
 description: "Vinn 8-bits Rive Rolf-klokke og Rive Rolf-vekkerklokke ved å svare på tre spørsmål."
 image: /wp-content/uploads/2013/06/Alarm-Clock-side.jpg
@@ -10,9 +9,8 @@ layout: post
 permalink: /2013/06/03/vinn-rive-rolf-klokke-og-vekkerklokke/
 categories:
   - Konkurranser
-
 ---
-**Vinn 8-bits Rive Rolf-klokke og Rive Rolf-vekkerklokke ved å svare på tre spørsmål.**<!--more-->
+**Vinn 8-bits Rive Rolf-klokke og Rive Rolf-vekkerklokke ved å svare på tre spørsmål.**
 
 Etter en lang inaktiv eksamensperiode her på Filmbloggen vil vi starte sommeren på en best mulig måte. I anledningen at Rive Rolf kommer på DVD og Blu-Ray 5. juni arrangerer Filmbloggen med hjelp av Disney Norge en konkurranse for dere glade sommermennesker. I tillegg til vekkerklokka og den sinnsykt kule 8-bit klokka så gir vi også bort tre Blu-Ray eksemplarer av filmen.
 

@@ -1,11 +1,10 @@
 ---
-id: 2223
 title: Smarte Aper på Avveie
 description: "Det forskes på en medisin mot Alzheimers og aper blir brukt som forsøkskaniner. Bivirkningen av medisinen gjør apene smarte og lite forståelsesfulle…"
 image: /wp-content/uploads/2012/01/apes-rise-620x349.jpg
 thumb: /assets/thumbs/2012-02-03-smarte-aper-pa-avveie.jpg
 date: 2012-02-03T11:08:07+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/02/03/smarte-aper-pa-avveie/
 categories:
@@ -13,25 +12,22 @@ categories:
   - Drama
 tags:
   - Andy Serkis
-  - Brian Cox.
+  - Brian Cox
   - David Oyelowo
   - Freida Pinto
-  - james franco
+  - James Franco
   - Jamie Harris
   - John Lithgow
   - Tom Felton
   - Tyler Labine
 rating: 8
-
 ---
 **Det forskes på en medisin mot Alzheimers og aper blir brukt som forsøkskaniner. Bivirkningen av medisinen gjør apene smarte og lite forståelsesfulle. Aperevolusjonen er i gang.**
 
-**<!--more-->Originaltittel:** Rise of the Planet of the Apes
-
-
-**Kategori:** Action/Science-fiction drama
-**Regi:** Rupert Wyatt
-**Skuespillere:** James Franco, Andy Serkis, Freida Pinto, John Lithgow, Brian Cox, Tom Felton, David Oyelowo, Tyler Labine, Jamie Harris.
+**Originaltittel:** Rise of the Planet of the Apes  
+**Sjanger:** Action/Science-fiction drama  
+**Regi:** Rupert Wyatt  
+**Skuespillere:** James Franco, Andy Serkis, Freida Pinto, John Lithgow, Brian Cox, Tom Felton, David Oyelowo, Tyler Labine, Jamie Harris.  
 **Spilletid:** 1 time og 45 minutter
 
 <img class="alignnone size-large wp-image-2241" src="/wp-content/uploads/2012/01/apes-rise-620x349.jpg" alt="" width="620" height="349" />

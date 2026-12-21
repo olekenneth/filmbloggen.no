@@ -1,21 +1,17 @@
 ---
-id: 4128
 title: Ny gangsterfilm i anmarsj
 description: "Skaperen av The Road og The Proposition er klar med en ny film, denne gangen omhandler det gangstere som smugler sprit midt i depresjonstiden. Lawless har…"
 image: /wp-content/uploads/2012/06/2012_lawless_0061-620x412.jpg
 thumb: /assets/thumbs/2012-06-18-ny-gangsterfilm-i-anmarsj.jpg
 date: 2012-06-18T11:32:36+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/06/18/ny-gangsterfilm-i-anmarsj/
 categories:
-  - Nyheter
   - Trailere
-
+  - Nyheter
 ---
 **Skaperen av _The Road_ og _The Proposition_ er klar med en ny film, denne gangen omhandler det gangstere som smugler sprit midt i depresjonstiden. Lawless har premiere på norske kinoer 7.september.**
-
-<!--more-->
 
 <img class="alignnone size-large wp-image-4255" src="/wp-content/uploads/2012/06/2012_lawless_0061-620x412.jpg" alt="" width="620" height="412" />
 

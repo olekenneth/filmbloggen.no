@@ -1,5 +1,4 @@
 ---
-id: 1679
 title: Gal, dum, kjærlighet.
 description: "Steve Carrell er tilbake med nok en komedie. Og for de som har den samme sære humoren som meg så er det nok en suksessfull film fra herr Carrell. For meg…"
 image: /wp-content/uploads/2011/10/crazy-stupid-love-620x413.jpg
@@ -22,16 +21,15 @@ tags:
   - Steve Carell
 rating: 8
 movie: "Crazy, Stupid, Love."
-
 ---
-**Steve Carrell er tilbake med nok en komedie. Og for de som har den samme sære humoren som meg så er det nok en suksessfull film fra herr Carrell. For meg en av årets romantiske komedier.**<!--more-->
+**Steve Carrell er tilbake med nok en komedie. Og for de som har den samme sære humoren som meg så er det nok en suksessfull film fra herr Carrell. For meg en av årets romantiske komedier.**
 
+**Originaltittel:** Crazy, Stupid, Love.  
+**Sjanger:** Komedie / Romantikk  
+**Regi:** Glenn Ficarra og John Requa  
+**Skuespillere:** Steve Carell, Ryan Gosling, Emma Stone, Kevin Bacon, Julianne Moore og Marisa Tomei  
+**Spilletid:** 1 time og 57 minutter
 
-**Originaltittel:** Crazy, Stupid, Love**.
-**Kategori:**** Komedie / Romantikk**
-**Spilletid:**** 1 time og 57 minutter**
-**Regissør:**** Glenn Ficarra og John Requa**
-**Med:**** Steve Carell, Ryan Gosling, Emma Stone, Kevin Bacon, Julianne Moore og Marisa Tomei
 <img class="alignnone size-large wp-image-1680" src="/wp-content/uploads/2011/10/crazy-stupid-love-620x413.jpg" alt="" width="620" height="413" />
 Det er flere andre store navn i filmen som Ryan Gosling som virkelig begynner å vise seg fram som skuespiller. Vi ser han blant annet i Drive som hadde premiere denne uken. Det kommer en anmeldelse også på den filmen i løpet av helgen. Jeg fikk personlig øynene opp for Gosling når han spilte Alan i Remember the Titans. Han virker som en veldig intelligent og ålreit type som jeg virkelig håper vi får se mer av fremover. Jeg vet at han har et par titler i 2012 som ser lovende ut. I tillegg så ser vi Emma Stone, kjent fra Zombieland, Easy-A, Superbad og nå nylig [The Help](//wp.me/p1HlbS-mC) (klikk deg inn for å lese anmeldelsen til Marthe). Oppå disse tre har vi Kevin Bacon og Julianne Moore som bør være kjente navn. Jeg liker castingen til «Crazy, Stupid, Love.» og jeg likte karakterene i den.
 

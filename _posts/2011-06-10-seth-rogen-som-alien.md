@@ -1,5 +1,4 @@
 ---
-id: 408
 title: Seth Rogen som Alien
 description: "Jeg vet at de aller fleste har sett på Seth Rogen som et Alien i mange år allerede. Han er jo tross alt såpass hårete at han umulig kan være fra jorda…"
 image: /wp-content/uploads/2011/06/paul-1024x576.jpg
@@ -10,8 +9,8 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2011/06/10/seth-rogen-som-alien/
 categories:
-  - Eventyr
   - Komedie
+  - Eventyr
 tags:
   - Bill Hader
   - Blythe Danner
@@ -26,16 +25,16 @@ tags:
   - Seth Rogen
   - Sigourney Weaver
   - Simon Pegg
-
 ---
 **Jeg vet at de aller fleste har sett på Seth Rogen som et Alien i mange år allerede. Han er jo tross alt såpass hårete at han umulig kan være fra jorda. Men i denne filmen har han bare stemmen til «Paul» som prøver å rømme tilbake til sin verden etter over 50 år i fangenskap på jorda.**
 
 [<img class="alignnone size-large wp-image-396" title="Film Title: PAUL" src="/wp-content/uploads/2011/06/paul-1024x576.jpg" alt="" width="620" height="348" />](/wp-content/uploads/2011/06/paul.jpg)
-****Originaltittel:**** Paul****
-Kategori:**** Komedie/Sci-fi**
-**Spilletid:**** 1 time og 47 minutter**
-**Regissør:**** Greg Mottola
-**Med: **Seth Rogen, Simon Pegg, Nick Frost, Jane Lynch, Kristen Wiig, Jason Bateman, Sigourney Weaver, Bill Hader, Jeffrey Tambor, Blythe Danner, David Koechner og John Carroll Lynch
+
+**Originaltittel:** Paul  
+**Sjanger:** Komedie/Sci-fi  
+**Regi:** Greg Mottola  
+**Skuespillere:** Seth Rogen, Simon Pegg, Nick Frost, Jane Lynch, Kristen Wiig, Jason Bateman, Sigourney Weaver, Bill Hader, Jeffrey Tambor, Blythe Danner, David Koechner og John Carroll Lynch  
+**Spilletid:** 1 time og 47 minutter
 
 Simen Pegg og Nick Frost er tilbake med nok en komedie. For de som ikke kjenner igjen navnene er de kjent fra Hot Fuzz og Shaun og the Dead. To vanvittig morsomme filmer som kom i en periode der det ærlig talt var mye søplekomedier som kom ut (merk Epic Movie, Meet the Spartans osv.). Det er to morsomme karer som er kjent for sin bromance på settet og overfører mye av seg selv til sine filmer. De har også skrevet manuset til filmen som Simon Pegg gjorde både til Hot Fuzz og til Shaun of the Dead. Det er en herlig nerdehumor som gjennomfører en skikkelig teit film. Og når jeg sier at den er teit så mener jeg det på den aller beste måten, fordi det er kult å være teit. Til dere som meg elsket de to tidligere nevnte filmene så kan jeg bare si at guttene fortsetter i samme spor og dere kommer til å elske Paul også. Men denne filmen treffer nok et mye bredere publikum.
 

@@ -1,5 +1,4 @@
 ---
-id: 724
 title: Harry Potter æraen er over
 description: "Ventetiden for alle blodfanene er over og flesteparten av de mest hardbarka har allerede klart å få sett den i løpet av dette første døgnet. Er du som meg…"
 image: /wp-content/uploads/2011/07/Harry-Potter-and-The-Deathly-Hallows-Part-2-Wallpapers-6-620x387.jpg
@@ -12,7 +11,7 @@ categories:
   - Eventyr
 tags:
   - Alan Rickman
-  - anmeldelse
+  - Anmeldelse
   - Daniel Radcliffe
   - David Yates
   - Emma Thompson
@@ -24,13 +23,13 @@ tags:
   - Rupert Grint
 rating: 8
 movie: "Harry Potter og dødstalismanene - Del 2"
-
 ---
 **Ventetiden for alle blodfanene er over og flesteparten av de mest hardbarka har allerede klart å få sett den i løpet av dette første døgnet. Er du som meg og aldri har klart å bli massivt engasjert i filmene?
 [<img class="alignnone size-large wp-image-746" title="Harry-Potter-and-The-Deathly-Hallows-Part-2-Wallpapers-6" src="/wp-content/uploads/2011/07/Harry-Potter-and-The-Deathly-Hallows-Part-2-Wallpapers-6-620x387.jpg" alt="" width="620" height="387" />](/wp-content/uploads/2011/07/Harry-Potter-and-The-Deathly-Hallows-Part-2-Wallpapers-6.jpg)
-****Originaltittel:****** Harry Potter and the Deathly Hallows Part 2****
-**Spilletid:** ****2 timer og 8 minutter**
-**Med:**** Daniel Radcliffe, Emma Watson, Rupert Grint, Helena Bonham Carter, Alan Rickman, Gary Oldman, Kelly Macdonald, Ralph Fiennes og Emma Thompson
+
+**Originaltittel:** Harry Potter and the Deathly Hallows Part 2  
+**Skuespillere:** Daniel Radcliffe, Emma Watson, Rupert Grint, Helena Bonham Carter, Alan Rickman, Gary Oldman, Kelly Macdonald, Ralph Fiennes og Emma Thompson  
+**Spilletid:** 2 timer og 8 minutter
 
 La meg først forklare inngressen før jeg blir bombadert med hatmail og folk lukker Filmbloggen for alltid. Harry Potter-filmene er gode og de har virkelig klart å gjøre noe unikt. Filmene har alltid vært på et høyt nivå, det startet helt tilbake i 2001 og det har sjeldent vært noe å si på skuespillerprestasjoner, effekter eller musikken. Den skaper den riktige stemningen på det rette tidspunkt og Yates har vært spektakulær. For de som ikke vet det så er det han som har regissert de fire siste (altså Føniksordenen, Halvblodsprinsen, del 1 og del 2 av Dødstalismanene).
 

@@ -1,5 +1,4 @@
 ---
-id: 21
 title: 'Transformers: Dark of the Moon (oppdatert)'
 description: "Tre bilder til den oppkommende Transformers filmen er blitt lekket."
 image: /wp-content/uploads/2011/04/hr_transformers-_dark_of_the_moon_7.jpg
@@ -17,7 +16,6 @@ tags:
   - Shia LaBeouf
   - Steven Spielberg
   - Tyrese Gibson
-
 ---
 **Tre bilder til den oppkommende Transformers filmen er blitt lekket.**
 
@@ -33,9 +31,3 @@ Den nye skjønnheten som er kommet inn i filmen heter Rosie Huntington-Whiteley 
 Det er nå lansert en ny trailer og den ser rimelig konge ut (hvis du ser bort ifra at bare ut i fra traileren så ser modellen håpløs ut).
 
 {% include youtube.html id="3H8bnKdf654" %}
-
-<div class="clear">
-</div>
-
-<div class="clear">
-</div>

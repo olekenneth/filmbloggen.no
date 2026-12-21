@@ -1,20 +1,19 @@
 ---
-id: 7800
 title: Dyster og melankolsk 007
 description: "Filmen lykkes godt med å gå dypere inn i James Bonds fortid – hvor han kommer fra og hva som definerer ham som den personen han er. Sam Mendes gir oss en…"
 image: /wp-content/uploads/2012/10/bond21-620x413.jpg
 thumb: /assets/thumbs/2012-11-03-dyster-og-melankolsk-007.jpg
 date: 2012-11-03T13:20:10+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2012/11/03/dyster-og-melankolsk-007/
 categories:
-  - Action
   - Anmeldelser
+  - Action
 tags:
   - Albert Finney
   - Ben Whishaw
-  - Bérénice Marlohe
+  - 'Bérénice Marlohe'
   - Daniel Craig
   - Javier Bardem
   - Judi Dench
@@ -24,16 +23,13 @@ tags:
   - Rory Kinnear
 rating: 9
 movie: "James Bond: Skyfall"
-
 ---
 **Filmen lykkes godt med å gå dypere inn i James Bonds fortid – hvor han kommer fra og hva som definerer ham som den personen han er. Sam Mendes gir oss en personlig, gripende og actionspekket Bond-thriller som kan sies å være en av de beste Bond-filmene på lenge.**
 
-**<!--more-->Originaltittel:** Skyfall
-
-
-**Kategori:** Action
-**Regi:** Sam Mendes
-**Skuespillere:** Daniel Craig, Javier Bardem, Judi Dench, Ralph Fiennes, Naomie Harris, Bérénice Marlohe, Albert Finney, Ben Whishaw, Rory Kinnear, Ola Rapace.
+**Originaltittel:** Skyfall  
+**Sjanger:** Action  
+**Regi:** Sam Mendes  
+**Skuespillere:** Daniel Craig, Javier Bardem, Judi Dench, Ralph Fiennes, Naomie Harris, Bérénice Marlohe, Albert Finney, Ben Whishaw, Rory Kinnear, Ola Rapace.  
 **Spilletid:** 2 timer og 23 minutter
 
 <img class="alignnone size-large wp-image-7911" src="/wp-content/uploads/2012/10/bond21-620x413.jpg" alt="" width="620" height="413" />
@@ -42,7 +38,7 @@ movie: "James Bond: Skyfall"
 
 **James Bond (Daniel Craig) leter etter en liste som offentliggjør spioner som er undercover i terrornettverk verden over.** Listen er av stor betydning for MI6, uten den kan de miste sine agenter og all den informasjonen de har opparbeidet seg. Listen fører Bond til en kriminell organisasjon ledet av skurken Silva (Javier Bardem). Silva har onde planer og MI6 prøver å finne ut hva han pønsker på.
 
-**Likt med alle Bond-filmer er reisene 007 tar til verdens mest eksotiske steder.** I Skyfall tas vi med til Istanbul, Shanghai og Macao. Hver by byr på skurker som Bond må bekjempe og han gjør det i ekte Bond-stil. Bond er fokusert og målrettet på reisen, men når han er i Storbritannia  virker han en smule rådvill – han detter litt av hengslene. Men det kommer en forklaring på det ut i historien.
+**Likt med alle Bond-filmer er reisene 007 tar til verdens mest eksotiske steder.** I Skyfall tas vi med til Istanbul, Shanghai og Macao. Hver by byr på skurker som Bond må bekjempe og han gjør det i ekte Bond-stil. Bond er fokusert og målrettet på reisen, men når han er i Storbritannia  virker han en smule rådvill – han detter litt av hengslene. Men det kommer en forklaring på det ut i historien.
 
 **Det jeg likte med Skyfall var måten den ga et nostalgisk tilbakeblikk på de tidligste filmene i rekken.** Den har ikke usynlige biler eller den slags, heller den klassiske Aston Martin DB5, tidligere sett i Goldfinger. Eksploderende penner, den tiden er over sier den nye Q (Ben Whishaw). Noe som tyder på at Bond-filmene har gjort et framskritt, fra å være bare galskapen med mange actionfilmklisjéer til sofistikert britisk krim-thriller.
 

@@ -1,11 +1,10 @@
 ---
-id: 9059
 title: Visuelt eventyr som drukner i sin egen prakt
 description: "Ang Lees fortelling om Pi er rørende og fabelaktig visuelt sett. Den nådde dessverre ikke opp mot mine forventninger, mye på grunn av den enkle…"
 image: /wp-content/uploads/2013/01/8.FILM_.Life-of-Pi1-620x348.jpg
 thumb: /assets/thumbs/2013-01-11-visuelt-eventyr-som-drukner-i-sin-egen-prakt.jpg
 date: 2013-01-11T11:32:04+00:00
-author: brennum
+author: Brennum
 layout: post
 permalink: /2013/01/11/visuelt-eventyr-som-drukner-i-sin-egen-prakt/
 categories:
@@ -14,26 +13,22 @@ categories:
 tags:
   - Ang Lee
   - Ayush Tandon
-  - drama
-  - eventyr
+  - Drama
+  - Eventyr
   - Gautam Belur
-  - Gérard Depardieu
+  - 'Gérard Depardieu'
   - Irrfan Khan
   - Rafe Spall
   - Suraj Sharma
 rating: 7
 movie: "Life of Pi"
-
 ---
-**Ang Lees fortelling om Pi er rørende og fabelaktig visuelt sett. Den nådde dessverre ikke opp mot mine forventninger, mye på grunn av den enkle fortellerformen.  **
-****
+**Ang Lees fortelling om Pi er rørende og fabelaktig visuelt sett. Den nådde dessverre ikke opp mot mine forventninger, mye på grunn av den enkle fortellerformen.**  
 
-**<!--more-->Originaltittel:** Life of Pi
-
-
-**Kategori:** Eventyr/ Drama
-**Regi:** Ang Lee
-**Skuespillere:** Suraj Sharma, Irrfan Khan, Ayush Tandon, Gautam Belur, Rafe Spall, Gérard Depardieu.
+**Originaltittel:** Life of Pi  
+**Sjanger:** Eventyr/ Drama  
+**Regi:** Ang Lee  
+**Skuespillere:** Suraj Sharma, Irrfan Khan, Ayush Tandon, Gautam Belur, Rafe Spall, Gérard Depardieu.  
 **Spilletid:** 2 timer og 7 minutter
 
 <img class="alignnone size-large wp-image-9149" src="/wp-content/uploads/2013/01/8.FILM_.Life-of-Pi1-620x348.jpg" alt="" width="620" height="348" />
@@ -52,4 +47,4 @@ movie: "Life of Pi"
 
 **Ang Lees hovedtema er dyr og mennesker – deres forhold til hverandre.** Og han setter det i et interessant perspektiv; som da er kampen om overlevelse. Det skildres særdeles godt og skuespillet er alt annet enn dårlig. Musikken er delvis slitsom, overbruk av strykere er årsaken. Sammenhengen mellom temaene religion og samspill mellom dyr og menneske er litt uklart. Skulle gjerne likt et sammensatt budskap, som ikke innehar tusen forskjellige meninger fra flere trosretninger. Det er imidlertid handlingen og fortellerformen som ødelegger mest. Til tross for dette så er Life of Pi en film du bør få med deg.
 
-{% include youtube.html id="mZEZ35Fhvuc" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «Life of Pi» på YouTube](https://www.youtube.com/results?search_query=Life+of+Pi+trailer)._

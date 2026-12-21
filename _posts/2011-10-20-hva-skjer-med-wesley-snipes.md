@@ -1,5 +1,4 @@
 ---
-id: 1533
 title: Hva skjer med Wesley Snipes?
 description: "En av Hollywoods desidert tøffeste og macho skuespillere, Wesley Snipes aka Blade, er foreløpig å finne i fengsel etter at han i 2008 ble funnet skyldig i…"
 image: /wp-content/uploads/2011/10/yrgowlg2-620x415.jpg
@@ -14,11 +13,9 @@ tags:
   - Blade
   - Fengsel
   - Wesley Snipes
-
 ---
 **Er i fengsel for å sone til 2013.**
 
-**
 <img class="alignnone size-large wp-image-1549" src="/wp-content/uploads/2011/10/yrgowlg2-620x415.jpg" alt="" width="620" height="415" />
 En av Hollywoods desidert tøffeste og macho skuespillere**, Wesley Snipes aka Blade, er foreløpig å finne i fengsel etter at han i 2008 ble funnet skyldig i skatteunndragelse på hele 67 millioner norske kroner. Det resulterte i 3 års fengsel og at han må sone til 2013.
 

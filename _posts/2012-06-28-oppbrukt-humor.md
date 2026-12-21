@@ -1,5 +1,4 @@
 ---
-id: 4436
 title: Oppbrukt humor
 description: "Wanderlust med Jennifer Aniston og Paul Rudd i hovedrollene blir bare pinlig. Den humoren der ting blir dratt så langt at det bare blir flaut er oppbrukt…"
 image: /wp-content/uploads/2012/06/hxtkhxi6-620x355.jpg
@@ -15,7 +14,7 @@ tags:
   - Alan Alda
   - Jennifer Aniston
   - Joe Lo Truglio
-  - John D’Leo
+  - 'John D’Leo'
   - Jordan Peele
   - Justin Theroux
   - Kathryn Hahn
@@ -29,15 +28,15 @@ tags:
   - Ray Liotta
 rating: 2
 movie: "Wanderlust"
-
 ---
-**Wanderlust med Jennifer Aniston og Paul Rudd i hovedrollene blir bare pinlig. Den humoren der ting blir dratt så langt at det bare blir flaut er oppbrukt og funker ikke.**<!--more-->
+**Wanderlust med Jennifer Aniston og Paul Rudd i hovedrollene blir bare pinlig. Den humoren der ting blir dratt så langt at det bare blir flaut er oppbrukt og funker ikke.**
 
-**Originaltittel:** Wanderlust
-**Kategori:** Komedie
-**Regi:** David Wain
-**Skuespillere:** Jennifer Aniston, Malin Akerman, Paul Rudd, Justin Theroux, Ray Liotta, Kathryn Hahn,Lauren Ambrose, Alan Alda, Joe Lo Truglio, Kerri Kenney, Michaela Watkins, Keith Allen Hayes,Patricia French, John D’Leo, Jordan Peele
-**Spilletid:** 1 time og 38 minutter
+**Originaltittel:** Wanderlust  
+**Sjanger:** Komedie  
+**Regi:** David Wain  
+**Skuespillere:** Jennifer Aniston, Malin Akerman, Paul Rudd, Justin Theroux, Ray Liotta, Kathryn Hahn,Lauren Ambrose, Alan Alda, Joe Lo Truglio, Kerri Kenney, Michaela Watkins, Keith Allen Hayes,Patricia French, John D’Leo, Jordan Peele  
+**Spilletid:** 1 time og 38 minutter
+
 <img class="alignnone size-large wp-image-4437" src="/wp-content/uploads/2012/06/hxtkhxi6-620x355.jpg" alt="" width="620" height="355" />
 _Foto: United International Pictures_
 
@@ -51,4 +50,4 @@ Wanderlust er så absolutt ikke verdt verken pengene eller tiden din.
 
 _Wanderlust er nå ute på Blu-Ray og DVD._
 
-{% include youtube.html id="zxKQHc-tqNM" %}
+_Trailer-videoen er fjernet fra YouTube. [Søk etter «Wanderlust» på YouTube](https://www.youtube.com/results?search_query=Wanderlust+trailer)._

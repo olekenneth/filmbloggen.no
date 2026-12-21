@@ -1,5 +1,4 @@
 ---
-id: 4567
 title: Uoriginalt, men med slåssing i verdensklasse
 description: "Jason Statham er tilbake i en av sine vanlige roller. Og i vanlig Statham-stil, leverer “Safe” på noen områder, men faller igjennom på andre."
 image: /wp-content/uploads/2012/06/tydleqo24-620x413.jpg
@@ -9,8 +8,8 @@ author: Hans-Kristian Rangnes
 layout: post
 permalink: /2012/06/29/uoriginalt-men-med-slassing-i-verdensklasse/
 categories:
-  - Action
   - Anmeldelser
+  - Action
   - Thriller
 tags:
   - Anson Mount
@@ -22,19 +21,17 @@ tags:
   - Robert John Burke
 rating: 5
 movie: "Safe"
-
 ---
-**Jason Statham er tilbake i en av sine vanlige roller. Og i vanlig Statham-stil, leverer “Safe” på noen områder, men faller igjennom på andre.**<!--more-->
+**Jason Statham er tilbake i en av sine vanlige roller. Og i vanlig Statham-stil, leverer “Safe” på noen områder, men faller igjennom på andre.**
 
-**</p>
+**Originaltittel:** Safe  
+**Sjanger:** Action / Thriller  
+**Regi:** Boaz Yakin  
+**Skuespillere:** Jason Statham, James Hong, Catherine Chan, Robert John Burke, Reggie Lee, Anson Mount, Chris Sarandon  
+**Spilletid:** 1 time og 34 minutter
 
-Originaltittel:</strong> Safe
-**Kategori:** Action / Thriller
-**Regi:** Boaz Yakin
-**Skuespillere:** Jason Statham, James Hong, Catherine Chan, Robert John Burke, Reggie Lee, Anson Mount, Chris Sarandon
-**Spilletid:** 1 time og 34 minutter
 <img class="alignnone size-large wp-image-4569" src="/wp-content/uploads/2012/06/tydleqo24-620x413.jpg" alt="" width="620" height="413" />
-_**Anmeldelsen er skrevet av Stian Øvrebø Johannessen for [filmsnakk.com](//filmsnakk.com) (gjengitt med tillatelse) **_
+_**Anmeldelsen er skrevet av Stian Øvrebø Johannessen for [filmsnakk.com](//filmsnakk.com) (gjengitt med tillatelse)**_
 _**Foto: Nordisk Film Distribusjon AS**_
 
 Det ni år gamle kinesiske geniet Mei rekrutteres av Triaden hjemme i Kina, og tas med til New York for å hjelpe gangsterne i Chinatown. Eks-politimannen Luke Wright (Statham) livnærer seg som dårlig kampsportutøver, men får den russiske mafiaen på nakken når han vinner en kamp han egentlig skulle tapt. Han vikles inn i en krig i underverdenen, mellom forskjellige mafiagrupper og politiet, der unge Mei står i sentrum.
